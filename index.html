@@ -10,6 +10,7 @@
      <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
      integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
      crossorigin=""></script>
+     <script src="https://cdn.jsdelivr.net/npm/@turf/turf@7/turf.min.js"></script>
 </head>
 <body>
     <h1>Koppen Guesser</h1>
@@ -34,6 +35,24 @@
     const cityLatitude = city.latitude
     const cityLongitude = city.longitude
 
+    const cityPoint = turf.point([cityLongitude, cityLatitude]);
+
+    let climateZone = ''
+    let distanceToClimate = 100000000
+
+    const getClimateZone = koppen.features.map(feature => {
+        const polygon = turf.polygon(feature.geometry.coordinates)
+
+        const dist = turf.pointToPolygonDistance(cityPoint, polygon)
+
+        if (dist < distanceToClimate) {
+            climateZone = feature.properties.climate
+            distanceToClimate = dist
+        }
+
+        console.log(climateZone)
+    });
+
     document.getElementById('city-name').innerHTML = `City: ${cityString}`
 
     var map = L.map('map').setView([cityLatitude, cityLongitude], 10);
@@ -49,7 +68,7 @@
         opacity: 1,
         color: 'white',
         dashArray: '3',
-        fillOpacity: 0.7
+        fillOpacity: 0.4
     };
 }
 

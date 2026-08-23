@@ -4,25 +4,59 @@
      <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
      crossorigin=""/>
+     <script src="./helpers/koppen-data.js"></script>
+     <script src="./helpers/cities-data.js"></script>
+     <script src="./helpers/get-color.js"></script>
      <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
      integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
      crossorigin=""></script>
 </head>
 <body>
     <h1>Koppen Guesser</h1>
+    <h2 id="city-name">City: </h2>
 
     <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
     <div id="map"></div>
 </body>
 
 <style>
-    #map { height: 180px; }
+    #map { height: 580px; }
 </style>
 
 <script>
-    var map = L.map('map').setView([51.505, -0.09], 13);
+    const cityInt = Math.floor(Math.random() * cities.features.length)
+    const city = cities.features[cityInt].properties
+
+    const cityName = city.name
+    const country = city.adm0name
+    const cityString = `${cityName}, ${country}`
+
+    const cityLatitude = city.latitude
+    const cityLongitude = city.longitude
+
+    document.getElementById('city-name').innerHTML = `City: ${cityString}`
+
+    var map = L.map('map').setView([cityLatitude, cityLongitude], 10);
 
     L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
         attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
     }).addTo(map);
+
+    function style(feature) {
+    return {
+        fillColor: getColor(feature.properties.climate),
+        weight: 2,
+        opacity: 1,
+        color: 'white',
+        dashArray: '3',
+        fillOpacity: 0.7
+    };
+}
+
+L.geoJson(koppen, {style: style}).addTo(map);
+
+
+
+
+    // alert(koppen.features[0].properties.climate);
 </script>

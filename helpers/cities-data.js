@@ -39,7 +39,8 @@ const cities = {
         "ls_name": null,
         "ls_match": 0,
         "checkme": 0,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "Am Tropical-Monsoon"
       },
       "geometry": {
         "type": "Point",
@@ -84,7 +85,8 @@ const cities = {
         "ls_name": null,
         "ls_match": 0,
         "checkme": 0,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "Am Tropical-Monsoon"
       },
       "geometry": {
         "type": "Point",
@@ -129,7 +131,8 @@ const cities = {
         "ls_name": null,
         "ls_match": 0,
         "checkme": 0,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "Csb Temperate-Dry_Summer-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -174,7 +177,8 @@ const cities = {
         "ls_name": null,
         "ls_match": 0,
         "checkme": 0,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -219,7 +223,8 @@ const cities = {
         "ls_name": null,
         "ls_match": 0,
         "checkme": 0,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "Dfc Cold-Withouth_dry_season-Cold_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -246,7 +251,7 @@ const cities = {
         "sov_a3": "ALD",
         "adm0name": "Aland",
         "adm0_a3": "ALD",
-        "adm1name": "Finström",
+        "adm1name": "FinstrÃ¶m",
         "iso_a2": "AX",
         "note": null,
         "latitude": 60.0969961849,
@@ -264,7 +269,8 @@ const cities = {
         "ls_name": null,
         "ls_match": 0,
         "checkme": 0,
-        "featureclass": "Admin-0 region capital"
+        "featureclass": "Admin-0 region capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -309,7 +315,8 @@ const cities = {
         "ls_name": null,
         "ls_match": 0,
         "checkme": 0,
-        "featureclass": "Admin-0 region capital"
+        "featureclass": "Admin-0 region capital",
+        "climate": "Csa Temperate-Dry_Summer-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -354,7 +361,8 @@ const cities = {
         "ls_name": "Vatican City",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Csa Temperate-Dry_Summer-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -399,7 +407,8 @@ const cities = {
         "ls_name": "Poitier",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -444,7 +453,8 @@ const cities = {
         "ls_name": "Clermont-Ferrand",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "Dfc Cold-Withouth_dry_season-Cold_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -471,7 +481,7 @@ const cities = {
         "sov_a3": "FRA",
         "adm0name": "France",
         "adm0_a3": "FRA",
-        "adm1name": "Franche-Comté",
+        "adm1name": "Franche-ComtÃ©",
         "iso_a2": "FR",
         "note": null,
         "latitude": 47.2299969677,
@@ -489,7 +499,8 @@ const cities = {
         "ls_name": "Besancon",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -534,7 +545,8 @@ const cities = {
         "ls_name": null,
         "ls_match": 0,
         "checkme": 0,
-        "featureclass": "Scientific station"
+        "featureclass": "Scientific station",
+        "climate": "EF Polar-Frost"
       },
       "geometry": {
         "type": "Point",
@@ -579,7 +591,8 @@ const cities = {
         "ls_name": "Chipata",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "Cwa Temperate-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -624,7 +637,8 @@ const cities = {
         "ls_name": "Jinja",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "Af Tropical-Rainforest"
       },
       "geometry": {
         "type": "Point",
@@ -669,7 +683,8 @@ const cities = {
         "ls_name": "Arua",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -714,7 +729,8 @@ const cities = {
         "ls_name": "Mbale",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -759,7 +775,8 @@ const cities = {
         "ls_name": "Moroto",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -804,7 +821,8 @@ const cities = {
         "ls_name": "Masaka",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -849,7 +867,8 @@ const cities = {
         "ls_name": "Mbarara",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -894,7 +913,8 @@ const cities = {
         "ls_name": "Otjiwarongo",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -939,7 +959,8 @@ const cities = {
         "ls_name": "Bologna",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -984,7 +1005,8 @@ const cities = {
         "ls_name": "Cagliari",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "Csa Temperate-Dry_Summer-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -1029,7 +1051,8 @@ const cities = {
         "ls_name": "Catanzaro",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "Csa Temperate-Dry_Summer-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -1074,7 +1097,8 @@ const cities = {
         "ls_name": "Bari",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -1119,7 +1143,8 @@ const cities = {
         "ls_name": "L'Aquila",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "Csa Temperate-Dry_Summer-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -1164,7 +1189,8 @@ const cities = {
         "ls_name": "Ancona",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "Csa Temperate-Dry_Summer-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -1209,7 +1235,8 @@ const cities = {
         "ls_name": "Perugia",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "Csa Temperate-Dry_Summer-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -1254,7 +1281,8 @@ const cities = {
         "ls_name": "Trieste",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -1299,7 +1327,8 @@ const cities = {
         "ls_name": "Trento",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -1344,7 +1373,8 @@ const cities = {
         "ls_name": "Fort-de-France",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "Af Tropical-Rainforest"
       },
       "geometry": {
         "type": "Point",
@@ -1389,7 +1419,8 @@ const cities = {
         "ls_name": "Gifu",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -1434,7 +1465,8 @@ const cities = {
         "ls_name": "Saint-Laurent-du-Maroni",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "Af Tropical-Rainforest"
       },
       "geometry": {
         "type": "Point",
@@ -1479,7 +1511,8 @@ const cities = {
         "ls_name": "Caen",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -1524,7 +1557,8 @@ const cities = {
         "ls_name": "Nantes",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -1569,7 +1603,8 @@ const cities = {
         "ls_name": "Ajaccio",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "Csa Temperate-Dry_Summer-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -1614,7 +1649,8 @@ const cities = {
         "ls_name": "Montpellier",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "Csb Temperate-Dry_Summer-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -1659,7 +1695,8 @@ const cities = {
         "ls_name": "Dijon",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -1704,7 +1741,8 @@ const cities = {
         "ls_name": "Orleans",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -1749,7 +1787,8 @@ const cities = {
         "ls_name": "Rouen",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -1794,7 +1833,8 @@ const cities = {
         "ls_name": "Reims",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -1839,7 +1879,8 @@ const cities = {
         "ls_name": "Amiens",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -1884,7 +1925,8 @@ const cities = {
         "ls_name": "Nancy",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -1929,7 +1971,8 @@ const cities = {
         "ls_name": "Basse-terre",
         "ls_match": 1,
         "checkme": 3,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "Af Tropical-Rainforest"
       },
       "geometry": {
         "type": "Point",
@@ -1956,7 +1999,7 @@ const cities = {
         "sov_a3": "SRB",
         "adm0name": "Serbia",
         "adm0_a3": "SRB",
-        "adm1name": "Juno-Backi",
+        "adm1name": "JuÂžno-Backi",
         "iso_a2": "RS",
         "note": null,
         "latitude": 45.2503761994,
@@ -1974,7 +2017,8 @@ const cities = {
         "ls_name": "Novi Sad",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 region capital"
+        "featureclass": "Admin-0 region capital",
+        "climate": "Dfa Cold-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -2019,7 +2063,8 @@ const cities = {
         "ls_name": "Banja Luka",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 region capital"
+        "featureclass": "Admin-0 region capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -2064,7 +2109,8 @@ const cities = {
         "ls_name": "George Town1",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-0 region capital"
+        "featureclass": "Admin-0 region capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -2109,7 +2155,8 @@ const cities = {
         "ls_name": "Grand Turk",
         "ls_match": 1,
         "checkme": 3,
-        "featureclass": "Admin-0 region capital"
+        "featureclass": "Admin-0 region capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -2154,7 +2201,8 @@ const cities = {
         "ls_name": "Douglas3",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-0 region capital"
+        "featureclass": "Admin-0 region capital",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -2199,7 +2247,8 @@ const cities = {
         "ls_name": "San Marino",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -2244,7 +2293,8 @@ const cities = {
         "ls_name": "Willemstad",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-0 region capital"
+        "featureclass": "Admin-0 region capital",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -2289,7 +2339,8 @@ const cities = {
         "ls_name": "Oranjestad",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-0 region capital"
+        "featureclass": "Admin-0 region capital",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -2334,7 +2385,8 @@ const cities = {
         "ls_name": "Vaduz",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "ET Polar-Tundra"
       },
       "geometry": {
         "type": "Point",
@@ -2379,7 +2431,8 @@ const cities = {
         "ls_name": "Capitan Arturo Prat Station (Chile)",
         "ls_match": 0,
         "checkme": 3,
-        "featureclass": "Scientific station"
+        "featureclass": "Scientific station",
+        "climate": "ET Polar-Tundra"
       },
       "geometry": {
         "type": "Point",
@@ -2424,7 +2477,8 @@ const cities = {
         "ls_name": "Vicecomodoro Marambio Station (Argentina)",
         "ls_match": 0,
         "checkme": 3,
-        "featureclass": "Scientific station"
+        "featureclass": "Scientific station",
+        "climate": "EF Polar-Frost"
       },
       "geometry": {
         "type": "Point",
@@ -2469,7 +2523,8 @@ const cities = {
         "ls_name": null,
         "ls_match": 2,
         "checkme": 0,
-        "featureclass": "Scientific station"
+        "featureclass": "Scientific station",
+        "climate": "EF Polar-Frost"
       },
       "geometry": {
         "type": "Point",
@@ -2514,7 +2569,8 @@ const cities = {
         "ls_name": "Rothera Station (UK)",
         "ls_match": 0,
         "checkme": 3,
-        "featureclass": "Scientific station"
+        "featureclass": "Scientific station",
+        "climate": "ET Polar-Tundra"
       },
       "geometry": {
         "type": "Point",
@@ -2559,7 +2615,8 @@ const cities = {
         "ls_name": "Palmer Station (USA)",
         "ls_match": 0,
         "checkme": 3,
-        "featureclass": "Scientific station"
+        "featureclass": "Scientific station",
+        "climate": "EF Polar-Frost"
       },
       "geometry": {
         "type": "Point",
@@ -2604,7 +2661,8 @@ const cities = {
         "ls_name": "Teniente Rodolfo Marsh Station (Chile)",
         "ls_match": 0,
         "checkme": 3,
-        "featureclass": "Scientific station"
+        "featureclass": "Scientific station",
+        "climate": "EF Polar-Frost"
       },
       "geometry": {
         "type": "Point",
@@ -2649,7 +2707,8 @@ const cities = {
         "ls_name": "Teniente Jubany Station (Argentina)",
         "ls_match": 0,
         "checkme": 3,
-        "featureclass": "Scientific station"
+        "featureclass": "Scientific station",
+        "climate": "EF Polar-Frost"
       },
       "geometry": {
         "type": "Point",
@@ -2694,7 +2753,8 @@ const cities = {
         "ls_name": "King Sejong Station (South Korea)",
         "ls_match": 0,
         "checkme": 3,
-        "featureclass": "Scientific station"
+        "featureclass": "Scientific station",
+        "climate": "EF Polar-Frost"
       },
       "geometry": {
         "type": "Point",
@@ -2739,7 +2799,8 @@ const cities = {
         "ls_name": "Great Wall Station (China)",
         "ls_match": 0,
         "checkme": 3,
-        "featureclass": "Scientific station"
+        "featureclass": "Scientific station",
+        "climate": "ET Polar-Tundra"
       },
       "geometry": {
         "type": "Point",
@@ -2784,7 +2845,8 @@ const cities = {
         "ls_name": "Escudero Station (Chile)",
         "ls_match": 0,
         "checkme": 3,
-        "featureclass": "Scientific station"
+        "featureclass": "Scientific station",
+        "climate": "ET Polar-Tundra"
       },
       "geometry": {
         "type": "Point",
@@ -2829,7 +2891,8 @@ const cities = {
         "ls_name": "Elephant Island, South Shetland Islands",
         "ls_match": 0,
         "checkme": 3,
-        "featureclass": "Scientific station"
+        "featureclass": "Scientific station",
+        "climate": "EF Polar-Frost"
       },
       "geometry": {
         "type": "Point",
@@ -2874,7 +2937,8 @@ const cities = {
         "ls_name": "Scott Base (New Zealand)",
         "ls_match": 0,
         "checkme": 3,
-        "featureclass": "Scientific station"
+        "featureclass": "Scientific station",
+        "climate": "EF Polar-Frost"
       },
       "geometry": {
         "type": "Point",
@@ -2919,7 +2983,8 @@ const cities = {
         "ls_name": null,
         "ls_match": 2,
         "checkme": 0,
-        "featureclass": "Scientific station"
+        "featureclass": "Scientific station",
+        "climate": "EF Polar-Frost"
       },
       "geometry": {
         "type": "Point",
@@ -2964,7 +3029,8 @@ const cities = {
         "ls_name": "Zhongshan Station (China)",
         "ls_match": 0,
         "checkme": 3,
-        "featureclass": "Scientific station"
+        "featureclass": "Scientific station",
+        "climate": "EF Polar-Frost"
       },
       "geometry": {
         "type": "Point",
@@ -3009,7 +3075,8 @@ const cities = {
         "ls_name": "Vostok (Russia)",
         "ls_match": 0,
         "checkme": 3,
-        "featureclass": "Scientific station"
+        "featureclass": "Scientific station",
+        "climate": "EF Polar-Frost"
       },
       "geometry": {
         "type": "Point",
@@ -3054,7 +3121,8 @@ const cities = {
         "ls_name": "Peter I Island (Norway)",
         "ls_match": 0,
         "checkme": 3,
-        "featureclass": "Scientific station"
+        "featureclass": "Scientific station",
+        "climate": "EF Polar-Frost"
       },
       "geometry": {
         "type": "Point",
@@ -3099,7 +3167,8 @@ const cities = {
         "ls_name": "Mirny Station (Russia)",
         "ls_match": 0,
         "checkme": 3,
-        "featureclass": "Scientific station"
+        "featureclass": "Scientific station",
+        "climate": "EF Polar-Frost"
       },
       "geometry": {
         "type": "Point",
@@ -3144,7 +3213,8 @@ const cities = {
         "ls_name": "Mawson Station (Australia)",
         "ls_match": 0,
         "checkme": 3,
-        "featureclass": "Scientific station"
+        "featureclass": "Scientific station",
+        "climate": "EF Polar-Frost"
       },
       "geometry": {
         "type": "Point",
@@ -3189,7 +3259,8 @@ const cities = {
         "ls_name": "Davis Station (Australia)",
         "ls_match": 0,
         "checkme": 3,
-        "featureclass": "Scientific station"
+        "featureclass": "Scientific station",
+        "climate": "ET Polar-Tundra"
       },
       "geometry": {
         "type": "Point",
@@ -3234,7 +3305,8 @@ const cities = {
         "ls_name": "Concordia Research Station (France)",
         "ls_match": 0,
         "checkme": 3,
-        "featureclass": "Scientific station"
+        "featureclass": "Scientific station",
+        "climate": "EF Polar-Frost"
       },
       "geometry": {
         "type": "Point",
@@ -3279,7 +3351,8 @@ const cities = {
         "ls_name": "Casey Station (Australia)",
         "ls_match": 0,
         "checkme": 3,
-        "featureclass": "Scientific station"
+        "featureclass": "Scientific station",
+        "climate": "EF Polar-Frost"
       },
       "geometry": {
         "type": "Point",
@@ -3292,11 +3365,11 @@ const cities = {
         "scalerank": 7,
         "natscale": 20,
         "labelrank": 0,
-        "name": "AmundsenScott South Pole Station",
+        "name": "AmundsenÂ–Scott South Pole Station",
         "namepar": "USA",
         "namealt": null,
         "diffascii": 1,
-        "nameascii": "AmundsenScott South Pole Station",
+        "nameascii": "AmundsenÂ–Scott South Pole Station",
         "adm0cap": 0,
         "capalt": 0,
         "capin": null,
@@ -3321,10 +3394,11 @@ const cities = {
         "rank_min": 1,
         "geonameid": -1,
         "meganame": null,
-        "ls_name": "AmundsenÛÒScott South Pole Station (USA)",
+        "ls_name": "AmundsenÂ‰Ã›Ã’Scott South Pole Station (USA)",
         "ls_match": 0,
         "checkme": 3,
-        "featureclass": "Scientific station"
+        "featureclass": "Scientific station",
+        "climate": "EF Polar-Frost"
       },
       "geometry": {
         "type": "Point",
@@ -3369,7 +3443,8 @@ const cities = {
         "ls_name": "Wasa Station (Sweden)",
         "ls_match": 0,
         "checkme": 3,
-        "featureclass": "Scientific station"
+        "featureclass": "Scientific station",
+        "climate": "EF Polar-Frost"
       },
       "geometry": {
         "type": "Point",
@@ -3414,7 +3489,8 @@ const cities = {
         "ls_name": "Troll Station (Norway)",
         "ls_match": 0,
         "checkme": 3,
-        "featureclass": "Scientific station"
+        "featureclass": "Scientific station",
+        "climate": "EF Polar-Frost"
       },
       "geometry": {
         "type": "Point",
@@ -3459,7 +3535,8 @@ const cities = {
         "ls_name": "Svea Station (Sweden)",
         "ls_match": 0,
         "checkme": 3,
-        "featureclass": "Scientific station"
+        "featureclass": "Scientific station",
+        "climate": "EF Polar-Frost"
       },
       "geometry": {
         "type": "Point",
@@ -3504,7 +3581,8 @@ const cities = {
         "ls_name": "Novolazarevskaya Station (Russia)",
         "ls_match": 0,
         "checkme": 3,
-        "featureclass": "Scientific station"
+        "featureclass": "Scientific station",
+        "climate": "EF Polar-Frost"
       },
       "geometry": {
         "type": "Point",
@@ -3549,7 +3627,8 @@ const cities = {
         "ls_name": "Neumayer (Germany)",
         "ls_match": 0,
         "checkme": 3,
-        "featureclass": "Scientific station"
+        "featureclass": "Scientific station",
+        "climate": "EF Polar-Frost"
       },
       "geometry": {
         "type": "Point",
@@ -3594,7 +3673,8 @@ const cities = {
         "ls_name": "Maitri Station (India)",
         "ls_match": 0,
         "checkme": 3,
-        "featureclass": "Scientific station"
+        "featureclass": "Scientific station",
+        "climate": "EF Polar-Frost"
       },
       "geometry": {
         "type": "Point",
@@ -3639,7 +3719,8 @@ const cities = {
         "ls_name": "Halley Station (UK)",
         "ls_match": 0,
         "checkme": 3,
-        "featureclass": "Scientific station"
+        "featureclass": "Scientific station",
+        "climate": "EF Polar-Frost"
       },
       "geometry": {
         "type": "Point",
@@ -3684,7 +3765,8 @@ const cities = {
         "ls_name": "General Belgrano Station (Argentina)",
         "ls_match": 0,
         "checkme": 3,
-        "featureclass": "Scientific station"
+        "featureclass": "Scientific station",
+        "climate": "EF Polar-Frost"
       },
       "geometry": {
         "type": "Point",
@@ -3729,7 +3811,8 @@ const cities = {
         "ls_name": "Doctor Sobral (Argentina)",
         "ls_match": 0,
         "checkme": 3,
-        "featureclass": "Scientific station"
+        "featureclass": "Scientific station",
+        "climate": "EF Polar-Frost"
       },
       "geometry": {
         "type": "Point",
@@ -3774,7 +3857,8 @@ const cities = {
         "ls_name": "Aboa Station (Finland)",
         "ls_match": 0,
         "checkme": 3,
-        "featureclass": "Scientific station"
+        "featureclass": "Scientific station",
+        "climate": "EF Polar-Frost"
       },
       "geometry": {
         "type": "Point",
@@ -3787,11 +3871,11 @@ const cities = {
         "scalerank": 7,
         "natscale": 20,
         "labelrank": 0,
-        "name": "San Martín Station",
+        "name": "San MartÃ­n Station",
         "namepar": "Argentina",
         "namealt": null,
         "diffascii": 1,
-        "nameascii": "San Martín Station",
+        "nameascii": "San MartÃ­n Station",
         "adm0cap": 0,
         "capalt": 0,
         "capin": null,
@@ -3816,10 +3900,11 @@ const cities = {
         "rank_min": 1,
         "geonameid": -1,
         "meganame": null,
-        "ls_name": "San MartÌðn Station (Argentina)",
+        "ls_name": "San MartÃŒÃ°n Station (Argentina)",
         "ls_match": 0,
         "checkme": 3,
-        "featureclass": "Scientific station"
+        "featureclass": "Scientific station",
+        "climate": "EF Polar-Frost"
       },
       "geometry": {
         "type": "Point",
@@ -3864,7 +3949,8 @@ const cities = {
         "ls_name": "General Bernado O'Higgins Station (Chile)",
         "ls_match": 0,
         "checkme": 3,
-        "featureclass": "Scientific station"
+        "featureclass": "Scientific station",
+        "climate": "EF Polar-Frost"
       },
       "geometry": {
         "type": "Point",
@@ -3909,7 +3995,8 @@ const cities = {
         "ls_name": "Esperanza Station (Argentina)",
         "ls_match": 0,
         "checkme": 3,
-        "featureclass": "Scientific station"
+        "featureclass": "Scientific station",
+        "climate": "ET Polar-Tundra"
       },
       "geometry": {
         "type": "Point",
@@ -3954,7 +4041,8 @@ const cities = {
         "ls_name": "Orcadas Station (Argentina)",
         "ls_match": 0,
         "checkme": 3,
-        "featureclass": "Scientific station"
+        "featureclass": "Scientific station",
+        "climate": "ET Polar-Tundra"
       },
       "geometry": {
         "type": "Point",
@@ -3999,7 +4087,8 @@ const cities = {
         "ls_name": "Signy Island (South Orkney Islands)",
         "ls_match": 0,
         "checkme": 3,
-        "featureclass": "Scientific station"
+        "featureclass": "Scientific station",
+        "climate": "ET Polar-Tundra"
       },
       "geometry": {
         "type": "Point",
@@ -4044,7 +4133,8 @@ const cities = {
         "ls_name": null,
         "ls_match": 0,
         "checkme": 0,
-        "featureclass": "Scientific station"
+        "featureclass": "Scientific station",
+        "climate": "EF Polar-Frost"
       },
       "geometry": {
         "type": "Point",
@@ -4089,7 +4179,8 @@ const cities = {
         "ls_name": null,
         "ls_match": 0,
         "checkme": 0,
-        "featureclass": "Scientific station"
+        "featureclass": "Scientific station",
+        "climate": "EF Polar-Frost"
       },
       "geometry": {
         "type": "Point",
@@ -4134,7 +4225,8 @@ const cities = {
         "ls_name": "Gibraltar",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 region capital"
+        "featureclass": "Admin-0 region capital",
+        "climate": "Csa Temperate-Dry_Summer-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -4179,7 +4271,8 @@ const cities = {
         "ls_name": "Lobamba",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-0 capital alt"
+        "featureclass": "Admin-0 capital alt",
+        "climate": "Cwa Temperate-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -4224,7 +4317,8 @@ const cities = {
         "ls_name": "Edinburgh",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 region capital"
+        "featureclass": "Admin-0 region capital",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -4269,7 +4363,8 @@ const cities = {
         "ls_name": "Cardiff",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-0 region capital"
+        "featureclass": "Admin-0 region capital",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -4314,7 +4409,8 @@ const cities = {
         "ls_name": null,
         "ls_match": 2,
         "checkme": 0,
-        "featureclass": "Admin-0 region capital"
+        "featureclass": "Admin-0 region capital",
+        "climate": "ET Polar-Tundra"
       },
       "geometry": {
         "type": "Point",
@@ -4359,7 +4455,8 @@ const cities = {
         "ls_name": "Luxembourg",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -4404,7 +4501,8 @@ const cities = {
         "ls_name": "Turin",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -4449,7 +4547,8 @@ const cities = {
         "ls_name": "Noumea",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 region capital"
+        "featureclass": "Admin-0 region capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -4494,7 +4593,8 @@ const cities = {
         "ls_name": "Matsuyama",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -4539,7 +4639,8 @@ const cities = {
         "ls_name": "Rennes",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -4566,7 +4667,7 @@ const cities = {
         "sov_a3": "FRA",
         "adm0name": "France",
         "adm0_a3": "FRA",
-        "adm1name": "Midi-Pyrénées",
+        "adm1name": "Midi-PyrÃ©nÃ©es",
         "iso_a2": "FR",
         "note": null,
         "latitude": 43.6199589224,
@@ -4584,7 +4685,8 @@ const cities = {
         "ls_name": "Toulouse",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -4629,7 +4731,8 @@ const cities = {
         "ls_name": "Limoges",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -4674,7 +4777,8 @@ const cities = {
         "ls_name": "Lille",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -4719,7 +4823,8 @@ const cities = {
         "ls_name": "Strasbourg",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -4764,7 +4869,8 @@ const cities = {
         "ls_name": "Batumi",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 region capital"
+        "featureclass": "Admin-0 region capital",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -4809,7 +4915,8 @@ const cities = {
         "ls_name": "Funchal",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 region capital"
+        "featureclass": "Admin-0 region capital",
+        "climate": "Csa Temperate-Dry_Summer-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -4854,7 +4961,8 @@ const cities = {
         "ls_name": "El Fasher",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -4899,7 +5007,8 @@ const cities = {
         "ls_name": "Keetmanshoop",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -4944,7 +5053,8 @@ const cities = {
         "ls_name": "Swakopmund",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -4989,7 +5099,8 @@ const cities = {
         "ls_name": "Genoa",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "Csa Temperate-Dry_Summer-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -5034,7 +5145,8 @@ const cities = {
         "ls_name": "Sukhumi",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 region capital"
+        "featureclass": "Admin-0 region capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -5079,7 +5191,8 @@ const cities = {
         "ls_name": "Palikir",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Af Tropical-Rainforest"
       },
       "geometry": {
         "type": "Point",
@@ -5124,7 +5237,8 @@ const cities = {
         "ls_name": "Majuro",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Af Tropical-Rainforest"
       },
       "geometry": {
         "type": "Point",
@@ -5169,7 +5283,8 @@ const cities = {
         "ls_name": "Agana",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-0 region capital"
+        "featureclass": "Admin-0 region capital",
+        "climate": "Am Tropical-Monsoon"
       },
       "geometry": {
         "type": "Point",
@@ -5214,7 +5329,8 @@ const cities = {
         "ls_name": "Funafuti",
         "ls_match": 0,
         "checkme": 5,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Af Tropical-Rainforest"
       },
       "geometry": {
         "type": "Point",
@@ -5259,7 +5375,8 @@ const cities = {
         "ls_name": "Melekeok",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Af Tropical-Rainforest"
       },
       "geometry": {
         "type": "Point",
@@ -5304,7 +5421,8 @@ const cities = {
         "ls_name": null,
         "ls_match": 2,
         "checkme": 0,
-        "featureclass": "Admin-0 capital alt"
+        "featureclass": "Admin-0 capital alt",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -5349,7 +5467,8 @@ const cities = {
         "ls_name": "Monaco",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Csa Temperate-Dry_Summer-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -5394,7 +5513,8 @@ const cities = {
         "ls_name": "Tarawa",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Af Tropical-Rainforest"
       },
       "geometry": {
         "type": "Point",
@@ -5439,7 +5559,8 @@ const cities = {
         "ls_name": "Moroni",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Af Tropical-Rainforest"
       },
       "geometry": {
         "type": "Point",
@@ -5484,7 +5605,8 @@ const cities = {
         "ls_name": "Macau",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-0 region capital"
+        "featureclass": "Admin-0 region capital",
+        "climate": "Cwa Temperate-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -5529,7 +5651,8 @@ const cities = {
         "ls_name": "Andorra",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -5574,7 +5697,8 @@ const cities = {
         "ls_name": "San Bernardino",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Csa Temperate-Dry_Summer-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -5619,7 +5743,8 @@ const cities = {
         "ls_name": "Bridgeport",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfa Cold-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -5664,7 +5789,8 @@ const cities = {
         "ls_name": "Rochester1",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -5709,7 +5835,8 @@ const cities = {
         "ls_name": "Manchester2",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -5754,7 +5881,8 @@ const cities = {
         "ls_name": "Gujranwala",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -5799,7 +5927,8 @@ const cities = {
         "ls_name": "Incheon",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dwa Cold-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -5844,7 +5973,8 @@ const cities = {
         "ls_name": "Benin City",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -5889,7 +6019,8 @@ const cities = {
         "ls_name": "Xiamen",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -5934,7 +6065,8 @@ const cities = {
         "ls_name": "Nanchong",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cwa Temperate-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -5979,7 +6111,8 @@ const cities = {
         "ls_name": "Neijiang",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cwa Temperate-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -6024,7 +6157,8 @@ const cities = {
         "ls_name": "Nanyang",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cwa Temperate-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -6069,7 +6203,8 @@ const cities = {
         "ls_name": "Jinxi",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dwa Cold-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -6114,7 +6249,8 @@ const cities = {
         "ls_name": "Yantai",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dwa Cold-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -6159,7 +6295,8 @@ const cities = {
         "ls_name": "Zaozhuang",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cwa Temperate-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -6204,7 +6341,8 @@ const cities = {
         "ls_name": "Suzhou",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -6249,7 +6387,8 @@ const cities = {
         "ls_name": "Xuzhou",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cwa Temperate-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -6294,7 +6433,8 @@ const cities = {
         "ls_name": "Wuxi",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -6339,7 +6479,8 @@ const cities = {
         "ls_name": "Jilin",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dwa Cold-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -6384,7 +6525,8 @@ const cities = {
         "ls_name": "Chandigarh",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cwa Temperate-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -6429,7 +6571,8 @@ const cities = {
         "ls_name": "Jammu",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cwa Temperate-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -6474,7 +6617,8 @@ const cities = {
         "ls_name": "Sholapur",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -6519,7 +6663,8 @@ const cities = {
         "ls_name": "Aurangabad2",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -6564,7 +6709,8 @@ const cities = {
         "ls_name": "Nasik",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -6609,7 +6755,8 @@ const cities = {
         "ls_name": "Guwahati",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cwa Temperate-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -6654,7 +6801,8 @@ const cities = {
         "ls_name": "Jullundur",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cwa Temperate-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -6699,7 +6847,8 @@ const cities = {
         "ls_name": "Allahabad",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cwa Temperate-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -6744,7 +6893,8 @@ const cities = {
         "ls_name": "Moradabad",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cwa Temperate-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -6789,7 +6939,8 @@ const cities = {
         "ls_name": "Ghaziabad",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -6834,7 +6985,8 @@ const cities = {
         "ls_name": "Agra",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -6879,7 +7031,8 @@ const cities = {
         "ls_name": "Aligarh",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cwa Temperate-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -6924,7 +7077,8 @@ const cities = {
         "ls_name": "Meerut",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cwa Temperate-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -6969,7 +7123,8 @@ const cities = {
         "ls_name": "Dhanbad",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cwa Temperate-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -7014,7 +7169,8 @@ const cities = {
         "ls_name": "Gwalior",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -7059,7 +7215,8 @@ const cities = {
         "ls_name": "Vadodara",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -7104,7 +7261,8 @@ const cities = {
         "ls_name": "Rajkot",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -7149,7 +7307,8 @@ const cities = {
         "ls_name": "Durazno",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -7194,7 +7353,8 @@ const cities = {
         "ls_name": "International Falls",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -7239,7 +7399,8 @@ const cities = {
         "ls_name": "St. Paul",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -7284,7 +7445,8 @@ const cities = {
         "ls_name": "Billings",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -7329,7 +7491,8 @@ const cities = {
         "ls_name": "Great Falls",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BSk Arid-Steppe-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -7374,7 +7537,8 @@ const cities = {
         "ls_name": "Missoula",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -7419,7 +7583,8 @@ const cities = {
         "ls_name": "Minot",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -7464,7 +7629,8 @@ const cities = {
         "ls_name": "Fargo",
         "ls_match": 1,
         "checkme": 1,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -7509,7 +7675,8 @@ const cities = {
         "ls_name": "Hilo",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Af Tropical-Rainforest"
       },
       "geometry": {
         "type": "Point",
@@ -7554,7 +7721,8 @@ const cities = {
         "ls_name": "Olympia",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Csb Temperate-Dry_Summer-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -7599,7 +7767,8 @@ const cities = {
         "ls_name": "Spokane",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dsb Cold-Dry_Summer-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -7644,7 +7813,8 @@ const cities = {
         "ls_name": "Vancouver1",
         "ls_match": 1,
         "checkme": 1,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Csb Temperate-Dry_Summer-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -7689,7 +7859,8 @@ const cities = {
         "ls_name": "Flagstaff",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dsb Cold-Dry_Summer-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -7734,7 +7905,8 @@ const cities = {
         "ls_name": "Tucson",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -7779,7 +7951,8 @@ const cities = {
         "ls_name": "Santa Barbara2",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Csb Temperate-Dry_Summer-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -7824,7 +7997,8 @@ const cities = {
         "ls_name": "Fresno",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BSk Arid-Steppe-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -7869,7 +8043,8 @@ const cities = {
         "ls_name": "Eureka",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Csb Temperate-Dry_Summer-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -7914,7 +8089,8 @@ const cities = {
         "ls_name": "Colorado Springs",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BSk Arid-Steppe-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -7959,7 +8135,8 @@ const cities = {
         "ls_name": "Reno",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Csb Temperate-Dry_Summer-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -8004,7 +8181,8 @@ const cities = {
         "ls_name": "Elko",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BSk Arid-Steppe-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -8049,7 +8227,8 @@ const cities = {
         "ls_name": "Albuquerque",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BSk Arid-Steppe-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -8094,7 +8273,8 @@ const cities = {
         "ls_name": "Salem2",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Csb Temperate-Dry_Summer-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -8139,7 +8319,8 @@ const cities = {
         "ls_name": "Casper",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -8184,7 +8365,8 @@ const cities = {
         "ls_name": "Topeka",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfa Cold-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -8229,7 +8411,8 @@ const cities = {
         "ls_name": "Kansas City1",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfa Cold-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -8274,7 +8457,8 @@ const cities = {
         "ls_name": "Tulsa",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -8319,7 +8503,8 @@ const cities = {
         "ls_name": "Sioux Falls",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfa Cold-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -8364,7 +8549,8 @@ const cities = {
         "ls_name": "Shreveport",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -8409,7 +8595,8 @@ const cities = {
         "ls_name": "Baton Rouge",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -8454,7 +8641,8 @@ const cities = {
         "ls_name": "Ft. Worth",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -8499,7 +8687,8 @@ const cities = {
         "ls_name": "Corpus Christi",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -8544,7 +8733,8 @@ const cities = {
         "ls_name": "Austin",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -8589,7 +8779,8 @@ const cities = {
         "ls_name": "Amarillo",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BSk Arid-Steppe-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -8634,7 +8825,8 @@ const cities = {
         "ls_name": "El Paso",
         "ls_match": 1,
         "checkme": 1,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BWk Arid-Desert-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -8679,7 +8871,8 @@ const cities = {
         "ls_name": "Laredo",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -8694,7 +8887,7 @@ const cities = {
         "labelrank": 6,
         "name": "Merida",
         "namepar": null,
-        "namealt": "Mérida",
+        "namealt": "MÃ©rida",
         "diffascii": 0,
         "nameascii": "Merida",
         "adm0cap": 0,
@@ -8706,7 +8899,7 @@ const cities = {
         "sov_a3": "VEN",
         "adm0name": "Venezuela",
         "adm0_a3": "VEN",
-        "adm1name": "Mérida",
+        "adm1name": "MÃ©rida",
         "iso_a2": "VE",
         "note": null,
         "latitude": 8.39998984673,
@@ -8724,7 +8917,8 @@ const cities = {
         "ls_name": "Merida",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -8769,7 +8963,8 @@ const cities = {
         "ls_name": "Burlington2",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -8814,7 +9009,8 @@ const cities = {
         "ls_name": "Montgomery",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -8859,7 +9055,8 @@ const cities = {
         "ls_name": "Tallahassee",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -8904,7 +9101,8 @@ const cities = {
         "ls_name": "Orlando",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -8949,7 +9147,8 @@ const cities = {
         "ls_name": "Jacksonville1",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -8994,7 +9193,8 @@ const cities = {
         "ls_name": "Savannah",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -9039,7 +9239,8 @@ const cities = {
         "ls_name": "Columbia3",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -9084,7 +9285,8 @@ const cities = {
         "ls_name": "Indianapolis",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfa Cold-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -9129,7 +9331,8 @@ const cities = {
         "ls_name": "Wilmington1",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -9174,7 +9377,8 @@ const cities = {
         "ls_name": "Knoxville",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -9219,7 +9423,8 @@ const cities = {
         "ls_name": "Richmond1",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -9264,7 +9469,8 @@ const cities = {
         "ls_name": "Charleston2",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -9309,7 +9515,8 @@ const cities = {
         "ls_name": "Baltimore",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -9354,7 +9561,8 @@ const cities = {
         "ls_name": "Syracuse",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -9399,7 +9607,8 @@ const cities = {
         "ls_name": "Puerto Ayacucho",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Am Tropical-Monsoon"
       },
       "geometry": {
         "type": "Point",
@@ -9444,7 +9653,8 @@ const cities = {
         "ls_name": "Port-of-Spain",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Am Tropical-Monsoon"
       },
       "geometry": {
         "type": "Point",
@@ -9489,7 +9699,8 @@ const cities = {
         "ls_name": "Augusta2",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -9534,7 +9745,8 @@ const cities = {
         "ls_name": "Sault Ste. Marie",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -9579,7 +9791,8 @@ const cities = {
         "ls_name": "Atakpame",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -9624,7 +9837,8 @@ const cities = {
         "ls_name": "Sousse",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -9669,7 +9883,8 @@ const cities = {
         "ls_name": "Taizz",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -9714,7 +9929,8 @@ const cities = {
         "ls_name": "Sitka",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -9759,7 +9975,8 @@ const cities = {
         "ls_name": "Lvov",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -9804,7 +10021,8 @@ const cities = {
         "ls_name": "Odessa2",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfa Cold-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -9849,7 +10067,8 @@ const cities = {
         "ls_name": "Zhytomyr",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -9894,7 +10113,8 @@ const cities = {
         "ls_name": "Dnipropetrovsk",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -9939,7 +10159,8 @@ const cities = {
         "ls_name": "Donetsk",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -9984,7 +10205,8 @@ const cities = {
         "ls_name": "Kharkiv",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -10029,7 +10251,8 @@ const cities = {
         "ls_name": "Turkmenbasy",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BWk Arid-Desert-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -10074,7 +10297,8 @@ const cities = {
         "ls_name": "Buxoro",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BSk Arid-Steppe-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -10119,7 +10343,8 @@ const cities = {
         "ls_name": "Nukus",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BWk Arid-Desert-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -10164,7 +10389,8 @@ const cities = {
         "ls_name": "Turkmenabat",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BWk Arid-Desert-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -10209,7 +10435,8 @@ const cities = {
         "ls_name": "Mary",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BWk Arid-Desert-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -10254,7 +10481,8 @@ const cities = {
         "ls_name": "Andijon",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BSk Arid-Steppe-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -10269,7 +10497,7 @@ const cities = {
         "labelrank": 5,
         "name": "Haiphong",
         "namepar": null,
-        "namealt": "Hai Phòng",
+        "namealt": "Hai PhÃ²ng",
         "diffascii": 0,
         "nameascii": "Haiphong",
         "adm0cap": 0,
@@ -10295,11 +10523,12 @@ const cities = {
         "rank_max": 12,
         "rank_min": 11,
         "geonameid": 1581298,
-        "meganame": "Hai Phòng",
+        "meganame": "Hai PhÃ²ng",
         "ls_name": "Haiphong",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cwa Temperate-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -10326,7 +10555,7 @@ const cities = {
         "sov_a3": "VNM",
         "adm0name": "Vietnam",
         "adm0_a3": "VNM",
-        "adm1name": "Ðà N?ng",
+        "adm1name": "ÃÃ  N?ng",
         "iso_a2": "VN",
         "note": null,
         "latitude": 16.0600390818,
@@ -10344,7 +10573,8 @@ const cities = {
         "ls_name": "Da Nang",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Am Tropical-Monsoon"
       },
       "geometry": {
         "type": "Point",
@@ -10389,7 +10619,8 @@ const cities = {
         "ls_name": "Kabwe",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cwa Temperate-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -10434,7 +10665,8 @@ const cities = {
         "ls_name": "Mufulira",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cwa Temperate-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -10479,7 +10711,8 @@ const cities = {
         "ls_name": "Kitwe",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cwa Temperate-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -10524,7 +10757,8 @@ const cities = {
         "ls_name": "Livingstone",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -10569,7 +10803,8 @@ const cities = {
         "ls_name": "Chitungwiza",
         "ls_match": 1,
         "checkme": 2,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cwb Temperate-Dry_Winter-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -10614,7 +10849,8 @@ const cities = {
         "ls_name": "Douala",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Am Tropical-Monsoon"
       },
       "geometry": {
         "type": "Point",
@@ -10659,7 +10895,8 @@ const cities = {
         "ls_name": "Birmingham2",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -10704,7 +10941,8 @@ const cities = {
         "ls_name": "Belfast",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 region capital"
+        "featureclass": "Admin-0 region capital",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -10749,7 +10987,8 @@ const cities = {
         "ls_name": "Izmir",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Csa Temperate-Dry_Summer-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -10794,7 +11033,8 @@ const cities = {
         "ls_name": "Bursa",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Csa Temperate-Dry_Summer-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -10839,7 +11079,8 @@ const cities = {
         "ls_name": "Samsun",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -10884,7 +11125,8 @@ const cities = {
         "ls_name": "Konya",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BSk Arid-Steppe-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -10929,7 +11171,8 @@ const cities = {
         "ls_name": "Adana",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Csa Temperate-Dry_Summer-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -10974,7 +11217,8 @@ const cities = {
         "ls_name": "Gulu",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -11019,7 +11263,8 @@ const cities = {
         "ls_name": "Kigali",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -11064,7 +11309,8 @@ const cities = {
         "ls_name": "Cottica",
         "ls_match": 0,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Am Tropical-Monsoon"
       },
       "geometry": {
         "type": "Point",
@@ -11091,7 +11337,7 @@ const cities = {
         "sov_a3": "ESP",
         "adm0name": "Spain",
         "adm0_a3": "ESP",
-        "adm1name": "Andalucía",
+        "adm1name": "AndalucÃ­a",
         "iso_a2": "ES",
         "note": null,
         "latitude": 37.8799992056,
@@ -11109,7 +11355,8 @@ const cities = {
         "ls_name": "Cordoba2",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BSk Arid-Steppe-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -11154,7 +11401,8 @@ const cities = {
         "ls_name": "Maradi",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -11199,7 +11447,8 @@ const cities = {
         "ls_name": "Tahoua",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -11244,7 +11493,8 @@ const cities = {
         "ls_name": "Constanta",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -11257,7 +11507,7 @@ const cities = {
         "scalerank": 4,
         "natscale": 50,
         "labelrank": 7,
-        "name": "Luleå",
+        "name": "LuleÃ¥",
         "namepar": null,
         "namealt": null,
         "diffascii": 1,
@@ -11289,7 +11539,8 @@ const cities = {
         "ls_name": "Lulea",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfc Cold-Withouth_dry_season-Cold_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -11316,7 +11567,7 @@ const cities = {
         "sov_a3": "SWE",
         "adm0name": "Sweden",
         "adm0_a3": "SWE",
-        "adm1name": "Västernorrland",
+        "adm1name": "VÃ¤sternorrland",
         "iso_a2": "SE",
         "note": null,
         "latitude": 62.4000529166,
@@ -11334,7 +11585,8 @@ const cities = {
         "ls_name": "Sundsvall",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -11379,7 +11631,8 @@ const cities = {
         "ls_name": "Iasi",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -11424,7 +11677,8 @@ const cities = {
         "ls_name": "Surat Thani",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -11469,7 +11723,8 @@ const cities = {
         "ls_name": "Chiang Mai",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -11514,7 +11769,8 @@ const cities = {
         "ls_name": "Nakhon Ratchasima",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -11559,7 +11815,8 @@ const cities = {
         "ls_name": "Mbabane",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Cwa Temperate-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -11604,7 +11861,8 @@ const cities = {
         "ls_name": "Piura",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -11649,7 +11907,8 @@ const cities = {
         "ls_name": "Arequipa",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BWk Arid-Desert-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -11694,7 +11953,8 @@ const cities = {
         "ls_name": "Chimbote",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -11739,7 +11999,8 @@ const cities = {
         "ls_name": "Pucallpa",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Am Tropical-Monsoon"
       },
       "geometry": {
         "type": "Point",
@@ -11784,7 +12045,8 @@ const cities = {
         "ls_name": "Iquitos",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Af Tropical-Rainforest"
       },
       "geometry": {
         "type": "Point",
@@ -11811,7 +12073,7 @@ const cities = {
         "sov_a3": "PER",
         "adm0name": "Peru",
         "adm0_a3": "PER",
-        "adm1name": "Junín",
+        "adm1name": "JunÃ­n",
         "iso_a2": "PE",
         "note": null,
         "latitude": -12.0800003877,
@@ -11829,7 +12091,8 @@ const cities = {
         "ls_name": "Huancayo",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cwb Temperate-Dry_Winter-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -11856,7 +12119,7 @@ const cities = {
         "sov_a3": "PRY",
         "adm0name": "Paraguay",
         "adm0_a3": "PRY",
-        "adm1name": "Alto Paraná",
+        "adm1name": "Alto ParanÃ¡",
         "iso_a2": "PY",
         "note": null,
         "latitude": -25.5166996065,
@@ -11874,7 +12137,8 @@ const cities = {
         "ls_name": null,
         "ls_match": 2,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -11919,7 +12183,8 @@ const cities = {
         "ls_name": "Ponta Delgada",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 region capital"
+        "featureclass": "Admin-0 region capital",
+        "climate": "Csb Temperate-Dry_Summer-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -11964,7 +12229,8 @@ const cities = {
         "ls_name": "Vigo",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -11991,7 +12257,7 @@ const cities = {
         "sov_a3": "ESP",
         "adm0name": "Spain",
         "adm0_a3": "ESP",
-        "adm1name": "País Vasco",
+        "adm1name": "PaÃ­s Vasco",
         "iso_a2": "ES",
         "note": null,
         "latitude": 43.2499815054,
@@ -12009,7 +12275,8 @@ const cities = {
         "ls_name": "Bilbao",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -12054,7 +12321,8 @@ const cities = {
         "ls_name": "Kaolack",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -12099,7 +12367,8 @@ const cities = {
         "ls_name": "Kaedi",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -12144,7 +12413,8 @@ const cities = {
         "ls_name": "Geneina",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -12189,7 +12459,8 @@ const cities = {
         "ls_name": "Medina",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -12234,7 +12505,8 @@ const cities = {
         "ls_name": "Tabuk",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -12279,7 +12551,8 @@ const cities = {
         "ls_name": "Juba",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -12324,7 +12597,8 @@ const cities = {
         "ls_name": "Malakal",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -12369,7 +12643,8 @@ const cities = {
         "ls_name": "Omdurman",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -12414,7 +12689,8 @@ const cities = {
         "ls_name": "El Obeid",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -12459,7 +12735,8 @@ const cities = {
         "ls_name": "The Hague",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital alt"
+        "featureclass": "Admin-0 capital alt",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -12504,7 +12781,8 @@ const cities = {
         "ls_name": "Kristiansand",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -12549,7 +12827,8 @@ const cities = {
         "ls_name": "Ljubljana",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Dfc Cold-Withouth_dry_season-Cold_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -12576,7 +12855,7 @@ const cities = {
         "sov_a3": "SVK",
         "adm0name": "Slovakia",
         "adm0_a3": "SVK",
-        "adm1name": "Bratislavský",
+        "adm1name": "BratislavskÃ½",
         "iso_a2": "SK",
         "note": null,
         "latitude": 48.15001833,
@@ -12594,7 +12873,8 @@ const cities = {
         "ls_name": "Bratislava",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -12639,7 +12919,8 @@ const cities = {
         "ls_name": "Hammerfest",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfc Cold-Withouth_dry_season-Cold_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -12684,7 +12965,8 @@ const cities = {
         "ls_name": "Doha",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -12729,7 +13011,8 @@ const cities = {
         "ls_name": "Quetta",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BSk Arid-Steppe-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -12774,7 +13057,8 @@ const cities = {
         "ls_name": "Larkana",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -12819,7 +13103,8 @@ const cities = {
         "ls_name": "Springbok",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BSk Arid-Steppe-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -12864,7 +13149,8 @@ const cities = {
         "ls_name": "Upington",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -12909,7 +13195,8 @@ const cities = {
         "ls_name": "Worcester2",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BSk Arid-Steppe-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -12954,7 +13241,8 @@ const cities = {
         "ls_name": "George",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -12999,7 +13287,8 @@ const cities = {
         "ls_name": "Tete",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -13044,7 +13333,8 @@ const cities = {
         "ls_name": "Pemba",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -13089,7 +13379,8 @@ const cities = {
         "ls_name": "Nampula",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -13134,7 +13425,8 @@ const cities = {
         "ls_name": "Welkom",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BSk Arid-Steppe-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -13179,7 +13471,8 @@ const cities = {
         "ls_name": "Xai-Xai",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -13224,7 +13517,8 @@ const cities = {
         "ls_name": "Goroka",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Af Tropical-Rainforest"
       },
       "geometry": {
         "type": "Point",
@@ -13269,7 +13563,8 @@ const cities = {
         "ls_name": "Mt. Hagen",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Af Tropical-Rainforest"
       },
       "geometry": {
         "type": "Point",
@@ -13314,7 +13609,8 @@ const cities = {
         "ls_name": "Rabaul",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Af Tropical-Rainforest"
       },
       "geometry": {
         "type": "Point",
@@ -13359,7 +13655,8 @@ const cities = {
         "ls_name": "Lae",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Af Tropical-Rainforest"
       },
       "geometry": {
         "type": "Point",
@@ -13386,7 +13683,7 @@ const cities = {
         "sov_a3": "PAN",
         "adm0name": "Panama",
         "adm0_a3": "PAN",
-        "adm1name": "Chiriquí",
+        "adm1name": "ChiriquÃ­",
         "iso_a2": "PA",
         "note": null,
         "latitude": 8.43332114556,
@@ -13404,7 +13701,8 @@ const cities = {
         "ls_name": "David",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Am Tropical-Monsoon"
       },
       "geometry": {
         "type": "Point",
@@ -13449,7 +13747,8 @@ const cities = {
         "ls_name": "Oujda",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BSk Arid-Steppe-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -13494,7 +13793,8 @@ const cities = {
         "ls_name": "Safi",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Csb Temperate-Dry_Summer-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -13539,7 +13839,8 @@ const cities = {
         "ls_name": "Podgorica",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -13584,7 +13885,8 @@ const cities = {
         "ls_name": "Quelimane",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -13629,7 +13931,8 @@ const cities = {
         "ls_name": "East London",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -13674,7 +13977,8 @@ const cities = {
         "ls_name": "Middelburg1",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BSk Arid-Steppe-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -13719,7 +14023,8 @@ const cities = {
         "ls_name": "Naltchik",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfa Cold-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -13764,7 +14069,8 @@ const cities = {
         "ls_name": "Stavropol",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfa Cold-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -13809,7 +14115,8 @@ const cities = {
         "ls_name": "Ugolnyye Kopi",
         "ls_match": 0,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dsc Cold-Dry_Summer-Cold_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -13854,7 +14161,8 @@ const cities = {
         "ls_name": "Kaliningrad",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -13899,7 +14207,8 @@ const cities = {
         "ls_name": "Pskov",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -13944,7 +14253,8 @@ const cities = {
         "ls_name": "Bryansk",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -13989,7 +14299,8 @@ const cities = {
         "ls_name": "Smolensk",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -14034,7 +14345,8 @@ const cities = {
         "ls_name": "Petrozavodsk",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfc Cold-Withouth_dry_season-Cold_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -14079,7 +14391,8 @@ const cities = {
         "ls_name": "Tver",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -14124,7 +14437,8 @@ const cities = {
         "ls_name": "Vologda",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfc Cold-Withouth_dry_season-Cold_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -14169,7 +14483,8 @@ const cities = {
         "ls_name": "Yaroslave",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -14214,7 +14529,8 @@ const cities = {
         "ls_name": "Rostov1",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfa Cold-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -14259,7 +14575,8 @@ const cities = {
         "ls_name": "Sochi",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -14304,7 +14621,8 @@ const cities = {
         "ls_name": "Krasnodar",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfa Cold-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -14349,7 +14667,8 @@ const cities = {
         "ls_name": "Penza",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -14394,7 +14713,8 @@ const cities = {
         "ls_name": "Ryazan",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -14439,7 +14759,8 @@ const cities = {
         "ls_name": "Voronezh",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -14484,7 +14805,8 @@ const cities = {
         "ls_name": "Magnitogorsk",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -14529,7 +14851,8 @@ const cities = {
         "ls_name": "Chelyabinsk",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -14574,7 +14897,8 @@ const cities = {
         "ls_name": "Vorkuta",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfc Cold-Withouth_dry_season-Cold_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -14619,7 +14943,8 @@ const cities = {
         "ls_name": "Kirov2",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -14664,7 +14989,8 @@ const cities = {
         "ls_name": "Nizhny Tagil",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -14709,7 +15035,8 @@ const cities = {
         "ls_name": "Astrakhan",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BSk Arid-Steppe-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -14754,7 +15081,8 @@ const cities = {
         "ls_name": "Orenburg",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -14799,7 +15127,8 @@ const cities = {
         "ls_name": "Saratov",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -14844,7 +15173,8 @@ const cities = {
         "ls_name": "Ulyanovsk",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -14889,7 +15219,8 @@ const cities = {
         "ls_name": "Omsk",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -14934,7 +15265,8 @@ const cities = {
         "ls_name": "Tyumen",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -14979,7 +15311,8 @@ const cities = {
         "ls_name": "Novokuznetsk",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -15024,7 +15357,8 @@ const cities = {
         "ls_name": "Kemerovo",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -15069,7 +15403,8 @@ const cities = {
         "ls_name": "Groznyy",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfa Cold-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -15114,7 +15449,8 @@ const cities = {
         "ls_name": "Kandy",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Af Tropical-Rainforest"
       },
       "geometry": {
         "type": "Point",
@@ -15159,7 +15495,8 @@ const cities = {
         "ls_name": "Kotte",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital alt"
+        "featureclass": "Admin-0 capital alt",
+        "climate": "Af Tropical-Rainforest"
       },
       "geometry": {
         "type": "Point",
@@ -15204,7 +15541,8 @@ const cities = {
         "ls_name": "Daejeon",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dwa Cold-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -15249,7 +15587,8 @@ const cities = {
         "ls_name": "Gwangju",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfa Cold-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -15294,7 +15633,8 @@ const cities = {
         "ls_name": "Busan",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -15339,7 +15679,8 @@ const cities = {
         "ls_name": "Zamboanga",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -15384,7 +15725,8 @@ const cities = {
         "ls_name": "Laoag",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -15429,7 +15771,8 @@ const cities = {
         "ls_name": "Baguio City",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital alt"
+        "featureclass": "Admin-0 capital alt",
+        "climate": "Cwb Temperate-Dry_Winter-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -15474,7 +15817,8 @@ const cities = {
         "ls_name": "General Santos",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Af Tropical-Rainforest"
       },
       "geometry": {
         "type": "Point",
@@ -15519,7 +15863,8 @@ const cities = {
         "ls_name": "Ust-Ulimsk",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfc Cold-Withouth_dry_season-Cold_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -15564,7 +15909,8 @@ const cities = {
         "ls_name": "Angarsk",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dwc Cold-Dry_Winter-Cold_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -15609,7 +15955,8 @@ const cities = {
         "ls_name": "Abakan",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BSk Arid-Steppe-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -15654,7 +16001,8 @@ const cities = {
         "ls_name": "Norilsk",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfc Cold-Withouth_dry_season-Cold_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -15699,7 +16047,8 @@ const cities = {
         "ls_name": "Khatanga",
         "ls_match": 0,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfc Cold-Withouth_dry_season-Cold_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -15744,7 +16093,8 @@ const cities = {
         "ls_name": "Kyzyl",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -15789,7 +16139,8 @@ const cities = {
         "ls_name": "Ulan Ude",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dwc Cold-Dry_Winter-Cold_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -15834,7 +16185,8 @@ const cities = {
         "ls_name": "Blagoveshchensk",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dwb Cold-Dry_Winter-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -15879,7 +16231,8 @@ const cities = {
         "ls_name": "Bukachacha",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dwc Cold-Dry_Winter-Cold_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -15924,7 +16277,8 @@ const cities = {
         "ls_name": "Dalnegorsk",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dwb Cold-Dry_Winter-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -15969,7 +16323,8 @@ const cities = {
         "ls_name": "Ambarchik",
         "ls_match": 0,
         "checkme": 2,
-        "featureclass": "Historic place"
+        "featureclass": "Historic place",
+        "climate": "ET Polar-Tundra"
       },
       "geometry": {
         "type": "Point",
@@ -16014,7 +16369,8 @@ const cities = {
         "ls_name": null,
         "ls_match": 2,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfa Cold-Withouth_dry_season-Very_Cold_Winter"
       },
       "geometry": {
         "type": "Point",
@@ -16059,7 +16415,8 @@ const cities = {
         "ls_name": null,
         "ls_match": 2,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "ET Polar-Tundra"
       },
       "geometry": {
         "type": "Point",
@@ -16104,7 +16461,8 @@ const cities = {
         "ls_name": "Ust Nera",
         "ls_match": 0,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dwd Cold-Dry_Winter-Very_Cold_Winter"
       },
       "geometry": {
         "type": "Point",
@@ -16149,7 +16507,8 @@ const cities = {
         "ls_name": "Lensk",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfc Cold-Withouth_dry_season-Cold_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -16194,7 +16553,8 @@ const cities = {
         "ls_name": "Aldan",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfc Cold-Withouth_dry_season-Cold_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -16239,7 +16599,8 @@ const cities = {
         "ls_name": "Mirnyy",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfc Cold-Withouth_dry_season-Cold_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -16284,7 +16645,8 @@ const cities = {
         "ls_name": null,
         "ls_match": 2,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfa Cold-Withouth_dry_season-Very_Cold_Winter"
       },
       "geometry": {
         "type": "Point",
@@ -16329,7 +16691,8 @@ const cities = {
         "ls_name": "Okhotsk",
         "ls_match": 0,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dwc Cold-Dry_Winter-Cold_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -16374,7 +16737,8 @@ const cities = {
         "ls_name": "Khabarovsk",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dwb Cold-Dry_Winter-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -16419,7 +16783,8 @@ const cities = {
         "ls_name": "Okha",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -16464,7 +16829,8 @@ const cities = {
         "ls_name": "Yuzhno Sakhalinsk",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -16509,7 +16875,8 @@ const cities = {
         "ls_name": "Mexicali",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -16554,7 +16921,8 @@ const cities = {
         "ls_name": "La Paz1",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -16569,7 +16937,7 @@ const cities = {
         "labelrank": 2,
         "name": "Torreon",
         "namepar": null,
-        "namealt": "Torreón",
+        "namealt": "TorreÃ³n",
         "diffascii": 0,
         "nameascii": "Torreon",
         "adm0cap": 0,
@@ -16595,11 +16963,12 @@ const cities = {
         "rank_max": 12,
         "rank_min": 11,
         "geonameid": 3981254,
-        "meganame": "Torreón",
+        "meganame": "TorreÃ³n",
         "ls_name": "Torreon",
         "ls_match": 1,
         "checkme": 1,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -16614,7 +16983,7 @@ const cities = {
         "labelrank": 2,
         "name": "Culiacan",
         "namepar": null,
-        "namealt": "Culiacán",
+        "namealt": "CuliacÃ¡n",
         "diffascii": 0,
         "nameascii": "Culiacan",
         "adm0cap": 0,
@@ -16640,11 +17009,12 @@ const cities = {
         "rank_max": 11,
         "rank_min": 11,
         "geonameid": 4012176,
-        "meganame": "Culiacán",
+        "meganame": "CuliacÃ¡n",
         "ls_name": "Culiacan",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -16689,7 +17059,8 @@ const cities = {
         "ls_name": "Nogales",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -16734,7 +17105,8 @@ const cities = {
         "ls_name": "Hermosillo",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -16779,7 +17151,8 @@ const cities = {
         "ls_name": "Guaynas",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -16794,7 +17167,7 @@ const cities = {
         "labelrank": 2,
         "name": "San Luis Potosi",
         "namepar": null,
-        "namealt": "San Luis Potosí",
+        "namealt": "San Luis PotosÃ­",
         "diffascii": 0,
         "nameascii": "San Luis Potosi",
         "adm0cap": 0,
@@ -16806,7 +17179,7 @@ const cities = {
         "sov_a3": "MEX",
         "adm0name": "Mexico",
         "adm0_a3": "MEX",
-        "adm1name": "San Luis Potosí",
+        "adm1name": "San Luis PotosÃ­",
         "iso_a2": "MX",
         "note": null,
         "latitude": 22.1699762156,
@@ -16820,11 +17193,12 @@ const cities = {
         "rank_max": 11,
         "rank_min": 11,
         "geonameid": 3985606,
-        "meganame": "San Luis Potosí",
+        "meganame": "San Luis PotosÃ­",
         "ls_name": "San Luis Potosi",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BSk Arid-Steppe-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -16869,7 +17243,8 @@ const cities = {
         "ls_name": "Matamoros",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -16914,7 +17289,8 @@ const cities = {
         "ls_name": "Nuevo Laredo",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -16959,7 +17335,8 @@ const cities = {
         "ls_name": "Colima",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -17004,7 +17381,8 @@ const cities = {
         "ls_name": "Campeche",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -17049,7 +17427,8 @@ const cities = {
         "ls_name": "Oaxaca",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -17064,7 +17443,7 @@ const cities = {
         "labelrank": 2,
         "name": "Leon",
         "namepar": null,
-        "namealt": "León de los Aldamas",
+        "namealt": "LeÃ³n de los Aldamas",
         "diffascii": 0,
         "nameascii": "Leon",
         "adm0cap": 0,
@@ -17090,11 +17469,12 @@ const cities = {
         "rank_max": 12,
         "rank_min": 12,
         "geonameid": 3998655,
-        "meganame": "León de los Aldamas",
+        "meganame": "LeÃ³n de los Aldamas",
         "ls_name": "Leon2",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -17139,7 +17519,8 @@ const cities = {
         "ls_name": "Maiduguri",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -17184,7 +17565,8 @@ const cities = {
         "ls_name": "Port Harcourt",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Am Tropical-Monsoon"
       },
       "geometry": {
         "type": "Point",
@@ -17229,7 +17611,8 @@ const cities = {
         "ls_name": "Makurdi",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -17274,7 +17657,8 @@ const cities = {
         "ls_name": "Ibadan",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -17319,7 +17703,8 @@ const cities = {
         "ls_name": "Ogbomosho",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -17364,7 +17749,8 @@ const cities = {
         "ls_name": "Warri",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Am Tropical-Monsoon"
       },
       "geometry": {
         "type": "Point",
@@ -17409,7 +17795,8 @@ const cities = {
         "ls_name": "Kaduna",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -17454,7 +17841,8 @@ const cities = {
         "ls_name": "Gdansk",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -17467,7 +17855,7 @@ const cities = {
         "scalerank": 4,
         "natscale": 50,
         "labelrank": 5,
-        "name": "Kraków",
+        "name": "KrakÃ³w",
         "namepar": null,
         "namealt": null,
         "diffascii": 1,
@@ -17495,11 +17883,12 @@ const cities = {
         "rank_max": 11,
         "rank_min": 11,
         "geonameid": 3094802,
-        "meganame": "Kraków",
+        "meganame": "KrakÃ³w",
         "ls_name": "Krakow",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -17526,7 +17915,7 @@ const cities = {
         "sov_a3": "MNG",
         "adm0name": "Mongolia",
         "adm0_a3": "MNG",
-        "adm1name": "Ömnögovi",
+        "adm1name": "Ã–mnÃ¶govi",
         "iso_a2": "MN",
         "note": null,
         "latitude": 43.5835528758,
@@ -17544,7 +17933,8 @@ const cities = {
         "ls_name": "Dalandzadgad",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BWk Arid-Desert-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -17589,7 +17979,8 @@ const cities = {
         "ls_name": "Wonsan",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dwa Cold-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -17634,7 +18025,8 @@ const cities = {
         "ls_name": "Sinuiju",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dwa Cold-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -17679,7 +18071,8 @@ const cities = {
         "ls_name": "Dund-Us",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BWk Arid-Desert-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -17724,7 +18117,8 @@ const cities = {
         "ls_name": "Choybalsan",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BSk Arid-Steppe-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -17737,7 +18131,7 @@ const cities = {
         "scalerank": 4,
         "natscale": 50,
         "labelrank": 6,
-        "name": "Lüderitz",
+        "name": "LÃ¼deritz",
         "namepar": null,
         "namealt": "Luderitz",
         "diffascii": 1,
@@ -17766,10 +18160,11 @@ const cities = {
         "rank_min": 6,
         "geonameid": 3355672,
         "meganame": null,
-        "ls_name": "LÌùderitz",
+        "ls_name": "LÃŒÃ¹deritz",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BWk Arid-Desert-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -17814,7 +18209,8 @@ const cities = {
         "ls_name": "Walvis Bay",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -17859,7 +18255,8 @@ const cities = {
         "ls_name": "Mwanza",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -17904,7 +18301,8 @@ const cities = {
         "ls_name": "Morogoro",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -17949,7 +18347,8 @@ const cities = {
         "ls_name": "Dodoma",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital alt"
+        "featureclass": "Admin-0 capital alt",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -17994,7 +18393,8 @@ const cities = {
         "ls_name": "Arusha",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -18039,7 +18439,8 @@ const cities = {
         "ls_name": null,
         "ls_match": 2,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -18084,7 +18485,8 @@ const cities = {
         "ls_name": "Manukau",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -18129,7 +18531,8 @@ const cities = {
         "ls_name": "Hamilton3",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -18174,7 +18577,8 @@ const cities = {
         "ls_name": "Blenheim",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -18219,7 +18623,8 @@ const cities = {
         "ls_name": "Dunedin",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -18264,7 +18669,8 @@ const cities = {
         "ls_name": "Bern",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "ET Polar-Tundra"
       },
       "geometry": {
         "type": "Point",
@@ -18277,7 +18683,7 @@ const cities = {
         "scalerank": 4,
         "natscale": 50,
         "labelrank": 7,
-        "name": "Malmö",
+        "name": "MalmÃ¶",
         "namepar": null,
         "namealt": null,
         "diffascii": 1,
@@ -18291,7 +18697,7 @@ const cities = {
         "sov_a3": "SWE",
         "adm0name": "Sweden",
         "adm0_a3": "SWE",
-        "adm1name": "Skåne",
+        "adm1name": "SkÃ¥ne",
         "iso_a2": "SE",
         "note": null,
         "latitude": 55.5833372183,
@@ -18309,7 +18715,8 @@ const cities = {
         "ls_name": "Malmo",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -18336,7 +18743,7 @@ const cities = {
         "sov_a3": "MAR",
         "adm0name": "Morocco",
         "adm0_a3": "MAR",
-        "adm1name": "Laâyoune - Boujdour - Sakia El Hamra",
+        "adm1name": "LaÃ¢youne - Boujdour - Sakia El Hamra",
         "iso_a2": "MA",
         "note": null,
         "latitude": 27.1499823191,
@@ -18354,7 +18761,8 @@ const cities = {
         "ls_name": "Laayoune",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital alt"
+        "featureclass": "Admin-0 capital alt",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -18399,7 +18807,8 @@ const cities = {
         "ls_name": "Ternate",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Af Tropical-Rainforest"
       },
       "geometry": {
         "type": "Point",
@@ -18444,7 +18853,8 @@ const cities = {
         "ls_name": "Ambon",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Af Tropical-Rainforest"
       },
       "geometry": {
         "type": "Point",
@@ -18489,7 +18899,8 @@ const cities = {
         "ls_name": "Raba",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Am Tropical-Monsoon"
       },
       "geometry": {
         "type": "Point",
@@ -18534,7 +18945,8 @@ const cities = {
         "ls_name": "Jayapura",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Af Tropical-Rainforest"
       },
       "geometry": {
         "type": "Point",
@@ -18579,7 +18991,8 @@ const cities = {
         "ls_name": "Florence3",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "Csa Temperate-Dry_Summer-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -18624,7 +19037,8 @@ const cities = {
         "ls_name": "Catania",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Csa Temperate-Dry_Summer-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -18669,7 +19083,8 @@ const cities = {
         "ls_name": "Pristina",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -18714,7 +19129,8 @@ const cities = {
         "ls_name": "Meru",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -18759,7 +19175,8 @@ const cities = {
         "ls_name": "Eldoret",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -18804,7 +19221,8 @@ const cities = {
         "ls_name": "Banda Aceh",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Af Tropical-Rainforest"
       },
       "geometry": {
         "type": "Point",
@@ -18849,7 +19267,8 @@ const cities = {
         "ls_name": "George Town2",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Af Tropical-Rainforest"
       },
       "geometry": {
         "type": "Point",
@@ -18894,7 +19313,8 @@ const cities = {
         "ls_name": "Zhangye",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BWk Arid-Desert-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -18939,7 +19359,8 @@ const cities = {
         "ls_name": "Wuwei",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BWk Arid-Desert-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -18984,7 +19405,8 @@ const cities = {
         "ls_name": "Dunhuang",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BWk Arid-Desert-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -19029,7 +19451,8 @@ const cities = {
         "ls_name": "Tianshui",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dwa Cold-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -19074,7 +19497,8 @@ const cities = {
         "ls_name": "Dulan",
         "ls_match": 0,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BSk Arid-Steppe-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -19119,7 +19543,8 @@ const cities = {
         "ls_name": "Golmud",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BWk Arid-Desert-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -19164,7 +19589,8 @@ const cities = {
         "ls_name": "Yulin1",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -19209,7 +19635,8 @@ const cities = {
         "ls_name": "Bose",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cwa Temperate-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -19254,7 +19681,8 @@ const cities = {
         "ls_name": "Wuzhou",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -19299,7 +19727,8 @@ const cities = {
         "ls_name": "Lupanshui",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cwb Temperate-Dry_Winter-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -19344,7 +19773,8 @@ const cities = {
         "ls_name": "Quanzhou",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -19389,7 +19819,8 @@ const cities = {
         "ls_name": "Hefei",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -19434,7 +19865,8 @@ const cities = {
         "ls_name": null,
         "ls_match": 0,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cwa Temperate-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -19479,7 +19911,8 @@ const cities = {
         "ls_name": "Zhanjiang",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cwa Temperate-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -19524,7 +19957,8 @@ const cities = {
         "ls_name": "Shaoguan",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -19569,7 +20003,8 @@ const cities = {
         "ls_name": "Balikpapan",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Af Tropical-Rainforest"
       },
       "geometry": {
         "type": "Point",
@@ -19614,7 +20049,8 @@ const cities = {
         "ls_name": "Kuching",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Af Tropical-Rainforest"
       },
       "geometry": {
         "type": "Point",
@@ -19659,7 +20095,8 @@ const cities = {
         "ls_name": "Antsiranana",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -19704,7 +20141,8 @@ const cities = {
         "ls_name": "Fianarantsoa",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -19749,7 +20187,8 @@ const cities = {
         "ls_name": "Mahajanga",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -19794,7 +20233,8 @@ const cities = {
         "ls_name": "Toliara",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -19839,7 +20279,8 @@ const cities = {
         "ls_name": "Surakarta",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Am Tropical-Monsoon"
       },
       "geometry": {
         "type": "Point",
@@ -19884,7 +20325,8 @@ const cities = {
         "ls_name": "Bandar Lampung",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Af Tropical-Rainforest"
       },
       "geometry": {
         "type": "Point",
@@ -19929,7 +20371,8 @@ const cities = {
         "ls_name": "Tanjungpandan",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Af Tropical-Rainforest"
       },
       "geometry": {
         "type": "Point",
@@ -19974,7 +20417,8 @@ const cities = {
         "ls_name": "Malang",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Am Tropical-Monsoon"
       },
       "geometry": {
         "type": "Point",
@@ -20019,7 +20463,8 @@ const cities = {
         "ls_name": "Kupang",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -20064,7 +20509,8 @@ const cities = {
         "ls_name": "Parepare",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Am Tropical-Monsoon"
       },
       "geometry": {
         "type": "Point",
@@ -20109,7 +20555,8 @@ const cities = {
         "ls_name": "Cuenca",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -20136,7 +20583,7 @@ const cities = {
         "sov_a3": "ECU",
         "adm0name": "Ecuador",
         "adm0_a3": "ECU",
-        "adm1name": "Galápagos",
+        "adm1name": "GalÃ¡pagos",
         "iso_a2": "EC",
         "note": null,
         "latitude": -0.53331500357,
@@ -20154,7 +20601,8 @@ const cities = {
         "ls_name": "Santa Cruz",
         "ls_match": 0,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -20181,7 +20629,7 @@ const cities = {
         "sov_a3": "CRI",
         "adm0name": "Costa Rica",
         "adm0_a3": "CRI",
-        "adm1name": "Limón",
+        "adm1name": "LimÃ³n",
         "iso_a2": "CR",
         "note": null,
         "latitude": 10.0000213816,
@@ -20199,7 +20647,8 @@ const cities = {
         "ls_name": "Puerto Limon",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Af Tropical-Rainforest"
       },
       "geometry": {
         "type": "Point",
@@ -20244,7 +20693,8 @@ const cities = {
         "ls_name": "Santiago de Cuba",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -20289,7 +20739,8 @@ const cities = {
         "ls_name": "Santiago2",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -20334,7 +20785,8 @@ const cities = {
         "ls_name": "Manizales",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -20361,7 +20813,7 @@ const cities = {
         "sov_a3": "COL",
         "adm0name": "Colombia",
         "adm0_a3": "COL",
-        "adm1name": "Nariño",
+        "adm1name": "NariÃ±o",
         "iso_a2": "CO",
         "note": null,
         "latitude": 1.21360679006,
@@ -20379,7 +20831,8 @@ const cities = {
         "ls_name": "Pasto",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -20406,7 +20859,7 @@ const cities = {
         "sov_a3": "COL",
         "adm0name": "Colombia",
         "adm0_a3": "COL",
-        "adm1name": "Atlántico",
+        "adm1name": "AtlÃ¡ntico",
         "iso_a2": "CO",
         "note": null,
         "latitude": 10.959988626,
@@ -20424,7 +20877,8 @@ const cities = {
         "ls_name": "Barranquilla",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -20469,7 +20923,8 @@ const cities = {
         "ls_name": "Roseau",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Af Tropical-Rainforest"
       },
       "geometry": {
         "type": "Point",
@@ -20496,7 +20951,7 @@ const cities = {
         "sov_a3": "COD",
         "adm0name": "Congo (Kinshasa)",
         "adm0_a3": "COD",
-        "adm1name": "Équateur",
+        "adm1name": "Ã‰quateur",
         "iso_a2": "CD",
         "note": null,
         "latitude": 0.04003501271,
@@ -20514,7 +20969,8 @@ const cities = {
         "ls_name": "Mbandaka",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Af Tropical-Rainforest"
       },
       "geometry": {
         "type": "Point",
@@ -20559,7 +21015,8 @@ const cities = {
         "ls_name": "Moundou",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -20604,7 +21061,8 @@ const cities = {
         "ls_name": "El Suweis",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -20649,7 +21107,8 @@ const cities = {
         "ls_name": "Bur Said",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -20694,7 +21153,8 @@ const cities = {
         "ls_name": "El Faiyum",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -20739,7 +21199,8 @@ const cities = {
         "ls_name": "Aswan",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -20784,7 +21245,8 @@ const cities = {
         "ls_name": "Asyut",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -20829,7 +21291,8 @@ const cities = {
         "ls_name": "Kisangani",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Af Tropical-Rainforest"
       },
       "geometry": {
         "type": "Point",
@@ -20874,7 +21337,8 @@ const cities = {
         "ls_name": "Assab",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -20919,7 +21383,8 @@ const cities = {
         "ls_name": "Djibouti",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -20964,7 +21429,8 @@ const cities = {
         "ls_name": "Dresden",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -21009,7 +21475,8 @@ const cities = {
         "ls_name": "Xigaze",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dwb Cold-Dry_Winter-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -21054,7 +21521,8 @@ const cities = {
         "ls_name": "Shache",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BWk Arid-Desert-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -21099,7 +21567,8 @@ const cities = {
         "ls_name": "Yining",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BSk Arid-Steppe-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -21144,7 +21613,8 @@ const cities = {
         "ls_name": "Altay",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BSk Arid-Steppe-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -21189,7 +21659,8 @@ const cities = {
         "ls_name": "Putrajaya",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-0 capital alt"
+        "featureclass": "Admin-0 capital alt",
+        "climate": "Af Tropical-Rainforest"
       },
       "geometry": {
         "type": "Point",
@@ -21234,7 +21705,8 @@ const cities = {
         "ls_name": "Shizuishan",
         "ls_match": 1,
         "checkme": 2,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BWk Arid-Desert-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -21279,7 +21751,8 @@ const cities = {
         "ls_name": "Yulin2",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BSk Arid-Steppe-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -21324,7 +21797,8 @@ const cities = {
         "ls_name": "Ankang",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cwa Temperate-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -21369,7 +21843,8 @@ const cities = {
         "ls_name": "Houma2",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BSk Arid-Steppe-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -21414,7 +21889,8 @@ const cities = {
         "ls_name": "Yueyang",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -21459,7 +21935,8 @@ const cities = {
         "ls_name": "Hengyang",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -21504,7 +21981,8 @@ const cities = {
         "ls_name": "Mianyang",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cwa Temperate-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -21549,7 +22027,8 @@ const cities = {
         "ls_name": "Xichang",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cwa Temperate-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -21594,7 +22073,8 @@ const cities = {
         "ls_name": "Baoshan",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cwb Temperate-Dry_Winter-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -21639,7 +22119,8 @@ const cities = {
         "ls_name": "Gejiu",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cwa Temperate-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -21684,7 +22165,8 @@ const cities = {
         "ls_name": "Shijianzhuang",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dwa Cold-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -21729,7 +22211,8 @@ const cities = {
         "ls_name": "Handan",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BSk Arid-Steppe-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -21774,7 +22257,8 @@ const cities = {
         "ls_name": "Anshan",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dwa Cold-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -21819,7 +22303,8 @@ const cities = {
         "ls_name": "Dalian",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dwa Cold-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -21864,7 +22349,8 @@ const cities = {
         "ls_name": "Qingdao",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dwa Cold-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -21909,7 +22395,8 @@ const cities = {
         "ls_name": "Linyi",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dwa Cold-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -21954,7 +22441,8 @@ const cities = {
         "ls_name": "Huaiyin",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cwa Temperate-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -21999,7 +22487,8 @@ const cities = {
         "ls_name": "Wenzhou",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -22044,7 +22533,8 @@ const cities = {
         "ls_name": "Ningbo",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -22089,7 +22579,8 @@ const cities = {
         "ls_name": "Fukuoka",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -22134,7 +22625,8 @@ const cities = {
         "ls_name": "Miyazaki",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -22179,7 +22671,8 @@ const cities = {
         "ls_name": "Naha",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -22224,7 +22717,8 @@ const cities = {
         "ls_name": "Kochi",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -22269,7 +22763,8 @@ const cities = {
         "ls_name": "Gorontalo",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Af Tropical-Rainforest"
       },
       "geometry": {
         "type": "Point",
@@ -22314,7 +22809,8 @@ const cities = {
         "ls_name": "Tongliao",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BSk Arid-Steppe-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -22359,7 +22855,8 @@ const cities = {
         "ls_name": "Hohhot",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BSk Arid-Steppe-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -22404,7 +22901,8 @@ const cities = {
         "ls_name": "Chifeng",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BSk Arid-Steppe-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -22449,7 +22947,8 @@ const cities = {
         "ls_name": "Ulanhot",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dwa Cold-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -22494,7 +22993,8 @@ const cities = {
         "ls_name": "Hailar",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dwb Cold-Dry_Winter-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -22539,7 +23039,8 @@ const cities = {
         "ls_name": "Jiamusi",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dwb Cold-Dry_Winter-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -22584,7 +23085,8 @@ const cities = {
         "ls_name": "Beian",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dwb Cold-Dry_Winter-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -22629,7 +23131,8 @@ const cities = {
         "ls_name": "Daqing",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dwa Cold-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -22674,7 +23177,8 @@ const cities = {
         "ls_name": "Jixi",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dwb Cold-Dry_Winter-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -22719,7 +23223,8 @@ const cities = {
         "ls_name": "Nagoya",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -22764,7 +23269,8 @@ const cities = {
         "ls_name": "Nagano",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfa Cold-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -22809,7 +23315,8 @@ const cities = {
         "ls_name": "Kushiro",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -22854,7 +23361,8 @@ const cities = {
         "ls_name": "Hakodate",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -22899,7 +23407,8 @@ const cities = {
         "ls_name": "Kyoto",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital alt"
+        "featureclass": "Admin-0 capital alt",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -22944,7 +23453,8 @@ const cities = {
         "ls_name": "Sendai",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -22989,7 +23499,8 @@ const cities = {
         "ls_name": "Sakata",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -23034,7 +23545,8 @@ const cities = {
         "ls_name": "Bandundu",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -23061,7 +23573,7 @@ const cities = {
         "sov_a3": "COD",
         "adm0name": "Congo (Kinshasa)",
         "adm0_a3": "COD",
-        "adm1name": "Kasaï-Occidental",
+        "adm1name": "KasaÃ¯-Occidental",
         "iso_a2": "CD",
         "note": null,
         "latitude": -5.89004229851,
@@ -23079,7 +23591,8 @@ const cities = {
         "ls_name": "Kananga",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -23124,7 +23637,8 @@ const cities = {
         "ls_name": "Kasongo",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -23151,7 +23665,7 @@ const cities = {
         "sov_a3": "COD",
         "adm0name": "Congo (Kinshasa)",
         "adm0_a3": "COD",
-        "adm1name": "Kasaï-Oriental",
+        "adm1name": "KasaÃ¯-Oriental",
         "iso_a2": "CD",
         "note": null,
         "latitude": -6.15002642937,
@@ -23169,7 +23683,8 @@ const cities = {
         "ls_name": "Mbuji-Mayi",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -23214,7 +23729,8 @@ const cities = {
         "ls_name": "Kalemie",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -23259,7 +23775,8 @@ const cities = {
         "ls_name": "Butembo",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -23304,7 +23821,8 @@ const cities = {
         "ls_name": "Goma",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -23349,7 +23867,8 @@ const cities = {
         "ls_name": "Mzuzu",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "Cwa Temperate-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -23394,7 +23913,8 @@ const cities = {
         "ls_name": "Blantyre",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -23439,7 +23959,8 @@ const cities = {
         "ls_name": "Quetzaltenango",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Am Tropical-Monsoon"
       },
       "geometry": {
         "type": "Point",
@@ -23484,7 +24005,8 @@ const cities = {
         "ls_name": "Banjul",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -23529,7 +24051,8 @@ const cities = {
         "ls_name": null,
         "ls_match": 0,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -23574,7 +24097,8 @@ const cities = {
         "ls_name": "Srinagar",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -23619,7 +24143,8 @@ const cities = {
         "ls_name": "Vijayawada",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -23664,7 +24189,8 @@ const cities = {
         "ls_name": "Trivandrum",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -23709,7 +24235,8 @@ const cities = {
         "ls_name": "Cochin",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Am Tropical-Monsoon"
       },
       "geometry": {
         "type": "Point",
@@ -23754,7 +24281,8 @@ const cities = {
         "ls_name": "Cuttack",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -23799,7 +24327,8 @@ const cities = {
         "ls_name": "Hubli",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -23844,7 +24373,8 @@ const cities = {
         "ls_name": "Mangalore",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Am Tropical-Monsoon"
       },
       "geometry": {
         "type": "Point",
@@ -23889,7 +24419,8 @@ const cities = {
         "ls_name": "Mysore",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -23934,7 +24465,8 @@ const cities = {
         "ls_name": "Gulbarga",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -23979,7 +24511,8 @@ const cities = {
         "ls_name": "Kolhapur",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -24024,7 +24557,8 @@ const cities = {
         "ls_name": "Nanded",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -24069,7 +24603,8 @@ const cities = {
         "ls_name": "Akola",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -24114,7 +24649,8 @@ const cities = {
         "ls_name": "Guwahati",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cwa Temperate-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -24159,7 +24695,8 @@ const cities = {
         "ls_name": "Kayes1",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -24186,7 +24723,7 @@ const cities = {
         "sov_a3": "GAB",
         "adm0name": "Gabon",
         "adm0_a3": "GAB",
-        "adm1name": "Haut-Ogooué",
+        "adm1name": "Haut-OgoouÃ©",
         "iso_a2": "GA",
         "note": null,
         "latitude": -1.63329954133,
@@ -24204,7 +24741,8 @@ const cities = {
         "ls_name": "Franceville",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -24249,7 +24787,8 @@ const cities = {
         "ls_name": "Bordeaux",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -24276,7 +24815,7 @@ const cities = {
         "sov_a3": "FRA",
         "adm0name": "France",
         "adm0_a3": "FRA",
-        "adm1name": "Provence-Alpes-Côte-d'Azur",
+        "adm1name": "Provence-Alpes-CÃ´te-d'Azur",
         "iso_a2": "FR",
         "note": null,
         "latitude": 43.289979064,
@@ -24294,7 +24833,8 @@ const cities = {
         "ls_name": "Marseille",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "Csb Temperate-Dry_Summer-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -24339,7 +24879,8 @@ const cities = {
         "ls_name": "Le Havre",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -24384,7 +24925,8 @@ const cities = {
         "ls_name": "Gao",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -24411,7 +24953,7 @@ const cities = {
         "sov_a3": "CHL",
         "adm0name": "Chile",
         "adm0_a3": "CHL",
-        "adm1name": "Aisén del General Carlos Ibáñez del Campo",
+        "adm1name": "AisÃ©n del General Carlos IbÃ¡Ã±ez del Campo",
         "iso_a2": "CL",
         "note": null,
         "latitude": -45.5699975396,
@@ -24429,7 +24971,8 @@ const cities = {
         "ls_name": "Coihaique",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfc Temperate-Withouth_dry_season-Cold_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -24474,7 +25017,8 @@ const cities = {
         "ls_name": "Arica",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -24519,7 +25063,8 @@ const cities = {
         "ls_name": "Copiapo",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BWk Arid-Desert-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -24564,7 +25109,8 @@ const cities = {
         "ls_name": "La Serena",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BWk Arid-Desert-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -24591,7 +25137,7 @@ const cities = {
         "sov_a3": "CHL",
         "adm0name": "Chile",
         "adm0_a3": "CHL",
-        "adm1name": "Bío-Bío",
+        "adm1name": "BÃ­o-BÃ­o",
         "iso_a2": "CL",
         "note": null,
         "latitude": -37.4600016085,
@@ -24609,7 +25155,8 @@ const cities = {
         "ls_name": "Los Angeles2",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Csb Temperate-Dry_Summer-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -24654,7 +25201,8 @@ const cities = {
         "ls_name": "Narsarsuaq",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "ET Polar-Tundra"
       },
       "geometry": {
         "type": "Point",
@@ -24699,7 +25247,8 @@ const cities = {
         "ls_name": null,
         "ls_match": 2,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "ET Polar-Tundra"
       },
       "geometry": {
         "type": "Point",
@@ -24744,7 +25293,8 @@ const cities = {
         "ls_name": "Upernavik",
         "ls_match": 0,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "ET Polar-Tundra"
       },
       "geometry": {
         "type": "Point",
@@ -24789,7 +25339,8 @@ const cities = {
         "ls_name": "Qaanaq",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "ET Polar-Tundra"
       },
       "geometry": {
         "type": "Point",
@@ -24834,7 +25385,8 @@ const cities = {
         "ls_name": "Nouadhibou",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -24879,7 +25431,8 @@ const cities = {
         "ls_name": "Kayes2",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -24924,7 +25477,8 @@ const cities = {
         "ls_name": "Ayounel el Atrous",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -24951,7 +25505,7 @@ const cities = {
         "sov_a3": "MLI",
         "adm0name": "Mali",
         "adm0_a3": "MLI",
-        "adm1name": "Ségou",
+        "adm1name": "SÃ©gou",
         "iso_a2": "ML",
         "note": null,
         "latitude": 13.4399922882,
@@ -24969,7 +25523,8 @@ const cities = {
         "ls_name": "Segou",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -25014,7 +25569,8 @@ const cities = {
         "ls_name": "Skopje",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -25059,7 +25615,8 @@ const cities = {
         "ls_name": "Al Jawf",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -25104,7 +25661,8 @@ const cities = {
         "ls_name": "Tmassah",
         "ls_match": 0,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -25149,7 +25707,8 @@ const cities = {
         "ls_name": "Misratah",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -25194,7 +25753,8 @@ const cities = {
         "ls_name": "Zuwarah",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -25239,7 +25799,8 @@ const cities = {
         "ls_name": "Kirkuk",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -25284,7 +25845,8 @@ const cities = {
         "ls_name": "Mosul",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -25329,7 +25891,8 @@ const cities = {
         "ls_name": "An Najaf",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -25374,7 +25937,8 @@ const cities = {
         "ls_name": "Bahir Dar",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Csb Temperate-Dry_Summer-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -25419,7 +25983,8 @@ const cities = {
         "ls_name": "Mekele",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -25464,7 +26029,8 @@ const cities = {
         "ls_name": "Dire Dawa",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -25509,7 +26075,8 @@ const cities = {
         "ls_name": "Rovaniemi",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfc Cold-Withouth_dry_season-Cold_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -25554,7 +26121,8 @@ const cities = {
         "ls_name": "Vaasa",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfc Cold-Withouth_dry_season-Cold_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -25599,7 +26167,8 @@ const cities = {
         "ls_name": "Tampere",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfc Cold-Withouth_dry_season-Cold_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -25626,7 +26195,7 @@ const cities = {
         "sov_a3": "KAZ",
         "adm0name": "Kazakhstan",
         "adm0_a3": "KAZ",
-        "adm1name": "Aqtöbe",
+        "adm1name": "AqtÃ¶be",
         "iso_a2": "KZ",
         "note": null,
         "latitude": 50.2800175162,
@@ -25644,7 +26213,8 @@ const cities = {
         "ls_name": "Aqtobe",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfa Cold-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -25689,7 +26259,8 @@ const cities = {
         "ls_name": "Rudny",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -25734,7 +26305,8 @@ const cities = {
         "ls_name": "Qyzylorda",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BWk Arid-Desert-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -25779,7 +26351,8 @@ const cities = {
         "ls_name": "Atyrau",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BSk Arid-Steppe-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -25824,7 +26397,8 @@ const cities = {
         "ls_name": "Ekibastuz",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -25869,7 +26443,8 @@ const cities = {
         "ls_name": "Pavlodar",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -25914,7 +26489,8 @@ const cities = {
         "ls_name": "Semey",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -25959,7 +26535,8 @@ const cities = {
         "ls_name": "Oskemen",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -26004,7 +26581,8 @@ const cities = {
         "ls_name": "Yazd",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BSk Arid-Steppe-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -26049,7 +26627,8 @@ const cities = {
         "ls_name": "Ahwaz",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -26094,7 +26673,8 @@ const cities = {
         "ls_name": "Basra",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -26139,7 +26719,8 @@ const cities = {
         "ls_name": "Bandar-e-Abbas",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -26184,7 +26765,8 @@ const cities = {
         "ls_name": "Hamadan",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -26229,7 +26811,8 @@ const cities = {
         "ls_name": "Tabriz",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dsa Cold-Dry_Summer-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -26274,7 +26857,8 @@ const cities = {
         "ls_name": "Ludhiana",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -26319,7 +26903,8 @@ const cities = {
         "ls_name": "Kota",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -26364,7 +26949,8 @@ const cities = {
         "ls_name": "Jodhpur",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -26409,7 +26995,8 @@ const cities = {
         "ls_name": "Shymkent",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dsa Cold-Dry_Summer-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -26454,7 +27041,8 @@ const cities = {
         "ls_name": "Taraz",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BSk Arid-Steppe-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -26499,7 +27087,8 @@ const cities = {
         "ls_name": "Lucknow",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cwa Temperate-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -26544,7 +27133,8 @@ const cities = {
         "ls_name": "Saharanpur",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cwa Temperate-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -26589,7 +27179,8 @@ const cities = {
         "ls_name": "Ranchi",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cwa Temperate-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -26634,7 +27225,8 @@ const cities = {
         "ls_name": "Bhagalpur",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cwa Temperate-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -26679,7 +27271,8 @@ const cities = {
         "ls_name": "Raipur",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cwa Temperate-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -26724,7 +27317,8 @@ const cities = {
         "ls_name": "Jabalpur",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cwa Temperate-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -26769,7 +27363,8 @@ const cities = {
         "ls_name": "Indore",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -26814,7 +27409,8 @@ const cities = {
         "ls_name": "Pondicherry",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -26859,7 +27455,8 @@ const cities = {
         "ls_name": "Salem3",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cwa Temperate-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -26904,7 +27501,8 @@ const cities = {
         "ls_name": "Tiruchchirappalli",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cwa Temperate-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -26949,7 +27547,8 @@ const cities = {
         "ls_name": "Pointe-Noire",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -26994,7 +27593,8 @@ const cities = {
         "ls_name": "Kankan",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -27039,7 +27639,8 @@ const cities = {
         "ls_name": "Nzerekore",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -27066,7 +27667,7 @@ const cities = {
         "sov_a3": "CIV",
         "adm0name": "Ivory Coast",
         "adm0_a3": "CIV",
-        "adm1name": "Vallée du Bandama",
+        "adm1name": "VallÃ©e du Bandama",
         "iso_a2": "CI",
         "note": null,
         "latitude": 7.68998150526,
@@ -27084,7 +27685,8 @@ const cities = {
         "ls_name": "Bouake",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -27111,7 +27713,7 @@ const cities = {
         "sov_a3": "FRA",
         "adm0name": "France",
         "adm0_a3": "FRA",
-        "adm1name": "La Réunion",
+        "adm1name": "La RÃ©union",
         "iso_a2": "RE",
         "note": null,
         "latitude": -20.8788948376,
@@ -27129,7 +27731,8 @@ const cities = {
         "ls_name": "St.-Denis",
         "ls_match": 1,
         "checkme": 3,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Af Tropical-Rainforest"
       },
       "geometry": {
         "type": "Point",
@@ -27174,7 +27777,8 @@ const cities = {
         "ls_name": "Rio Branco",
         "ls_match": 0,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Af Tropical-Rainforest"
       },
       "geometry": {
         "type": "Point",
@@ -27187,9 +27791,9 @@ const cities = {
         "scalerank": 4,
         "natscale": 50,
         "labelrank": 1,
-        "name": "São Luís",
+        "name": "SÃ£o LuÃ­s",
         "namepar": null,
-        "namealt": "Grande São Luís",
+        "namealt": "Grande SÃ£o LuÃ­s",
         "diffascii": 0,
         "nameascii": "Sao Luis",
         "adm0cap": 0,
@@ -27201,7 +27805,7 @@ const cities = {
         "sov_a3": "BRA",
         "adm0name": "Brazil",
         "adm0_a3": "BRA",
-        "adm1name": "Maranhão",
+        "adm1name": "MaranhÃ£o",
         "iso_a2": "BR",
         "note": null,
         "latitude": -2.51598468131,
@@ -27215,11 +27819,12 @@ const cities = {
         "rank_max": 12,
         "rank_min": 6,
         "geonameid": 3388368,
-        "meganame": "Grande São Luís",
+        "meganame": "Grande SÃ£o LuÃ­s",
         "ls_name": "Sao Luis",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -27246,7 +27851,7 @@ const cities = {
         "sov_a3": "BRA",
         "adm0name": "Brazil",
         "adm0_a3": "BRA",
-        "adm1name": "Rondônia",
+        "adm1name": "RondÃ´nia",
         "iso_a2": "BR",
         "note": null,
         "latitude": -8.75002276727,
@@ -27264,7 +27869,8 @@ const cities = {
         "ls_name": "Porto Velho",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Am Tropical-Monsoon"
       },
       "geometry": {
         "type": "Point",
@@ -27309,7 +27915,8 @@ const cities = {
         "ls_name": "Alvorada",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -27354,7 +27961,8 @@ const cities = {
         "ls_name": "Corumba",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -27399,7 +28007,8 @@ const cities = {
         "ls_name": "Belo Horizonte",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -27444,7 +28053,8 @@ const cities = {
         "ls_name": "Montes Claros",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -27489,7 +28099,8 @@ const cities = {
         "ls_name": "Uberlandia",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cwb Temperate-Dry_Winter-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -27534,7 +28145,8 @@ const cities = {
         "ls_name": "Colider",
         "ls_match": 0,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -27579,7 +28191,8 @@ const cities = {
         "ls_name": "Alta Floresta",
         "ls_match": 0,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -27594,7 +28207,7 @@ const cities = {
         "labelrank": 1,
         "name": "Cuiaba",
         "namepar": null,
-        "namealt": "Cuiabá",
+        "namealt": "CuiabÃ¡",
         "diffascii": 0,
         "nameascii": "Cuiaba",
         "adm0cap": 0,
@@ -27620,11 +28233,12 @@ const cities = {
         "rank_max": 11,
         "rank_min": 10,
         "geonameid": 3465038,
-        "meganame": "Cuiabá",
+        "meganame": "CuiabÃ¡",
         "ls_name": "Cuiaba",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -27669,7 +28283,8 @@ const cities = {
         "ls_name": "Pelotas",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -27714,7 +28329,8 @@ const cities = {
         "ls_name": "Caxias do Sul",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -27741,7 +28357,7 @@ const cities = {
         "sov_a3": "BRA",
         "adm0name": "Brazil",
         "adm0_a3": "BRA",
-        "adm1name": "Paraná",
+        "adm1name": "ParanÃ¡",
         "iso_a2": "BR",
         "note": null,
         "latitude": -25.0900073051,
@@ -27759,7 +28375,8 @@ const cities = {
         "ls_name": "Ponta Grossa",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -27786,7 +28403,7 @@ const cities = {
         "sov_a3": "BRA",
         "adm0name": "Brazil",
         "adm0_a3": "BRA",
-        "adm1name": "Piauí",
+        "adm1name": "PiauÃ­",
         "iso_a2": "BR",
         "note": null,
         "latitude": -5.0950003877,
@@ -27804,7 +28421,8 @@ const cities = {
         "ls_name": "Teresina",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -27819,7 +28437,7 @@ const cities = {
         "labelrank": 1,
         "name": "Maceio",
         "namepar": null,
-        "namealt": "Maceió",
+        "namealt": "MaceiÃ³",
         "diffascii": 0,
         "nameascii": "Maceio",
         "adm0cap": 0,
@@ -27845,11 +28463,12 @@ const cities = {
         "rank_max": 12,
         "rank_min": 11,
         "geonameid": 3395981,
-        "meganame": "Maceió",
+        "meganame": "MaceiÃ³",
         "ls_name": "Maceio",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -27894,7 +28513,8 @@ const cities = {
         "ls_name": "Vitoria da Conquista",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -27939,7 +28559,8 @@ const cities = {
         "ls_name": "Barreiras",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -27966,7 +28587,7 @@ const cities = {
         "sov_a3": "BRA",
         "adm0name": "Brazil",
         "adm0_a3": "BRA",
-        "adm1name": "Espírito Santo",
+        "adm1name": "EspÃ­rito Santo",
         "iso_a2": "BR",
         "note": null,
         "latitude": -20.3676082165,
@@ -27984,7 +28605,8 @@ const cities = {
         "ls_name": "Vila Velha",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Am Tropical-Monsoon"
       },
       "geometry": {
         "type": "Point",
@@ -28029,7 +28651,8 @@ const cities = {
         "ls_name": "Natal",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -28074,7 +28697,8 @@ const cities = {
         "ls_name": "Thompson",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfc Cold-Withouth_dry_season-Cold_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -28119,7 +28743,8 @@ const cities = {
         "ls_name": "Brandon",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -28164,7 +28789,8 @@ const cities = {
         "ls_name": "Fort Smith2",
         "ls_match": 1,
         "checkme": 1,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfc Cold-Withouth_dry_season-Cold_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -28209,7 +28835,8 @@ const cities = {
         "ls_name": "Fort McMurray",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -28254,7 +28881,8 @@ const cities = {
         "ls_name": "Peace River",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -28299,7 +28927,8 @@ const cities = {
         "ls_name": "Fort St. John",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -28344,7 +28973,8 @@ const cities = {
         "ls_name": "Iqaluit",
         "ls_match": 0,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "ET Polar-Tundra"
       },
       "geometry": {
         "type": "Point",
@@ -28389,7 +29019,8 @@ const cities = {
         "ls_name": "Campbridge Bay",
         "ls_match": 0,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "ET Polar-Tundra"
       },
       "geometry": {
         "type": "Point",
@@ -28434,7 +29065,8 @@ const cities = {
         "ls_name": "Kugluktuk",
         "ls_match": 0,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfc Cold-Withouth_dry_season-Cold_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -28479,7 +29111,8 @@ const cities = {
         "ls_name": "Chesterfield Inlet",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "ET Polar-Tundra"
       },
       "geometry": {
         "type": "Point",
@@ -28524,7 +29157,8 @@ const cities = {
         "ls_name": "Arviat",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfc Cold-Withouth_dry_season-Cold_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -28569,7 +29203,8 @@ const cities = {
         "ls_name": "Taloyoak",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "ET Polar-Tundra"
       },
       "geometry": {
         "type": "Point",
@@ -28614,7 +29249,8 @@ const cities = {
         "ls_name": "Igloolik",
         "ls_match": 0,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "ET Polar-Tundra"
       },
       "geometry": {
         "type": "Point",
@@ -28659,7 +29295,8 @@ const cities = {
         "ls_name": "Dawson",
         "ls_match": 0,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfc Cold-Withouth_dry_season-Cold_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -28704,7 +29341,8 @@ const cities = {
         "ls_name": "Timmins",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -28749,7 +29387,8 @@ const cities = {
         "ls_name": "North Bay",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -28776,7 +29415,7 @@ const cities = {
         "sov_a3": "CAN",
         "adm0name": "Canada",
         "adm0_a3": "CAN",
-        "adm1name": "Québec",
+        "adm1name": "QuÃ©bec",
         "iso_a2": "CA",
         "note": null,
         "latitude": 55.2814951773,
@@ -28794,7 +29433,8 @@ const cities = {
         "ls_name": "Kuujjuarapik",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfc Cold-Withouth_dry_season-Cold_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -28821,7 +29461,7 @@ const cities = {
         "sov_a3": "CAN",
         "adm0name": "Canada",
         "adm0_a3": "CAN",
-        "adm1name": "Québec",
+        "adm1name": "QuÃ©bec",
         "iso_a2": "CA",
         "note": null,
         "latitude": 58.1000053092,
@@ -28839,7 +29479,8 @@ const cities = {
         "ls_name": "Kuujjuaq",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfc Cold-Withouth_dry_season-Cold_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -28884,7 +29525,8 @@ const cities = {
         "ls_name": "Sydney2",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -28929,7 +29571,8 @@ const cities = {
         "ls_name": "Labrador City",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfc Cold-Withouth_dry_season-Cold_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -28974,7 +29617,8 @@ const cities = {
         "ls_name": "Ebolowa",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Am Tropical-Monsoon"
       },
       "geometry": {
         "type": "Point",
@@ -29019,7 +29663,8 @@ const cities = {
         "ls_name": "Bambari",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -29064,7 +29709,8 @@ const cities = {
         "ls_name": "Venice",
         "ls_match": 1,
         "checkme": 3,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -29109,7 +29755,8 @@ const cities = {
         "ls_name": "El Calafate",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BSk Arid-Steppe-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -29154,7 +29801,8 @@ const cities = {
         "ls_name": "San Juan2",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -29199,7 +29847,8 @@ const cities = {
         "ls_name": "Rawson",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BWk Arid-Desert-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -29226,7 +29875,7 @@ const cities = {
         "sov_a3": "ARG",
         "adm0name": "Argentina",
         "adm0_a3": "ARG",
-        "adm1name": "Neuquén",
+        "adm1name": "NeuquÃ©n",
         "iso_a2": "AR",
         "note": null,
         "latitude": -38.9500398572,
@@ -29244,7 +29893,8 @@ const cities = {
         "ls_name": "Neuquen",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BWk Arid-Desert-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -29289,7 +29939,8 @@ const cities = {
         "ls_name": "Trinidad2",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Am Tropical-Monsoon"
       },
       "geometry": {
         "type": "Point",
@@ -29334,7 +29985,8 @@ const cities = {
         "ls_name": "Santa Rosa2",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -29361,7 +30013,7 @@ const cities = {
         "sov_a3": "ARG",
         "adm0name": "Argentina",
         "adm0_a3": "ARG",
-        "adm1name": "Río Negro",
+        "adm1name": "RÃ­o Negro",
         "iso_a2": "AR",
         "note": null,
         "latitude": -41.1499572563,
@@ -29379,7 +30031,8 @@ const cities = {
         "ls_name": "San Carlos de Bariloche",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Csb Temperate-Dry_Summer-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -29424,7 +30077,8 @@ const cities = {
         "ls_name": "Salta",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cwb Temperate-Dry_Winter-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -29437,9 +30091,9 @@ const cities = {
         "scalerank": 4,
         "natscale": 50,
         "labelrank": 3,
-        "name": "Tucumán",
+        "name": "TucumÃ¡n",
         "namepar": null,
-        "namealt": "San Miguel De Tucuman|San Miguel de Tucumán",
+        "namealt": "San Miguel De Tucuman|San Miguel de TucumÃ¡n",
         "diffascii": 0,
         "nameascii": "San Miguel de Tucuman",
         "adm0cap": 0,
@@ -29451,7 +30105,7 @@ const cities = {
         "sov_a3": "ARG",
         "adm0name": "Argentina",
         "adm0_a3": "ARG",
-        "adm1name": "Tucumán",
+        "adm1name": "TucumÃ¡n",
         "iso_a2": "AR",
         "note": null,
         "latitude": -26.8160001436,
@@ -29465,11 +30119,12 @@ const cities = {
         "rank_max": 11,
         "rank_min": 11,
         "geonameid": 3836873,
-        "meganame": "San Miguel de Tucumán",
+        "meganame": "San Miguel de TucumÃ¡n",
         "ls_name": "San Miguel de Tucuman",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cwa Temperate-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -29514,7 +30169,8 @@ const cities = {
         "ls_name": "Formosa1",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -29559,7 +30215,8 @@ const cities = {
         "ls_name": "Santa Fe2",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -29604,7 +30261,8 @@ const cities = {
         "ls_name": "Rosario1",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -29631,7 +30289,7 @@ const cities = {
         "sov_a3": "BRA",
         "adm0name": "Brazil",
         "adm0_a3": "BRA",
-        "adm1name": "São Paulo",
+        "adm1name": "SÃ£o Paulo",
         "iso_a2": "BR",
         "note": null,
         "latitude": -22.900011781,
@@ -29649,7 +30307,8 @@ const cities = {
         "ls_name": "Campinas",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cwb Temperate-Dry_Winter-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -29676,7 +30335,7 @@ const cities = {
         "sov_a3": "BRA",
         "adm0name": "Brazil",
         "adm0_a3": "BRA",
-        "adm1name": "São Paulo",
+        "adm1name": "SÃ£o Paulo",
         "iso_a2": "BR",
         "note": null,
         "latitude": -23.4900016085,
@@ -29694,7 +30353,8 @@ const cities = {
         "ls_name": "Sorocaba",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -29721,7 +30381,7 @@ const cities = {
         "sov_a3": "BRA",
         "adm0name": "Brazil",
         "adm0_a3": "BRA",
-        "adm1name": "São Paulo",
+        "adm1name": "SÃ£o Paulo",
         "iso_a2": "BR",
         "note": null,
         "latitude": -21.1700398572,
@@ -29739,7 +30399,8 @@ const cities = {
         "ls_name": "Ribeirao Preto",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cwb Temperate-Dry_Winter-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -29784,7 +30445,8 @@ const cities = {
         "ls_name": "Petrolina",
         "ls_match": 1,
         "checkme": 2,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -29829,7 +30491,8 @@ const cities = {
         "ls_name": "Bamenda",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Am Tropical-Monsoon"
       },
       "geometry": {
         "type": "Point",
@@ -29874,7 +30537,8 @@ const cities = {
         "ls_name": "Garoua",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -29919,7 +30583,8 @@ const cities = {
         "ls_name": "Herat",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -29964,7 +30629,8 @@ const cities = {
         "ls_name": "Mazar-e Sharif",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BWk Arid-Desert-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -29991,7 +30657,7 @@ const cities = {
         "sov_a3": "KHM",
         "adm0name": "Cambodia",
         "adm0_a3": "KHM",
-        "adm1name": "Batdâmbâng",
+        "adm1name": "BatdÃ¢mbÃ¢ng",
         "iso_a2": "KH",
         "note": null,
         "latitude": 13.1000130401,
@@ -30009,7 +30675,8 @@ const cities = {
         "ls_name": "Battambang",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -30036,7 +30703,7 @@ const cities = {
         "sov_a3": "KHM",
         "adm0name": "Cambodia",
         "adm0_a3": "KHM",
-        "adm1name": "Siemréab",
+        "adm1name": "SiemrÃ©ab",
         "iso_a2": "KH",
         "note": null,
         "latitude": 13.3666375925,
@@ -30054,7 +30721,8 @@ const cities = {
         "ls_name": "Siem Reap",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -30099,7 +30767,8 @@ const cities = {
         "ls_name": "Malanje",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -30144,7 +30813,8 @@ const cities = {
         "ls_name": "Banguela",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -30171,7 +30841,7 @@ const cities = {
         "sov_a3": "AGO",
         "adm0name": "Angola",
         "adm0_a3": "AGO",
-        "adm1name": "Huíla",
+        "adm1name": "HuÃ­la",
         "iso_a2": "AO",
         "note": null,
         "latitude": -14.9100085258,
@@ -30189,7 +30859,8 @@ const cities = {
         "ls_name": "Lubango",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cwb Temperate-Dry_Winter-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -30234,7 +30905,8 @@ const cities = {
         "ls_name": "Namibe",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -30279,7 +30951,8 @@ const cities = {
         "ls_name": "Tarija",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cwb Temperate-Dry_Winter-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -30324,7 +30997,8 @@ const cities = {
         "ls_name": "Bridgetown",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -30369,7 +31043,8 @@ const cities = {
         "ls_name": "Annaba",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Csa Temperate-Dry_Summer-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -30414,7 +31089,8 @@ const cities = {
         "ls_name": "Parakou",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -30441,7 +31117,7 @@ const cities = {
         "sov_a3": "BEN",
         "adm0name": "Benin",
         "adm0_a3": "BEN",
-        "adm1name": "Ouémé",
+        "adm1name": "OuÃ©mÃ©",
         "iso_a2": "BJ",
         "note": null,
         "latitude": 6.48331097302,
@@ -30459,7 +31135,8 @@ const cities = {
         "ls_name": "Porto-Novo",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital alt"
+        "featureclass": "Admin-0 capital alt",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -30504,7 +31181,8 @@ const cities = {
         "ls_name": "Constantine",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Csa Temperate-Dry_Summer-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -30549,7 +31227,8 @@ const cities = {
         "ls_name": "Brest2",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -30594,7 +31273,8 @@ const cities = {
         "ls_name": "Khulna",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -30639,7 +31319,8 @@ const cities = {
         "ls_name": "Francistown",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -30684,7 +31365,8 @@ const cities = {
         "ls_name": "Mahalapye",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -30729,7 +31411,8 @@ const cities = {
         "ls_name": "Serowe",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -30774,7 +31457,8 @@ const cities = {
         "ls_name": "Katherine",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -30819,7 +31503,8 @@ const cities = {
         "ls_name": "Busselton",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Csb Temperate-Dry_Summer-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -30864,7 +31549,8 @@ const cities = {
         "ls_name": "Mandurah",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Csa Temperate-Dry_Summer-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -30909,7 +31595,8 @@ const cities = {
         "ls_name": "Broome",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -30954,7 +31641,8 @@ const cities = {
         "ls_name": "Kalgoorlie",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -30999,7 +31687,8 @@ const cities = {
         "ls_name": "Albany4",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Csb Temperate-Dry_Summer-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -31044,7 +31733,8 @@ const cities = {
         "ls_name": "Port Hedland",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -31089,7 +31779,8 @@ const cities = {
         "ls_name": "Karratha",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -31134,7 +31825,8 @@ const cities = {
         "ls_name": "Geraldton1",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Csa Temperate-Dry_Summer-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -31179,7 +31871,8 @@ const cities = {
         "ls_name": "Griffith",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BSk Arid-Steppe-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -31224,7 +31917,8 @@ const cities = {
         "ls_name": "Orange",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -31269,7 +31963,8 @@ const cities = {
         "ls_name": "Dubbo",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -31314,7 +32009,8 @@ const cities = {
         "ls_name": "Armidale",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -31359,7 +32055,8 @@ const cities = {
         "ls_name": "Broken Hill",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BWk Arid-Desert-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -31404,7 +32101,8 @@ const cities = {
         "ls_name": "Port Lincoln",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Csb Temperate-Dry_Summer-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -31449,7 +32147,8 @@ const cities = {
         "ls_name": "Whyalla",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BSk Arid-Steppe-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -31494,7 +32193,8 @@ const cities = {
         "ls_name": "Portland3",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Csb Temperate-Dry_Summer-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -31539,7 +32239,8 @@ const cities = {
         "ls_name": "Bendigo",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -31584,7 +32285,8 @@ const cities = {
         "ls_name": "Wangaratta",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -31629,7 +32331,8 @@ const cities = {
         "ls_name": "Windorah",
         "ls_match": 0,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -31674,7 +32377,8 @@ const cities = {
         "ls_name": "Mount Isa",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -31719,7 +32423,8 @@ const cities = {
         "ls_name": "Rockhampton",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -31764,7 +32469,8 @@ const cities = {
         "ls_name": "Cairns",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Am Tropical-Monsoon"
       },
       "geometry": {
         "type": "Point",
@@ -31809,7 +32515,8 @@ const cities = {
         "ls_name": "Gold Coast",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -31854,7 +32561,8 @@ const cities = {
         "ls_name": "Devonport",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -31899,7 +32607,8 @@ const cities = {
         "ls_name": "Bobo Dioulasso",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -31944,7 +32653,8 @@ const cities = {
         "ls_name": "Rajshahi",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -31989,7 +32699,8 @@ const cities = {
         "ls_name": "Mandalay",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -32034,7 +32745,8 @@ const cities = {
         "ls_name": "Sittwe",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Am Tropical-Monsoon"
       },
       "geometry": {
         "type": "Point",
@@ -32079,7 +32791,8 @@ const cities = {
         "ls_name": "Bujumbura",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -32124,7 +32837,8 @@ const cities = {
         "ls_name": "Pago Pago",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-0 region capital"
+        "featureclass": "Admin-0 region capital",
+        "climate": "Af Tropical-Rainforest"
       },
       "geometry": {
         "type": "Point",
@@ -32169,7 +32883,8 @@ const cities = {
         "ls_name": "Kingstown",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Am Tropical-Monsoon"
       },
       "geometry": {
         "type": "Point",
@@ -32214,7 +32929,8 @@ const cities = {
         "ls_name": "Castries",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -32259,7 +32975,8 @@ const cities = {
         "ls_name": "Basseterre",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Am Tropical-Monsoon"
       },
       "geometry": {
         "type": "Point",
@@ -32304,7 +33021,8 @@ const cities = {
         "ls_name": "Las Palmas",
         "ls_match": 1,
         "checkme": 3,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BWk Arid-Desert-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -32349,7 +33067,8 @@ const cities = {
         "ls_name": "Berbera",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -32394,7 +33113,8 @@ const cities = {
         "ls_name": "Port Louis",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Af Tropical-Rainforest"
       },
       "geometry": {
         "type": "Point",
@@ -32439,7 +33159,8 @@ const cities = {
         "ls_name": "Gaza",
         "ls_match": 1,
         "checkme": 3,
-        "featureclass": "Admin-0 region capital"
+        "featureclass": "Admin-0 region capital",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -32481,10 +33202,11 @@ const cities = {
         "rank_min": 7,
         "geonameid": 3579925,
         "meganame": null,
-        "ls_name": "Saint George?s",
+        "ls_name": "Saint GeorgeÂ‰?s",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Af Tropical-Rainforest"
       },
       "geometry": {
         "type": "Point",
@@ -32529,7 +33251,8 @@ const cities = {
         "ls_name": "Papeete",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-0 region capital"
+        "featureclass": "Admin-0 region capital",
+        "climate": "Am Tropical-Monsoon"
       },
       "geometry": {
         "type": "Point",
@@ -32574,7 +33297,8 @@ const cities = {
         "ls_name": "Manama",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -32619,7 +33343,8 @@ const cities = {
         "ls_name": "Freeport2",
         "ls_match": 1,
         "checkme": 3,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -32664,7 +33389,8 @@ const cities = {
         "ls_name": "Saint John's",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -32709,7 +33435,8 @@ const cities = {
         "ls_name": "Taichung",
         "ls_match": 1,
         "checkme": 1,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -32754,7 +33481,8 @@ const cities = {
         "ls_name": "Kozhikode",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Am Tropical-Monsoon"
       },
       "geometry": {
         "type": "Point",
@@ -32799,7 +33527,8 @@ const cities = {
         "ls_name": "Bhubaneshwar",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -32844,7 +33573,8 @@ const cities = {
         "ls_name": "Jamshedpur",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -32889,7 +33619,8 @@ const cities = {
         "ls_name": "Montevideo",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -32934,7 +33665,8 @@ const cities = {
         "ls_name": "Helena",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -32979,7 +33711,8 @@ const cities = {
         "ls_name": "Bismarck",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -33024,7 +33757,8 @@ const cities = {
         "ls_name": "Boise",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BSk Arid-Steppe-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -33069,7 +33803,8 @@ const cities = {
         "ls_name": "San Jose3",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Csb Temperate-Dry_Summer-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -33114,7 +33849,8 @@ const cities = {
         "ls_name": "Sacramento",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Csa Temperate-Dry_Summer-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -33159,7 +33895,8 @@ const cities = {
         "ls_name": "Las Vegas2",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -33204,7 +33941,8 @@ const cities = {
         "ls_name": "Santa Fe1",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -33249,7 +33987,8 @@ const cities = {
         "ls_name": "Portland2",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Csb Temperate-Dry_Summer-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -33294,7 +34033,8 @@ const cities = {
         "ls_name": "Salt Lake City",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BSk Arid-Steppe-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -33339,7 +34079,8 @@ const cities = {
         "ls_name": "Cheyenne",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BSk Arid-Steppe-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -33384,7 +34125,8 @@ const cities = {
         "ls_name": "Des Moines",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfa Cold-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -33429,7 +34171,8 @@ const cities = {
         "ls_name": "Omaha",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfa Cold-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -33474,7 +34217,8 @@ const cities = {
         "ls_name": "Oklahoma City",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -33519,7 +34263,8 @@ const cities = {
         "ls_name": "Pierre",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BSk Arid-Steppe-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -33564,7 +34309,8 @@ const cities = {
         "ls_name": "San Antonio1",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -33591,7 +34337,7 @@ const cities = {
         "sov_a3": "VEN",
         "adm0name": "Venezuela",
         "adm0_a3": "VEN",
-        "adm1name": "Táchira",
+        "adm1name": "TÃ¡chira",
         "iso_a2": "VE",
         "note": null,
         "latitude": 7.77000246066,
@@ -33609,7 +34355,8 @@ const cities = {
         "ls_name": "San Cristobal",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -33654,7 +34401,8 @@ const cities = {
         "ls_name": "Valencia1",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -33699,7 +34447,8 @@ const cities = {
         "ls_name": "Jackson1",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -33744,7 +34493,8 @@ const cities = {
         "ls_name": "Raleigh",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -33789,7 +34539,8 @@ const cities = {
         "ls_name": "Cleveland",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfa Cold-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -33834,7 +34585,8 @@ const cities = {
         "ls_name": "Cincinnati",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfa Cold-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -33879,7 +34631,8 @@ const cities = {
         "ls_name": "Nashville",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -33924,7 +34677,8 @@ const cities = {
         "ls_name": "Memphis",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -33969,7 +34723,8 @@ const cities = {
         "ls_name": "Norfolk1",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -34014,7 +34769,8 @@ const cities = {
         "ls_name": "Milwaukee",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfa Cold-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -34059,7 +34815,8 @@ const cities = {
         "ls_name": "Buffalo",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -34104,7 +34861,8 @@ const cities = {
         "ls_name": "Pittsburgh",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfa Cold-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -34131,7 +34889,7 @@ const cities = {
         "sov_a3": "VEN",
         "adm0name": "Venezuela",
         "adm0_a3": "VEN",
-        "adm1name": "Bolívar",
+        "adm1name": "BolÃ­var",
         "iso_a2": "VE",
         "note": null,
         "latitude": 8.370017516,
@@ -34149,7 +34907,8 @@ const cities = {
         "ls_name": "Ciudad Guayana",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -34164,7 +34923,7 @@ const cities = {
         "labelrank": 8,
         "name": "Lome",
         "namepar": null,
-        "namealt": "Lomé",
+        "namealt": "LomÃ©",
         "diffascii": 0,
         "nameascii": "Lome",
         "adm0cap": 1,
@@ -34190,11 +34949,12 @@ const cities = {
         "rank_max": 12,
         "rank_min": 11,
         "geonameid": 2365267,
-        "meganame": "Lomé",
+        "meganame": "LomÃ©",
         "ls_name": "Lome",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -34239,7 +34999,8 @@ const cities = {
         "ls_name": "Tunis",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Csa Temperate-Dry_Summer-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -34284,7 +35045,8 @@ const cities = {
         "ls_name": "Kodiak",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfc Cold-Withouth_dry_season-Cold_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -34329,7 +35091,8 @@ const cities = {
         "ls_name": "Cold Bay",
         "ls_match": 0,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfc Cold-Withouth_dry_season-Cold_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -34374,7 +35137,8 @@ const cities = {
         "ls_name": "Bethel",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfc Cold-Withouth_dry_season-Cold_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -34419,7 +35183,8 @@ const cities = {
         "ls_name": "Point Hope",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "ET Polar-Tundra"
       },
       "geometry": {
         "type": "Point",
@@ -34464,7 +35229,8 @@ const cities = {
         "ls_name": "Barrow",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "ET Polar-Tundra"
       },
       "geometry": {
         "type": "Point",
@@ -34509,7 +35275,8 @@ const cities = {
         "ls_name": "Nome",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfc Cold-Withouth_dry_season-Cold_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -34554,7 +35321,8 @@ const cities = {
         "ls_name": "Valdez",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfc Cold-Withouth_dry_season-Cold_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -34599,7 +35367,8 @@ const cities = {
         "ls_name": "Juneau",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -34644,7 +35413,8 @@ const cities = {
         "ls_name": "Fairbanks",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfc Cold-Withouth_dry_season-Cold_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -34689,7 +35459,8 @@ const cities = {
         "ls_name": "Prudhoe Bay",
         "ls_match": 0,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "ET Polar-Tundra"
       },
       "geometry": {
         "type": "Point",
@@ -34734,7 +35505,8 @@ const cities = {
         "ls_name": "Sevastapol",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -34779,7 +35551,8 @@ const cities = {
         "ls_name": "Abu Dhabi",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -34824,7 +35597,8 @@ const cities = {
         "ls_name": "Ashgabat",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "BSk Arid-Steppe-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -34869,7 +35643,8 @@ const cities = {
         "ls_name": "Samarqand",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BSk Arid-Steppe-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -34914,7 +35689,8 @@ const cities = {
         "ls_name": "Lusaka",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Cwa Temperate-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -34959,7 +35735,8 @@ const cities = {
         "ls_name": "Harare",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Cwb Temperate-Dry_Winter-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -35004,7 +35781,8 @@ const cities = {
         "ls_name": "Bulawayo",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -35049,7 +35827,8 @@ const cities = {
         "ls_name": "Dili",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -35094,7 +35873,8 @@ const cities = {
         "ls_name": "Port-Vila",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Af Tropical-Rainforest"
       },
       "geometry": {
         "type": "Point",
@@ -35121,7 +35901,7 @@ const cities = {
         "sov_a3": "HND",
         "adm0name": "Honduras",
         "adm0_a3": "HND",
-        "adm1name": "Francisco Morazán",
+        "adm1name": "Francisco MorazÃ¡n",
         "iso_a2": "HN",
         "note": null,
         "latitude": 14.1020449005,
@@ -35139,7 +35919,8 @@ const cities = {
         "ls_name": "Tegucigalpa",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -35184,7 +35965,8 @@ const cities = {
         "ls_name": "Georgetown1",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Af Tropical-Rainforest"
       },
       "geometry": {
         "type": "Point",
@@ -35197,7 +35979,7 @@ const cities = {
         "scalerank": 3,
         "natscale": 110,
         "labelrank": 8,
-        "name": "Reykjavík",
+        "name": "ReykjavÃ­k",
         "namepar": null,
         "namealt": null,
         "diffascii": 1,
@@ -35211,7 +35993,7 @@ const cities = {
         "sov_a3": "ISL",
         "adm0name": "Iceland",
         "adm0_a3": "ISL",
-        "adm1name": "Suðurnes",
+        "adm1name": "SuÃ°urnes",
         "iso_a2": "IS",
         "note": null,
         "latitude": 64.1500236197,
@@ -35229,7 +36011,8 @@ const cities = {
         "ls_name": "Reykjavik",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Dfc Cold-Withouth_dry_season-Cold_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -35274,7 +36057,8 @@ const cities = {
         "ls_name": "Port-au-Prince",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -35319,7 +36103,8 @@ const cities = {
         "ls_name": "Glasgow2",
         "ls_match": 1,
         "checkme": 2,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -35364,7 +36149,8 @@ const cities = {
         "ls_name": "Kampala",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Am Tropical-Monsoon"
       },
       "geometry": {
         "type": "Point",
@@ -35409,7 +36195,8 @@ const cities = {
         "ls_name": "Aden",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -35454,7 +36241,8 @@ const cities = {
         "ls_name": "Paramaribo",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Af Tropical-Rainforest"
       },
       "geometry": {
         "type": "Point",
@@ -35481,7 +36269,7 @@ const cities = {
         "sov_a3": "ESP",
         "adm0name": "Spain",
         "adm0_a3": "ESP",
-        "adm1name": "Andalucía",
+        "adm1name": "AndalucÃ­a",
         "iso_a2": "ES",
         "note": null,
         "latitude": 37.4050152782,
@@ -35499,7 +36287,8 @@ const cities = {
         "ls_name": "Seville",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Csa Temperate-Dry_Summer-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -35544,7 +36333,8 @@ const cities = {
         "ls_name": "Zinder",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -35589,7 +36379,8 @@ const cities = {
         "ls_name": "Niamey",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -35634,7 +36425,8 @@ const cities = {
         "ls_name": "Port Sudan",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -35679,7 +36471,8 @@ const cities = {
         "ls_name": "Dushanbe",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Csa Temperate-Dry_Summer-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -35724,7 +36517,8 @@ const cities = {
         "ls_name": "Cusco",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cwb Temperate-Dry_Winter-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -35769,7 +36563,8 @@ const cities = {
         "ls_name": "Tacna",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BWk Arid-Desert-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -35814,7 +36609,8 @@ const cities = {
         "ls_name": "Trujillo3",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -35859,7 +36655,8 @@ const cities = {
         "ls_name": "Ica",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -35874,7 +36671,7 @@ const cities = {
         "labelrank": 7,
         "name": "Asuncion",
         "namepar": null,
-        "namealt": "Asunción",
+        "namealt": "AsunciÃ³n",
         "diffascii": 0,
         "nameascii": "Asuncion",
         "adm0cap": 1,
@@ -35886,7 +36683,7 @@ const cities = {
         "sov_a3": "PRY",
         "adm0name": "Paraguay",
         "adm0_a3": "PRY",
-        "adm1name": "Asunción",
+        "adm1name": "AsunciÃ³n",
         "iso_a2": "PY",
         "note": null,
         "latitude": -25.2964029757,
@@ -35900,11 +36697,12 @@ const cities = {
         "rank_max": 12,
         "rank_min": 6,
         "geonameid": 1730025,
-        "meganame": "Asunción",
+        "meganame": "AsunciÃ³n",
         "ls_name": "Asuncion",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -35949,7 +36747,8 @@ const cities = {
         "ls_name": "Managua",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -35994,7 +36793,8 @@ const cities = {
         "ls_name": "Freetown",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Am Tropical-Monsoon"
       },
       "geometry": {
         "type": "Point",
@@ -36039,7 +36839,8 @@ const cities = {
         "ls_name": "Agadez",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -36084,7 +36885,8 @@ const cities = {
         "ls_name": "Niyala",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -36129,7 +36931,8 @@ const cities = {
         "ls_name": "Wau",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -36174,7 +36977,8 @@ const cities = {
         "ls_name": "Dongola",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -36219,7 +37023,8 @@ const cities = {
         "ls_name": "Kassala",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -36232,7 +37037,7 @@ const cities = {
         "scalerank": 3,
         "natscale": 110,
         "labelrank": 7,
-        "name": "Tromsø",
+        "name": "TromsÃ¸",
         "namepar": null,
         "namealt": null,
         "diffascii": 1,
@@ -36264,7 +37069,8 @@ const cities = {
         "ls_name": "Tromso",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfc Cold-Withouth_dry_season-Cold_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -36291,7 +37097,7 @@ const cities = {
         "sov_a3": "NOR",
         "adm0name": "Norway",
         "adm0_a3": "NOR",
-        "adm1name": "Sør-Trøndelag",
+        "adm1name": "SÃ¸r-TrÃ¸ndelag",
         "iso_a2": "NO",
         "note": null,
         "latitude": 63.4166575309,
@@ -36309,7 +37115,8 @@ const cities = {
         "ls_name": "Trondheim",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfc Cold-Withouth_dry_season-Cold_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -36354,7 +37161,8 @@ const cities = {
         "ls_name": "Bergen",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -36399,7 +37207,8 @@ const cities = {
         "ls_name": "Islamabad",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Cwa Temperate-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -36444,7 +37253,8 @@ const cities = {
         "ls_name": "Multan",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -36489,7 +37299,8 @@ const cities = {
         "ls_name": "Hyderabad1",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -36534,7 +37345,8 @@ const cities = {
         "ls_name": "Peshawar",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -36579,7 +37391,8 @@ const cities = {
         "ls_name": "Kathmandu",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Cwa Temperate-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -36624,7 +37437,8 @@ const cities = {
         "ls_name": "Nacala",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -36669,7 +37483,8 @@ const cities = {
         "ls_name": "Bloemfontein",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "BSk Arid-Steppe-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -36714,7 +37529,8 @@ const cities = {
         "ls_name": "Pretoria",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Cwa Temperate-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -36759,7 +37575,8 @@ const cities = {
         "ls_name": "Port Moresby",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -36804,7 +37621,8 @@ const cities = {
         "ls_name": "Honiara",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Af Tropical-Rainforest"
       },
       "geometry": {
         "type": "Point",
@@ -36819,7 +37637,7 @@ const cities = {
         "labelrank": 8,
         "name": "Panama City",
         "namepar": null,
-        "namealt": "Ciudad de Panamá|Panama City|Panama",
+        "namealt": "Ciudad de PanamÃ¡|Panama City|Panama",
         "diffascii": 0,
         "nameascii": "Panama City",
         "adm0cap": 1,
@@ -36845,11 +37663,12 @@ const cities = {
         "rank_max": 12,
         "rank_min": 10,
         "geonameid": 3703443,
-        "meganame": "Ciudad de Panamá (Panama City)",
+        "meganame": "Ciudad de PanamÃ¡ (Panama City)",
         "ls_name": "Panama City1",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -36864,7 +37683,7 @@ const cities = {
         "labelrank": 5,
         "name": "Fez",
         "namepar": null,
-        "namealt": "Fes|Fès",
+        "namealt": "Fes|FÃ¨s",
         "diffascii": 0,
         "nameascii": "Fez",
         "adm0cap": 0,
@@ -36876,7 +37695,7 @@ const cities = {
         "sov_a3": "MAR",
         "adm0name": "Morocco",
         "adm0_a3": "MAR",
-        "adm1name": "Fès - Boulemane",
+        "adm1name": "FÃ¨s - Boulemane",
         "iso_a2": "MA",
         "note": null,
         "latitude": 34.0545996287,
@@ -36890,11 +37709,12 @@ const cities = {
         "rank_max": 12,
         "rank_min": 11,
         "geonameid": 2548885,
-        "meganame": "Fès",
+        "meganame": "FÃ¨s",
         "ls_name": "Fez",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Csa Temperate-Dry_Summer-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -36921,7 +37741,7 @@ const cities = {
         "sov_a3": "MAR",
         "adm0name": "Morocco",
         "adm0_a3": "MAR",
-        "adm1name": "Rabat - Salé - Zemmour - Zaer",
+        "adm1name": "Rabat - SalÃ© - Zemmour - Zaer",
         "iso_a2": "MA",
         "note": null,
         "latitude": 34.0252990916,
@@ -36939,7 +37759,8 @@ const cities = {
         "ls_name": "Rabat",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Csa Temperate-Dry_Summer-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -36984,7 +37805,8 @@ const cities = {
         "ls_name": "Marrakesh",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -37029,7 +37851,8 @@ const cities = {
         "ls_name": "Chisinau",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -37074,7 +37897,8 @@ const cities = {
         "ls_name": "Beira",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -37119,7 +37943,8 @@ const cities = {
         "ls_name": "Port Elizabeth",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -37164,7 +37989,8 @@ const cities = {
         "ls_name": "Maputo",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -37209,7 +38035,8 @@ const cities = {
         "ls_name": "Tomsk",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfc Cold-Withouth_dry_season-Cold_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -37254,7 +38081,8 @@ const cities = {
         "ls_name": "Anadyr",
         "ls_match": 0,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dsc Cold-Dry_Summer-Cold_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -37299,7 +38127,8 @@ const cities = {
         "ls_name": "Murmansk",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfc Cold-Withouth_dry_season-Cold_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -37344,7 +38173,8 @@ const cities = {
         "ls_name": "Archangel",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfc Cold-Withouth_dry_season-Cold_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -37389,7 +38219,8 @@ const cities = {
         "ls_name": "Nizhny Novgorod",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -37434,7 +38265,8 @@ const cities = {
         "ls_name": "Volgograd",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfa Cold-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -37479,7 +38311,8 @@ const cities = {
         "ls_name": "Ufa",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -37524,7 +38357,8 @@ const cities = {
         "ls_name": "Yekaterinburg",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -37569,7 +38403,8 @@ const cities = {
         "ls_name": "Samara",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -37614,7 +38449,8 @@ const cities = {
         "ls_name": "Kazan",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -37659,7 +38495,8 @@ const cities = {
         "ls_name": "Surgut",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfc Cold-Withouth_dry_season-Cold_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -37704,7 +38541,8 @@ const cities = {
         "ls_name": "Barnaul",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -37749,7 +38587,8 @@ const cities = {
         "ls_name": "Novosibirsk",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -37794,7 +38633,8 @@ const cities = {
         "ls_name": "Mogadishu",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -37839,7 +38679,8 @@ const cities = {
         "ls_name": "Muscat",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -37884,7 +38725,8 @@ const cities = {
         "ls_name": "Colombo",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Af Tropical-Rainforest"
       },
       "geometry": {
         "type": "Point",
@@ -37929,7 +38771,8 @@ const cities = {
         "ls_name": "Cebu",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Af Tropical-Rainforest"
       },
       "geometry": {
         "type": "Point",
@@ -37974,7 +38817,8 @@ const cities = {
         "ls_name": "Iloilo",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Am Tropical-Monsoon"
       },
       "geometry": {
         "type": "Point",
@@ -38019,7 +38863,8 @@ const cities = {
         "ls_name": "Davao",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Af Tropical-Rainforest"
       },
       "geometry": {
         "type": "Point",
@@ -38064,7 +38909,8 @@ const cities = {
         "ls_name": "Bratsk",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfc Cold-Withouth_dry_season-Cold_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -38109,7 +38955,8 @@ const cities = {
         "ls_name": "Irkutsk",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dwc Cold-Dry_Winter-Cold_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -38154,7 +39001,8 @@ const cities = {
         "ls_name": "Krasnoyarsk",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfc Cold-Withouth_dry_season-Cold_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -38199,7 +39047,8 @@ const cities = {
         "ls_name": "Dickson",
         "ls_match": 0,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "ET Polar-Tundra"
       },
       "geometry": {
         "type": "Point",
@@ -38244,7 +39093,8 @@ const cities = {
         "ls_name": "Chita",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dwc Cold-Dry_Winter-Cold_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -38289,7 +39139,8 @@ const cities = {
         "ls_name": "Vladivostok",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dwb Cold-Dry_Winter-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -38334,7 +39185,8 @@ const cities = {
         "ls_name": "Nizhneyansk",
         "ls_match": 0,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "ET Polar-Tundra"
       },
       "geometry": {
         "type": "Point",
@@ -38379,7 +39231,8 @@ const cities = {
         "ls_name": "Yakutsk",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfa Cold-Withouth_dry_season-Very_Cold_Winter"
       },
       "geometry": {
         "type": "Point",
@@ -38424,7 +39277,8 @@ const cities = {
         "ls_name": "Tiksi",
         "ls_match": 0,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfc Cold-Withouth_dry_season-Cold_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -38469,7 +39323,8 @@ const cities = {
         "ls_name": "Magadan",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfc Cold-Withouth_dry_season-Cold_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -38514,7 +39369,8 @@ const cities = {
         "ls_name": "Tijuana",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BSk Arid-Steppe-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -38559,7 +39415,8 @@ const cities = {
         "ls_name": "Chihuahua",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -38604,7 +39461,8 @@ const cities = {
         "ls_name": "Mazatlan",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -38649,7 +39507,8 @@ const cities = {
         "ls_name": "Tampico",
         "ls_match": 1,
         "checkme": 2,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -38694,7 +39553,8 @@ const cities = {
         "ls_name": "Acapulco",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -38739,7 +39599,8 @@ const cities = {
         "ls_name": "Veracruz",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -38784,7 +39645,8 @@ const cities = {
         "ls_name": "Tuxtla Gutierrez",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -38829,7 +39691,8 @@ const cities = {
         "ls_name": "Cancun",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -38856,7 +39719,7 @@ const cities = {
         "sov_a3": "MEX",
         "adm0name": "Mexico",
         "adm0_a3": "MEX",
-        "adm1name": "Yucatán",
+        "adm1name": "YucatÃ¡n",
         "iso_a2": "MX",
         "note": null,
         "latitude": 20.9666388133,
@@ -38870,11 +39733,12 @@ const cities = {
         "rank_max": 11,
         "rank_min": 11,
         "geonameid": 3523349,
-        "meganame": "Mérida",
+        "meganame": "MÃ©rida",
         "ls_name": "Merida",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -38919,7 +39783,8 @@ const cities = {
         "ls_name": "Enugu",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -38964,7 +39829,8 @@ const cities = {
         "ls_name": "Sokoto",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -39009,7 +39875,8 @@ const cities = {
         "ls_name": "Perm",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -39054,7 +39921,8 @@ const cities = {
         "ls_name": null,
         "ls_match": 2,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dwc Cold-Dry_Winter-Cold_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -39099,7 +39967,8 @@ const cities = {
         "ls_name": "Ulaanbaatar",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Dwc Cold-Dry_Winter-Cold_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -39144,7 +40013,8 @@ const cities = {
         "ls_name": "Wellington",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -39189,7 +40059,8 @@ const cities = {
         "ls_name": "Mbeya",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -39234,7 +40105,8 @@ const cities = {
         "ls_name": "Windhoek",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -39279,7 +40151,8 @@ const cities = {
         "ls_name": "Grootfontein",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -39324,7 +40197,8 @@ const cities = {
         "ls_name": "Zanzibar",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -39369,7 +40243,8 @@ const cities = {
         "ls_name": "Christchurch",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -39414,7 +40289,8 @@ const cities = {
         "ls_name": "Valencia2",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BSk Arid-Steppe-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -39459,7 +40335,8 @@ const cities = {
         "ls_name": "Palana",
         "ls_match": 0,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfc Cold-Withouth_dry_season-Cold_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -39504,7 +40381,8 @@ const cities = {
         "ls_name": "Petropavlovsk Kamchatskiy",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfc Cold-Withouth_dry_season-Cold_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -39549,7 +40427,8 @@ const cities = {
         "ls_name": "Abuja",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -39594,7 +40473,8 @@ const cities = {
         "ls_name": "Padang",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Af Tropical-Rainforest"
       },
       "geometry": {
         "type": "Point",
@@ -39639,7 +40519,8 @@ const cities = {
         "ls_name": "Bissau",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -39684,7 +40565,8 @@ const cities = {
         "ls_name": "Palermo",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "Csa Temperate-Dry_Summer-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -39729,7 +40611,8 @@ const cities = {
         "ls_name": "Amman",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "BSk Arid-Steppe-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -39774,7 +40657,8 @@ const cities = {
         "ls_name": "Vilnius",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -39819,7 +40703,8 @@ const cities = {
         "ls_name": "Riga",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -39864,7 +40749,8 @@ const cities = {
         "ls_name": "Bishkek",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Dsa Cold-Dry_Summer-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -39909,7 +40795,8 @@ const cities = {
         "ls_name": "Jiayuguan",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BWk Arid-Desert-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -39954,7 +40841,8 @@ const cities = {
         "ls_name": "Xining",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BSk Arid-Steppe-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -39999,7 +40887,8 @@ const cities = {
         "ls_name": "Guilin",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -40044,7 +40933,8 @@ const cities = {
         "ls_name": "Huainan",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -40089,7 +40979,8 @@ const cities = {
         "ls_name": "Shantou",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -40134,7 +41025,8 @@ const cities = {
         "ls_name": "Tarakan",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Af Tropical-Rainforest"
       },
       "geometry": {
         "type": "Point",
@@ -40179,7 +41071,8 @@ const cities = {
         "ls_name": "Mombasa",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -40224,7 +41117,8 @@ const cities = {
         "ls_name": "Maseru",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -40269,7 +41163,8 @@ const cities = {
         "ls_name": "Antananarivo",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Cwb Temperate-Dry_Winter-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -40314,7 +41209,8 @@ const cities = {
         "ls_name": "Semarang",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Am Tropical-Monsoon"
       },
       "geometry": {
         "type": "Point",
@@ -40359,7 +41255,8 @@ const cities = {
         "ls_name": "Palembang",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Af Tropical-Rainforest"
       },
       "geometry": {
         "type": "Point",
@@ -40404,7 +41301,8 @@ const cities = {
         "ls_name": "Bandjarmasin",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Af Tropical-Rainforest"
       },
       "geometry": {
         "type": "Point",
@@ -40449,7 +41347,8 @@ const cities = {
         "ls_name": "Ujungpandang",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Am Tropical-Monsoon"
       },
       "geometry": {
         "type": "Point",
@@ -40476,7 +41375,7 @@ const cities = {
         "sov_a3": "FRA",
         "adm0name": "France",
         "adm0_a3": "FRA",
-        "adm1name": "Rhône-Alpes",
+        "adm1name": "RhÃ´ne-Alpes",
         "iso_a2": "FR",
         "note": null,
         "latitude": 45.7700085643,
@@ -40494,7 +41393,8 @@ const cities = {
         "ls_name": "Lyon",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -40539,7 +41439,8 @@ const cities = {
         "ls_name": "Quito",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Csb Temperate-Dry_Summer-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -40554,7 +41455,7 @@ const cities = {
         "labelrank": 8,
         "name": "San Jose",
         "namepar": null,
-        "namealt": "San José",
+        "namealt": "San JosÃ©",
         "diffascii": 0,
         "nameascii": "San Jose",
         "adm0cap": 1,
@@ -40566,7 +41467,7 @@ const cities = {
         "sov_a3": "CRI",
         "adm0name": "Costa Rica",
         "adm0_a3": "CRI",
-        "adm1name": "San José",
+        "adm1name": "San JosÃ©",
         "iso_a2": "CR",
         "note": null,
         "latitude": 9.93501242974,
@@ -40580,11 +41481,12 @@ const cities = {
         "rank_max": 12,
         "rank_min": 3,
         "geonameid": 3669623,
-        "meganame": "San José",
+        "meganame": "San JosÃ©",
         "ls_name": "San Jose1",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -40629,7 +41531,8 @@ const cities = {
         "ls_name": "San Salvador",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -40674,7 +41577,8 @@ const cities = {
         "ls_name": "Kingston1",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Am Tropical-Monsoon"
       },
       "geometry": {
         "type": "Point",
@@ -40701,7 +41605,7 @@ const cities = {
         "sov_a3": "COL",
         "adm0name": "Colombia",
         "adm0_a3": "COL",
-        "adm1name": "Bolívar",
+        "adm1name": "BolÃ­var",
         "iso_a2": "CO",
         "note": null,
         "latitude": 10.3997385853,
@@ -40719,7 +41623,8 @@ const cities = {
         "ls_name": "Cartagena1",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -40746,7 +41651,7 @@ const cities = {
         "sov_a3": "COL",
         "adm0name": "Colombia",
         "adm0_a3": "COL",
-        "adm1name": "Vaupés",
+        "adm1name": "VaupÃ©s",
         "iso_a2": "CO",
         "note": null,
         "latitude": 1.1983105661,
@@ -40764,7 +41669,8 @@ const cities = {
         "ls_name": "Mitu",
         "ls_match": 0,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Af Tropical-Rainforest"
       },
       "geometry": {
         "type": "Point",
@@ -40791,7 +41697,7 @@ const cities = {
         "sov_a3": "COD",
         "adm0name": "Congo (Kinshasa)",
         "adm0_a3": "COD",
-        "adm1name": "Équateur",
+        "adm1name": "Ã‰quateur",
         "iso_a2": "CD",
         "note": null,
         "latitude": 2.18998130178,
@@ -40809,7 +41715,8 @@ const cities = {
         "ls_name": "Bumba",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Am Tropical-Monsoon"
       },
       "geometry": {
         "type": "Point",
@@ -40824,7 +41731,7 @@ const cities = {
         "labelrank": 7,
         "name": "Ndjamena",
         "namepar": null,
-        "namealt": "N'Djaména",
+        "namealt": "N'DjamÃ©na",
         "diffascii": 0,
         "nameascii": "Ndjamena",
         "adm0cap": 1,
@@ -40850,11 +41757,12 @@ const cities = {
         "rank_max": 11,
         "rank_min": 11,
         "geonameid": 2427123,
-        "meganame": "N'Djaména",
+        "meganame": "N'DjamÃ©na",
         "ls_name": "Ndjamena",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -40881,7 +41789,7 @@ const cities = {
         "sov_a3": "TCD",
         "adm0name": "Chad",
         "adm0_a3": "TCD",
-        "adm1name": "Ouaddaï",
+        "adm1name": "OuaddaÃ¯",
         "iso_a2": "TD",
         "note": null,
         "latitude": 13.8399937123,
@@ -40899,7 +41807,8 @@ const cities = {
         "ls_name": "Abeche",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -40944,7 +41853,8 @@ const cities = {
         "ls_name": "Malabo",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Am Tropical-Monsoon"
       },
       "geometry": {
         "type": "Point",
@@ -40989,7 +41899,8 @@ const cities = {
         "ls_name": "Luxor",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -41034,7 +41945,8 @@ const cities = {
         "ls_name": "Asmara",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -41079,7 +41991,8 @@ const cities = {
         "ls_name": "Zagreb",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -41124,7 +42037,8 @@ const cities = {
         "ls_name": "Tallinn",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -41169,7 +42083,8 @@ const cities = {
         "ls_name": "Lhasa",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BSk Arid-Steppe-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -41214,7 +42129,8 @@ const cities = {
         "ls_name": "Hami",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BWk Arid-Desert-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -41259,7 +42175,8 @@ const cities = {
         "ls_name": "Hotan",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BWk Arid-Desert-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -41304,7 +42221,8 @@ const cities = {
         "ls_name": "Kashi",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BWk Arid-Desert-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -41349,7 +42267,8 @@ const cities = {
         "ls_name": "Yinchuan",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BWk Arid-Desert-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -41394,7 +42313,8 @@ const cities = {
         "ls_name": "Pingxiang2",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -41439,7 +42359,8 @@ const cities = {
         "ls_name": "Nagasaki",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -41484,7 +42405,8 @@ const cities = {
         "ls_name": "Qiqihar",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dwa Cold-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -41529,7 +42451,8 @@ const cities = {
         "ls_name": "Kikwit",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -41574,7 +42497,8 @@ const cities = {
         "ls_name": "Matadi",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -41619,7 +42543,8 @@ const cities = {
         "ls_name": "Kolwezi",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cwa Temperate-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -41664,7 +42589,8 @@ const cities = {
         "ls_name": "Lubumbashi",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cwa Temperate-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -41709,7 +42635,8 @@ const cities = {
         "ls_name": "Lilongwe",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Cwa Temperate-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -41754,7 +42681,8 @@ const cities = {
         "ls_name": "Guatemala",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Cwb Temperate-Dry_Winter-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -41799,7 +42727,8 @@ const cities = {
         "ls_name": "Cayenne",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Am Tropical-Monsoon"
       },
       "geometry": {
         "type": "Point",
@@ -41844,7 +42773,8 @@ const cities = {
         "ls_name": "Libreville",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Am Tropical-Monsoon"
       },
       "geometry": {
         "type": "Point",
@@ -41889,7 +42819,8 @@ const cities = {
         "ls_name": "Visakhapatnam",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -41934,7 +42865,8 @@ const cities = {
         "ls_name": "Suva",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Af Tropical-Rainforest"
       },
       "geometry": {
         "type": "Point",
@@ -41961,7 +42893,7 @@ const cities = {
         "sov_a3": "GAB",
         "adm0name": "Gabon",
         "adm0_a3": "GAB",
-        "adm1name": "Ogooué-Maritime",
+        "adm1name": "OgoouÃ©-Maritime",
         "iso_a2": "GA",
         "note": null,
         "latitude": -0.72002195344,
@@ -41979,7 +42911,8 @@ const cities = {
         "ls_name": "Port-Gentil",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -42024,7 +42957,8 @@ const cities = {
         "ls_name": "Timbuktu",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -42051,7 +42985,7 @@ const cities = {
         "sov_a3": "CHL",
         "adm0name": "Chile",
         "adm0_a3": "CHL",
-        "adm1name": "Magallanes y Antártica Chilena",
+        "adm1name": "Magallanes y AntÃ¡rtica Chilena",
         "iso_a2": "CL",
         "note": null,
         "latitude": -53.1649861464,
@@ -42069,7 +43003,8 @@ const cities = {
         "ls_name": "Punta Arenas",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cfc Temperate-Withouth_dry_season-Cold_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -42096,7 +43031,7 @@ const cities = {
         "sov_a3": "CHL",
         "adm0name": "Chile",
         "adm0_a3": "CHL",
-        "adm1name": "Tarapacá",
+        "adm1name": "TarapacÃ¡",
         "iso_a2": "CL",
         "note": null,
         "latitude": -20.2499926566,
@@ -42114,7 +43049,8 @@ const cities = {
         "ls_name": "Iquique",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BWk Arid-Desert-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -42159,7 +43095,8 @@ const cities = {
         "ls_name": "Antofagasta",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BWk Arid-Desert-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -42174,7 +43111,7 @@ const cities = {
         "labelrank": 3,
         "name": "Valparaiso",
         "namepar": null,
-        "namealt": "Valparaíso",
+        "namealt": "ValparaÃ­so",
         "diffascii": 0,
         "nameascii": "Valparaiso",
         "adm0cap": 0,
@@ -42186,7 +43123,7 @@ const cities = {
         "sov_a3": "CHL",
         "adm0name": "Chile",
         "adm0_a3": "CHL",
-        "adm1name": "Valparaíso",
+        "adm1name": "ValparaÃ­so",
         "iso_a2": "CL",
         "note": null,
         "latitude": -33.0477644666,
@@ -42200,11 +43137,12 @@ const cities = {
         "rank_max": 11,
         "rank_min": 6,
         "geonameid": 3445575,
-        "meganame": "Valparaíso",
+        "meganame": "ValparaÃ­so",
         "ls_name": "Valparaiso2",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital alt"
+        "featureclass": "Admin-0 capital alt",
+        "climate": "Csb Temperate-Dry_Summer-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -42231,7 +43169,7 @@ const cities = {
         "sov_a3": "CHL",
         "adm0name": "Chile",
         "adm0_a3": "CHL",
-        "adm1name": "Los Ríos",
+        "adm1name": "Los RÃ­os",
         "iso_a2": "CL",
         "note": null,
         "latitude": -39.7950012016,
@@ -42249,7 +43187,8 @@ const cities = {
         "ls_name": "Valdivia",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -42276,7 +43215,7 @@ const cities = {
         "sov_a3": "CHL",
         "adm0name": "Chile",
         "adm0_a3": "CHL",
-        "adm1name": "Bío-Bío",
+        "adm1name": "BÃ­o-BÃ­o",
         "iso_a2": "CL",
         "note": null,
         "latitude": -36.8300142225,
@@ -42294,7 +43233,8 @@ const cities = {
         "ls_name": "Concepcion1",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Csb Temperate-Dry_Summer-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -42339,7 +43279,8 @@ const cities = {
         "ls_name": "Puerto Montt",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -42384,7 +43325,8 @@ const cities = {
         "ls_name": "Nuuk (Godthab)",
         "ls_match": 0,
         "checkme": 0,
-        "featureclass": "Admin-0 region capital"
+        "featureclass": "Admin-0 region capital",
+        "climate": "ET Polar-Tundra"
       },
       "geometry": {
         "type": "Point",
@@ -42429,7 +43371,8 @@ const cities = {
         "ls_name": "Nouakchott",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -42474,7 +43417,8 @@ const cities = {
         "ls_name": "Bamako",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -42519,7 +43463,8 @@ const cities = {
         "ls_name": "Atar",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -42564,7 +43509,8 @@ const cities = {
         "ls_name": "Djenne",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -42609,7 +43555,8 @@ const cities = {
         "ls_name": "Sabha",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -42654,7 +43601,8 @@ const cities = {
         "ls_name": "Banghazi",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -42699,7 +43647,8 @@ const cities = {
         "ls_name": "Thessaloniki",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -42744,7 +43693,8 @@ const cities = {
         "ls_name": "Beirut",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Csa Temperate-Dry_Summer-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -42789,7 +43739,8 @@ const cities = {
         "ls_name": "Tbilisi",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Dfa Cold-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -42834,7 +43785,8 @@ const cities = {
         "ls_name": "Gonder",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -42879,7 +43831,8 @@ const cities = {
         "ls_name": "Astana",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -42924,7 +43877,8 @@ const cities = {
         "ls_name": "Qaraghandy",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -42969,7 +43923,8 @@ const cities = {
         "ls_name": "Almaty",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfa Cold-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -43014,7 +43969,8 @@ const cities = {
         "ls_name": "Isfahan",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BWk Arid-Desert-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -43059,7 +44015,8 @@ const cities = {
         "ls_name": "Shiraz",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BSk Arid-Steppe-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -43104,7 +44061,8 @@ const cities = {
         "ls_name": "Amritsar",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -43149,7 +44107,8 @@ const cities = {
         "ls_name": "Varanasi",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cwa Temperate-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -43194,7 +44153,8 @@ const cities = {
         "ls_name": null,
         "ls_match": 0,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cwa Temperate-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -43239,7 +44199,8 @@ const cities = {
         "ls_name": null,
         "ls_match": 0,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cwa Temperate-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -43284,7 +44245,8 @@ const cities = {
         "ls_name": "Bhopal",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -43329,7 +44291,8 @@ const cities = {
         "ls_name": "Madurai",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cwb Temperate-Dry_Winter-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -43374,7 +44337,8 @@ const cities = {
         "ls_name": "Coimbatore",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cwb Temperate-Dry_Winter-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -43419,7 +44383,8 @@ const cities = {
         "ls_name": "Vientiane",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -43464,7 +44429,8 @@ const cities = {
         "ls_name": "Brazzaville",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -43509,7 +44475,8 @@ const cities = {
         "ls_name": "Conakry",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Am Tropical-Monsoon"
       },
       "geometry": {
         "type": "Point",
@@ -43554,7 +44521,8 @@ const cities = {
         "ls_name": "Yamoussoukro",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -43599,7 +44567,8 @@ const cities = {
         "ls_name": "Cruzeiro do Sul",
         "ls_match": 1,
         "checkme": 2,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Am Tropical-Monsoon"
       },
       "geometry": {
         "type": "Point",
@@ -43644,7 +44613,8 @@ const cities = {
         "ls_name": "Leticia",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Af Tropical-Rainforest"
       },
       "geometry": {
         "type": "Point",
@@ -43689,7 +44659,8 @@ const cities = {
         "ls_name": "Manaus",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Am Tropical-Monsoon"
       },
       "geometry": {
         "type": "Point",
@@ -43716,7 +44687,7 @@ const cities = {
         "sov_a3": "BRA",
         "adm0name": "Brazil",
         "adm0_a3": "BRA",
-        "adm1name": "Maranhão",
+        "adm1name": "MaranhÃ£o",
         "iso_a2": "BR",
         "note": null,
         "latitude": -4.83300087598,
@@ -43734,7 +44705,8 @@ const cities = {
         "ls_name": "Caxias",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -43761,7 +44733,7 @@ const cities = {
         "sov_a3": "BRA",
         "adm0name": "Brazil",
         "adm0_a3": "BRA",
-        "adm1name": "Pará",
+        "adm1name": "ParÃ¡",
         "iso_a2": "BR",
         "note": null,
         "latitude": -2.43325071321,
@@ -43779,7 +44751,8 @@ const cities = {
         "ls_name": "Santarem",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Am Tropical-Monsoon"
       },
       "geometry": {
         "type": "Point",
@@ -43806,7 +44779,7 @@ const cities = {
         "sov_a3": "BRA",
         "adm0name": "Brazil",
         "adm0_a3": "BRA",
-        "adm1name": "Pará",
+        "adm1name": "ParÃ¡",
         "iso_a2": "BR",
         "note": null,
         "latitude": -5.34997190463,
@@ -43824,7 +44797,8 @@ const cities = {
         "ls_name": "Maraba",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -43851,7 +44825,7 @@ const cities = {
         "sov_a3": "BRA",
         "adm0name": "Brazil",
         "adm0_a3": "BRA",
-        "adm1name": "Rondônia",
+        "adm1name": "RondÃ´nia",
         "iso_a2": "BR",
         "note": null,
         "latitude": -12.7166023571,
@@ -43869,7 +44843,8 @@ const cities = {
         "ls_name": "Vilhena",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -43896,7 +44871,7 @@ const cities = {
         "sov_a3": "BRA",
         "adm0name": "Brazil",
         "adm0_a3": "BRA",
-        "adm1name": "Rondônia",
+        "adm1name": "RondÃ´nia",
         "iso_a2": "BR",
         "note": null,
         "latitude": -10.8333064587,
@@ -43914,7 +44889,8 @@ const cities = {
         "ls_name": "Ji-Parana",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -43959,7 +44935,8 @@ const cities = {
         "ls_name": "Campo Grande",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -43974,7 +44951,7 @@ const cities = {
         "labelrank": 1,
         "name": "Florianopolis",
         "namepar": null,
-        "namealt": "Florianópolis",
+        "namealt": "FlorianÃ³polis",
         "diffascii": 0,
         "nameascii": "Florianopolis",
         "adm0cap": 0,
@@ -44000,11 +44977,12 @@ const cities = {
         "rank_max": 12,
         "rank_min": 9,
         "geonameid": 3463237,
-        "meganame": "Florianópolis",
+        "meganame": "FlorianÃ³polis",
         "ls_name": "Florianopolis",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -44049,7 +45027,8 @@ const cities = {
         "ls_name": "Feira de Santana",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -44094,7 +45073,8 @@ const cities = {
         "ls_name": "Winnipeg",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -44139,7 +45119,8 @@ const cities = {
         "ls_name": "Churchill",
         "ls_match": 0,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfc Cold-Withouth_dry_season-Cold_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -44184,7 +45165,8 @@ const cities = {
         "ls_name": "Regina",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -44229,7 +45211,8 @@ const cities = {
         "ls_name": "Saskatoon",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -44274,7 +45257,8 @@ const cities = {
         "ls_name": "Calgary",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -44319,7 +45303,8 @@ const cities = {
         "ls_name": "Prince Rupert",
         "ls_match": 0,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -44364,7 +45349,8 @@ const cities = {
         "ls_name": "Victoria2",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Csb Temperate-Dry_Summer-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -44409,7 +45395,8 @@ const cities = {
         "ls_name": "Arctic Bay",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "ET Polar-Tundra"
       },
       "geometry": {
         "type": "Point",
@@ -44454,7 +45441,8 @@ const cities = {
         "ls_name": "Resolute",
         "ls_match": 0,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "ET Polar-Tundra"
       },
       "geometry": {
         "type": "Point",
@@ -44499,7 +45487,8 @@ const cities = {
         "ls_name": "Repulse Bay",
         "ls_match": 0,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "ET Polar-Tundra"
       },
       "geometry": {
         "type": "Point",
@@ -44544,7 +45533,8 @@ const cities = {
         "ls_name": "Yellowknife",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dsc Cold-Dry_Summer-Cold_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -44589,7 +45579,8 @@ const cities = {
         "ls_name": "Fort Good Hope",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfc Cold-Withouth_dry_season-Cold_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -44634,7 +45625,8 @@ const cities = {
         "ls_name": "Whitehorse",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfc Cold-Withouth_dry_season-Cold_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -44679,7 +45671,8 @@ const cities = {
         "ls_name": "Boa Vista",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -44692,7 +45685,7 @@ const cities = {
         "scalerank": 3,
         "natscale": 110,
         "labelrank": 1,
-        "name": "Macapá",
+        "name": "MacapÃ¡",
         "namepar": null,
         "namealt": null,
         "diffascii": 0,
@@ -44706,7 +45699,7 @@ const cities = {
         "sov_a3": "BRA",
         "adm0name": "Brazil",
         "adm0_a3": "BRA",
-        "adm1name": "Amapá",
+        "adm1name": "AmapÃ¡",
         "iso_a2": "BR",
         "note": null,
         "latitude": 0.03300701792,
@@ -44724,7 +45717,8 @@ const cities = {
         "ls_name": "Macapa",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -44769,7 +45763,8 @@ const cities = {
         "ls_name": "Ottawa",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -44814,7 +45809,8 @@ const cities = {
         "ls_name": "Fort Severn",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfc Cold-Withouth_dry_season-Cold_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -44859,7 +45855,8 @@ const cities = {
         "ls_name": "Thunder Bay",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfc Cold-Withouth_dry_season-Cold_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -44872,7 +45869,7 @@ const cities = {
         "scalerank": 3,
         "natscale": 110,
         "labelrank": 2,
-        "name": "Québec",
+        "name": "QuÃ©bec",
         "namepar": null,
         "namealt": null,
         "diffascii": 1,
@@ -44886,7 +45883,7 @@ const cities = {
         "sov_a3": "CAN",
         "adm0name": "Canada",
         "adm0_a3": "CAN",
-        "adm1name": "Québec",
+        "adm1name": "QuÃ©bec",
         "iso_a2": "CA",
         "note": null,
         "latitude": 46.8399690949,
@@ -44904,7 +45901,8 @@ const cities = {
         "ls_name": "Quebec",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -44949,7 +45947,8 @@ const cities = {
         "ls_name": "Halifax",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -44962,7 +45961,7 @@ const cities = {
         "scalerank": 3,
         "natscale": 110,
         "labelrank": 2,
-        "name": "St. Johns",
+        "name": "St. JohnÂ’s",
         "namepar": null,
         "namealt": null,
         "diffascii": 1,
@@ -44991,10 +45990,11 @@ const cities = {
         "rank_min": 8,
         "geonameid": 6324733,
         "meganame": null,
-        "ls_name": "St. John?s",
+        "ls_name": "St. JohnÂ‰?s",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -45039,7 +46039,8 @@ const cities = {
         "ls_name": "Nain",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "ET Polar-Tundra"
       },
       "geometry": {
         "type": "Point",
@@ -45084,7 +46085,8 @@ const cities = {
         "ls_name": "Charlottetown",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -45129,7 +46131,8 @@ const cities = {
         "ls_name": "Ndele",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -45174,7 +46177,8 @@ const cities = {
         "ls_name": "Belgrade",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -45219,7 +46223,8 @@ const cities = {
         "ls_name": "Obo",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -45264,7 +46269,8 @@ const cities = {
         "ls_name": "Bandar Seri Begawan",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Af Tropical-Rainforest"
       },
       "geometry": {
         "type": "Point",
@@ -45309,7 +46315,8 @@ const cities = {
         "ls_name": "Puerto Deseado",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BSk Arid-Steppe-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -45354,7 +46361,8 @@ const cities = {
         "ls_name": "Rio Gallegos",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BSk Arid-Steppe-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -45399,7 +46407,8 @@ const cities = {
         "ls_name": "Comodoro Rivadavia",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BSk Arid-Steppe-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -45444,7 +46453,8 @@ const cities = {
         "ls_name": "Mendoza",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BWk Arid-Desert-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -45489,7 +46499,8 @@ const cities = {
         "ls_name": "Sucre",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Cwb Temperate-Dry_Winter-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -45534,7 +46545,8 @@ const cities = {
         "ls_name": "Riberalta",
         "ls_match": 1,
         "checkme": 2,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -45579,7 +46591,8 @@ const cities = {
         "ls_name": "Bahia Blanca",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -45624,7 +46637,8 @@ const cities = {
         "ls_name": "Mar del Plata",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -45637,7 +46651,7 @@ const cities = {
         "scalerank": 3,
         "natscale": 110,
         "labelrank": 3,
-        "name": "Córdoba",
+        "name": "CÃ³rdoba",
         "namepar": null,
         "namealt": null,
         "diffascii": 1,
@@ -45651,7 +46665,7 @@ const cities = {
         "sov_a3": "ARG",
         "adm0name": "Argentina",
         "adm0_a3": "ARG",
-        "adm1name": "Córdoba",
+        "adm1name": "CÃ³rdoba",
         "iso_a2": "AR",
         "note": null,
         "latitude": -31.3999580701,
@@ -45665,11 +46679,12 @@ const cities = {
         "rank_max": 12,
         "rank_min": 12,
         "geonameid": 3860259,
-        "meganame": "Córdoba",
+        "meganame": "CÃ³rdoba",
         "ls_name": "Cordoba1",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cwa Temperate-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -45714,7 +46729,8 @@ const cities = {
         "ls_name": "Encarnacion",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -45759,7 +46775,8 @@ const cities = {
         "ls_name": "Belmopan",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Am Tropical-Monsoon"
       },
       "geometry": {
         "type": "Point",
@@ -45804,7 +46821,8 @@ const cities = {
         "ls_name": "Bangui",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -45831,7 +46849,7 @@ const cities = {
         "sov_a3": "CMR",
         "adm0name": "Cameroon",
         "adm0_a3": "CMR",
-        "adm1name": "Extrême-Nord",
+        "adm1name": "ExtrÃªme-Nord",
         "iso_a2": "CM",
         "note": null,
         "latitude": 10.5955664255,
@@ -45849,7 +46867,8 @@ const cities = {
         "ls_name": "Maroua",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -45864,7 +46883,7 @@ const cities = {
         "labelrank": 6,
         "name": "Yaounde",
         "namepar": null,
-        "namealt": "Yaoundé",
+        "namealt": "YaoundÃ©",
         "diffascii": 0,
         "nameascii": "Yaounde",
         "adm0cap": 1,
@@ -45890,11 +46909,12 @@ const cities = {
         "rank_max": 12,
         "rank_min": 12,
         "geonameid": 2220957,
-        "meganame": "Yaoundé",
+        "meganame": "YaoundÃ©",
         "ls_name": "Yaounde",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -45921,7 +46941,7 @@ const cities = {
         "sov_a3": "ALB",
         "adm0name": "Albania",
         "adm0_a3": "ALB",
-        "adm1name": "Durrës",
+        "adm1name": "DurrÃ«s",
         "iso_a2": "AL",
         "note": null,
         "latitude": 41.3275407095,
@@ -45939,7 +46959,8 @@ const cities = {
         "ls_name": "Tirana",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Csa Temperate-Dry_Summer-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -45984,7 +47005,8 @@ const cities = {
         "ls_name": "Yerevan",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "BSk Arid-Steppe-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -46029,7 +47051,8 @@ const cities = {
         "ls_name": "Baku",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "BSk Arid-Steppe-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -46074,7 +47097,8 @@ const cities = {
         "ls_name": "Kandahar",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -46089,7 +47113,7 @@ const cities = {
         "labelrank": 8,
         "name": "Phnom Penh",
         "namepar": null,
-        "namealt": "Phnum Pénh",
+        "namealt": "Phnum PÃ©nh",
         "diffascii": 0,
         "nameascii": "Phnom Penh",
         "adm0cap": 1,
@@ -46115,11 +47139,12 @@ const cities = {
         "rank_max": 12,
         "rank_min": 12,
         "geonameid": 1821306,
-        "meganame": "Phnum Pénh",
+        "meganame": "Phnum PÃ©nh",
         "ls_name": "Phnom Penh",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -46164,7 +47189,8 @@ const cities = {
         "ls_name": "Menongue",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cwb Temperate-Dry_Winter-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -46209,7 +47235,8 @@ const cities = {
         "ls_name": "Huambo",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cwb Temperate-Dry_Winter-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -46254,7 +47281,8 @@ const cities = {
         "ls_name": "La Paz3",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Cwc Temperate-Dry_Winter-Cold_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -46299,7 +47327,8 @@ const cities = {
         "ls_name": "Santa Cruz1",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -46344,7 +47373,8 @@ const cities = {
         "ls_name": "Oran",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Csa Temperate-Dry_Summer-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -46371,7 +47401,7 @@ const cities = {
         "sov_a3": "BEN",
         "adm0name": "Benin",
         "adm0_a3": "BEN",
-        "adm1name": "Ouémé",
+        "adm1name": "OuÃ©mÃ©",
         "iso_a2": "BJ",
         "note": null,
         "latitude": 6.40000856417,
@@ -46389,7 +47419,8 @@ const cities = {
         "ls_name": "Cotonou",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -46434,7 +47465,8 @@ const cities = {
         "ls_name": "Tamanrasset",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -46461,7 +47493,7 @@ const cities = {
         "sov_a3": "DZA",
         "adm0name": "Algeria",
         "adm0_a3": "DZA",
-        "adm1name": "Ghardaïa",
+        "adm1name": "GhardaÃ¯a",
         "iso_a2": "DZ",
         "note": null,
         "latitude": 32.4899922882,
@@ -46479,7 +47511,8 @@ const cities = {
         "ls_name": "Ghardaia",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -46524,7 +47557,8 @@ const cities = {
         "ls_name": "Sofia",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -46569,7 +47603,8 @@ const cities = {
         "ls_name": "Minsk",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -46614,7 +47649,8 @@ const cities = {
         "ls_name": "Thimphu",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Dwc Cold-Dry_Winter-Cold_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -46659,7 +47695,8 @@ const cities = {
         "ls_name": "Gaborone",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -46704,7 +47741,8 @@ const cities = {
         "ls_name": "Darwin",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -46749,7 +47787,8 @@ const cities = {
         "ls_name": "Alice Springs",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -46794,7 +47833,8 @@ const cities = {
         "ls_name": "Canberra",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -46839,7 +47879,8 @@ const cities = {
         "ls_name": "Newcastle",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -46884,7 +47925,8 @@ const cities = {
         "ls_name": "Adelaide",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Csb Temperate-Dry_Summer-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -46929,7 +47971,8 @@ const cities = {
         "ls_name": "Townsville",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -46974,7 +48017,8 @@ const cities = {
         "ls_name": "Brisbane",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -47019,7 +48063,8 @@ const cities = {
         "ls_name": "Hobart",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -47064,7 +48109,8 @@ const cities = {
         "ls_name": "Ouagadougou",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -47109,7 +48155,8 @@ const cities = {
         "ls_name": "Sarajevo",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -47154,7 +48201,8 @@ const cities = {
         "ls_name": "Naypyidaw",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -47199,7 +48247,8 @@ const cities = {
         "ls_name": "San Juan1",
         "ls_match": 1,
         "checkme": 3,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Af Tropical-Rainforest"
       },
       "geometry": {
         "type": "Point",
@@ -47244,7 +48293,8 @@ const cities = {
         "ls_name": "Stanley",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-0 region capital"
+        "featureclass": "Admin-0 region capital",
+        "climate": "ET Polar-Tundra"
       },
       "geometry": {
         "type": "Point",
@@ -47289,7 +48339,8 @@ const cities = {
         "ls_name": "Hamilton1",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-0 region capital"
+        "featureclass": "Admin-0 region capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -47334,7 +48385,8 @@ const cities = {
         "ls_name": "Nukualofa",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Af Tropical-Rainforest"
       },
       "geometry": {
         "type": "Point",
@@ -47379,7 +48431,8 @@ const cities = {
         "ls_name": "Hargeysa",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -47424,7 +48477,8 @@ const cities = {
         "ls_name": "Victoria4",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -47469,7 +48523,8 @@ const cities = {
         "ls_name": "Sao Tome",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -47514,7 +48569,8 @@ const cities = {
         "ls_name": "Apia",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Af Tropical-Rainforest"
       },
       "geometry": {
         "type": "Point",
@@ -47559,7 +48615,8 @@ const cities = {
         "ls_name": "Valletta",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Csa Temperate-Dry_Summer-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -47604,7 +48661,8 @@ const cities = {
         "ls_name": "Male",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -47649,7 +48707,8 @@ const cities = {
         "ls_name": "Jerusalem",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Csa Temperate-Dry_Summer-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -47694,7 +48753,8 @@ const cities = {
         "ls_name": "Praia",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -47739,7 +48799,8 @@ const cities = {
         "ls_name": "Nassau",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -47784,7 +48845,8 @@ const cities = {
         "ls_name": "Nicosia",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -47829,7 +48891,8 @@ const cities = {
         "ls_name": "Kaohsiung",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -47874,7 +48937,8 @@ const cities = {
         "ls_name": "Shenzhen",
         "ls_match": 1,
         "checkme": 1,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cwa Temperate-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -47919,7 +48983,8 @@ const cities = {
         "ls_name": "Zibo",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dwa Cold-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -47964,7 +49029,8 @@ const cities = {
         "ls_name": "Minneapolis",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -48009,7 +49075,8 @@ const cities = {
         "ls_name": "Honolulu",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -48054,7 +49121,8 @@ const cities = {
         "ls_name": "Seattle",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Csb Temperate-Dry_Summer-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -48099,7 +49167,8 @@ const cities = {
         "ls_name": "Phoenix",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -48144,7 +49213,8 @@ const cities = {
         "ls_name": "San Diego",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Csa Temperate-Dry_Summer-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -48189,7 +49259,8 @@ const cities = {
         "ls_name": "St. Louis",
         "ls_match": 1,
         "checkme": 2,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -48234,7 +49305,8 @@ const cities = {
         "ls_name": "New Orleans",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -48279,7 +49351,8 @@ const cities = {
         "ls_name": "Dallas",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -48324,7 +49397,8 @@ const cities = {
         "ls_name": "Maracaibo",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -48369,7 +49443,8 @@ const cities = {
         "ls_name": "Boston",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfa Cold-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -48414,7 +49489,8 @@ const cities = {
         "ls_name": "Tampa",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -48459,7 +49535,8 @@ const cities = {
         "ls_name": "Philadelphia",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -48504,7 +49581,8 @@ const cities = {
         "ls_name": "Detroit",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfa Cold-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -48549,7 +49627,8 @@ const cities = {
         "ls_name": "Anchorage",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dsc Cold-Dry_Summer-Cold_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -48564,7 +49643,7 @@ const cities = {
         "labelrank": 5,
         "name": "Hanoi",
         "namepar": null,
-        "namealt": "Hà Noi",
+        "namealt": "HÃ  Noi",
         "diffascii": 0,
         "nameascii": "Hanoi",
         "adm0cap": 1,
@@ -48576,7 +49655,7 @@ const cities = {
         "sov_a3": "VNM",
         "adm0name": "Vietnam",
         "adm0_a3": "VNM",
-        "adm1name": "Thái Nguyên",
+        "adm1name": "ThÃ¡i NguyÃªn",
         "iso_a2": "VN",
         "note": null,
         "latitude": 21.0333272491,
@@ -48590,11 +49669,12 @@ const cities = {
         "rank_max": 12,
         "rank_min": 12,
         "geonameid": 1581130,
-        "meganame": "Hà Noi",
+        "meganame": "HÃ  Noi",
         "ls_name": "Hanoi",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Cwa Temperate-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -48609,7 +49689,7 @@ const cities = {
         "labelrank": 5,
         "name": "Ho Chi Minh City",
         "namepar": null,
-        "namealt": "Thành Pho Ho Chí Minh",
+        "namealt": "ThÃ nh Pho Ho ChÃ­ Minh",
         "diffascii": 0,
         "nameascii": "Ho Chi Minh City",
         "adm0cap": 0,
@@ -48621,7 +49701,7 @@ const cities = {
         "sov_a3": "VNM",
         "adm0name": "Vietnam",
         "adm0_a3": "VNM",
-        "adm1name": "H? Chí Minh city",
+        "adm1name": "H? ChÃ­ Minh city",
         "iso_a2": "VN",
         "note": null,
         "latitude": 10.7800254506,
@@ -48635,11 +49715,12 @@ const cities = {
         "rank_max": 13,
         "rank_min": 12,
         "geonameid": 1566083,
-        "meganame": "Thành Pho Ho Chí Minh",
+        "meganame": "ThÃ nh Pho Ho ChÃ­ Minh",
         "ls_name": "Ho Chi Minh City",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -48684,7 +49765,8 @@ const cities = {
         "ls_name": "Ankara",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "BSk Arid-Steppe-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -48729,7 +49811,8 @@ const cities = {
         "ls_name": "Budapest",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -48774,7 +49857,8 @@ const cities = {
         "ls_name": "Sanaa",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -48801,7 +49885,7 @@ const cities = {
         "sov_a3": "ESP",
         "adm0name": "Spain",
         "adm0_a3": "ESP",
-        "adm1name": "Cataluña",
+        "adm1name": "CataluÃ±a",
         "iso_a2": "ES",
         "note": null,
         "latitude": 41.3832995799,
@@ -48819,7 +49903,8 @@ const cities = {
         "ls_name": "Barcelona1",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Csa Temperate-Dry_Summer-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -48864,7 +49949,8 @@ const cities = {
         "ls_name": "Bucharest",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -48909,7 +49995,8 @@ const cities = {
         "ls_name": "Aleppo",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Csa Temperate-Dry_Summer-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -48954,7 +50041,8 @@ const cities = {
         "ls_name": "Damascus",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Csa Temperate-Dry_Summer-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -48967,7 +50055,7 @@ const cities = {
         "scalerank": 2,
         "natscale": 200,
         "labelrank": 7,
-        "name": "Zürich",
+        "name": "ZÃ¼rich",
         "namepar": null,
         "namealt": "Zurich",
         "diffascii": 1,
@@ -48981,7 +50069,7 @@ const cities = {
         "sov_a3": "CHE",
         "adm0name": "Switzerland",
         "adm0_a3": "CHE",
-        "adm1name": "Zürich",
+        "adm1name": "ZÃ¼rich",
         "iso_a2": "CH",
         "note": null,
         "latitude": 47.3799878124,
@@ -48995,11 +50083,12 @@ const cities = {
         "rank_max": 12,
         "rank_min": 10,
         "geonameid": 2657896,
-        "meganame": "Zürich",
-        "ls_name": "ZÌùrich",
+        "meganame": "ZÃ¼rich",
+        "ls_name": "ZÃŒÃ¹rich",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -49044,7 +50133,8 @@ const cities = {
         "ls_name": "Lisbon",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Csa Temperate-Dry_Summer-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -49089,7 +50179,8 @@ const cities = {
         "ls_name": "Khartoum",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -49134,7 +50225,8 @@ const cities = {
         "ls_name": "Jeddah",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -49179,7 +50271,8 @@ const cities = {
         "ls_name": "Makkah",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -49224,7 +50317,8 @@ const cities = {
         "ls_name": "Oslo",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -49269,7 +50363,8 @@ const cities = {
         "ls_name": "Lahore",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -49314,7 +50409,8 @@ const cities = {
         "ls_name": "Karachi",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -49359,7 +50455,8 @@ const cities = {
         "ls_name": "Durban",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -49404,7 +50501,8 @@ const cities = {
         "ls_name": "St. Petersburg2",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -49449,7 +50547,8 @@ const cities = {
         "ls_name": "Guadalajara1",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cwa Temperate-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -49494,7 +50593,8 @@ const cities = {
         "ls_name": "Puebla",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cwb Temperate-Dry_Winter-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -49539,7 +50639,8 @@ const cities = {
         "ls_name": "Kano",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -49584,7 +50685,8 @@ const cities = {
         "ls_name": "Warsaw",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -49629,7 +50731,8 @@ const cities = {
         "ls_name": "Pyongyang",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Dwa Cold-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -49674,7 +50777,8 @@ const cities = {
         "ls_name": "Dar es Salaam",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -49719,7 +50823,8 @@ const cities = {
         "ls_name": "Medan",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Af Tropical-Rainforest"
       },
       "geometry": {
         "type": "Point",
@@ -49764,7 +50869,8 @@ const cities = {
         "ls_name": "Dublin2",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -49809,7 +50915,8 @@ const cities = {
         "ls_name": "Monrovia",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Am Tropical-Monsoon"
       },
       "geometry": {
         "type": "Point",
@@ -49854,7 +50961,8 @@ const cities = {
         "ls_name": "Naples2",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "Csa Temperate-Dry_Summer-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -49899,7 +51007,8 @@ const cities = {
         "ls_name": "Milan",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -49944,7 +51053,8 @@ const cities = {
         "ls_name": "Kuala Lumpur",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Af Tropical-Rainforest"
       },
       "geometry": {
         "type": "Point",
@@ -49989,7 +51099,8 @@ const cities = {
         "ls_name": "Lanzhou",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BSk Arid-Steppe-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -50034,7 +51145,8 @@ const cities = {
         "ls_name": "Nanning",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -50079,7 +51191,8 @@ const cities = {
         "ls_name": "Guiyang",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cwa Temperate-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -50124,7 +51237,8 @@ const cities = {
         "ls_name": "Chongqing",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cwa Temperate-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -50169,7 +51283,8 @@ const cities = {
         "ls_name": "Fuzhou",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -50214,7 +51329,8 @@ const cities = {
         "ls_name": "Guangzhou",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -50259,7 +51375,8 @@ const cities = {
         "ls_name": null,
         "ls_match": 0,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cwa Temperate-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -50304,7 +51421,8 @@ const cities = {
         "ls_name": "Bandung",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Am Tropical-Monsoon"
       },
       "geometry": {
         "type": "Point",
@@ -50349,7 +51467,8 @@ const cities = {
         "ls_name": "Surabaya",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -50394,7 +51513,8 @@ const cities = {
         "ls_name": "Guayaquil",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -50409,7 +51529,7 @@ const cities = {
         "labelrank": 5,
         "name": "Medellin",
         "namepar": null,
-        "namealt": "Medellín",
+        "namealt": "Medellin",
         "diffascii": 0,
         "nameascii": "Medellin",
         "adm0cap": 0,
@@ -50435,11 +51555,12 @@ const cities = {
         "rank_max": 12,
         "rank_min": 12,
         "geonameid": 3674962,
-        "meganame": "Medellín",
+        "meganame": "Medellin",
         "ls_name": "Medellin",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Am Tropical-Monsoon"
       },
       "geometry": {
         "type": "Point",
@@ -50484,7 +51605,8 @@ const cities = {
         "ls_name": "Cali",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Am Tropical-Monsoon"
       },
       "geometry": {
         "type": "Point",
@@ -50529,7 +51651,8 @@ const cities = {
         "ls_name": "Havana",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -50574,7 +51697,8 @@ const cities = {
         "ls_name": "Alexandria3",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -50619,7 +51743,8 @@ const cities = {
         "ls_name": "Frankfurt",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -50664,7 +51789,8 @@ const cities = {
         "ls_name": "Hamburg",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -50678,7 +51804,7 @@ const cities = {
         "natscale": 200,
         "labelrank": 3,
         "name": "Munich",
-        "namepar": "München",
+        "namepar": "MÃ¼nchen",
         "namealt": null,
         "diffascii": 0,
         "nameascii": "Munich",
@@ -50705,11 +51831,12 @@ const cities = {
         "rank_max": 12,
         "rank_min": 12,
         "geonameid": 2867714,
-        "meganame": "München",
+        "meganame": "MÃ¼nchen",
         "ls_name": "Munich",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -50754,7 +51881,8 @@ const cities = {
         "ls_name": "Prague",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -50799,7 +51927,8 @@ const cities = {
         "ls_name": "Kuwait",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -50844,7 +51973,8 @@ const cities = {
         "ls_name": "Xian",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dwa Cold-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -50889,7 +52019,8 @@ const cities = {
         "ls_name": "Taiyuan",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BSk Arid-Steppe-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -50934,7 +52065,8 @@ const cities = {
         "ls_name": "Wuhan",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -50979,7 +52111,8 @@ const cities = {
         "ls_name": "Changsha",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -51024,7 +52157,8 @@ const cities = {
         "ls_name": "Kunming",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cwb Temperate-Dry_Winter-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -51069,7 +52203,8 @@ const cities = {
         "ls_name": "Zhengzhou",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cwa Temperate-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -51114,7 +52249,8 @@ const cities = {
         "ls_name": "Shenyeng",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dwa Cold-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -51159,7 +52295,8 @@ const cities = {
         "ls_name": "Jinan",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dwa Cold-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -51204,7 +52341,8 @@ const cities = {
         "ls_name": "Tianjin",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BSk Arid-Steppe-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -51249,7 +52387,8 @@ const cities = {
         "ls_name": "Nanchang",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -51294,7 +52433,8 @@ const cities = {
         "ls_name": "Nanjing",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -51339,7 +52479,8 @@ const cities = {
         "ls_name": "Hangzhou",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -51384,7 +52525,8 @@ const cities = {
         "ls_name": "Hiroshima",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -51429,7 +52571,8 @@ const cities = {
         "ls_name": "Changchun",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dwa Cold-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -51474,7 +52617,8 @@ const cities = {
         "ls_name": "Baotou",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BSk Arid-Steppe-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -51519,7 +52663,8 @@ const cities = {
         "ls_name": "Harbin",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dwa Cold-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -51564,7 +52709,8 @@ const cities = {
         "ls_name": "Sapporo",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "Dfa Cold-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -51609,7 +52755,8 @@ const cities = {
         "ls_name": "Santo Domingo",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Am Tropical-Monsoon"
       },
       "geometry": {
         "type": "Point",
@@ -51654,7 +52801,8 @@ const cities = {
         "ls_name": "Accra",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -51699,7 +52847,8 @@ const cities = {
         "ls_name": "Delhi",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -51744,7 +52893,8 @@ const cities = {
         "ls_name": "Hyderabad2",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -51789,7 +52939,8 @@ const cities = {
         "ls_name": "Pune",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -51834,7 +52985,8 @@ const cities = {
         "ls_name": "Nagpur",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -51879,7 +53031,8 @@ const cities = {
         "ls_name": "Tripoli1",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Csa Temperate-Dry_Summer-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -51924,7 +53077,8 @@ const cities = {
         "ls_name": "Tel Aviv-Yafo",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital alt"
+        "featureclass": "Admin-0 capital alt",
+        "climate": "Csa Temperate-Dry_Summer-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -51969,7 +53123,8 @@ const cities = {
         "ls_name": "Helsinki",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -52014,7 +53169,8 @@ const cities = {
         "ls_name": "Mashhad",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BSk Arid-Steppe-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -52059,7 +53215,8 @@ const cities = {
         "ls_name": "Jaipur",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -52104,7 +53261,8 @@ const cities = {
         "ls_name": "Kanpur",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cwa Temperate-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -52149,7 +53307,8 @@ const cities = {
         "ls_name": "Patna",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cwa Temperate-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -52194,7 +53353,8 @@ const cities = {
         "ls_name": "Chennai",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -52239,7 +53399,8 @@ const cities = {
         "ls_name": "Ahmadabad",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -52284,7 +53445,8 @@ const cities = {
         "ls_name": "Surat",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -52297,7 +53459,7 @@ const cities = {
         "scalerank": 2,
         "natscale": 200,
         "labelrank": 8,
-        "name": "København",
+        "name": "KÃ¸benhavn",
         "namepar": "Copenhagen",
         "namealt": null,
         "diffascii": 1,
@@ -52325,11 +53487,12 @@ const cities = {
         "rank_max": 12,
         "rank_min": 12,
         "geonameid": 2618425,
-        "meganame": "København",
+        "meganame": "KÃ¸benhavn",
         "ls_name": "Copenhagen",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -52374,7 +53537,8 @@ const cities = {
         "ls_name": "Abidjan",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -52389,7 +53553,7 @@ const cities = {
         "labelrank": 1,
         "name": "Belem",
         "namepar": null,
-        "namealt": "Belém",
+        "namealt": "BelÃ©m",
         "diffascii": 0,
         "nameascii": "Belem",
         "adm0cap": 0,
@@ -52401,7 +53565,7 @@ const cities = {
         "sov_a3": "BRA",
         "adm0name": "Brazil",
         "adm0_a3": "BRA",
-        "adm1name": "Pará",
+        "adm1name": "ParÃ¡",
         "iso_a2": "BR",
         "note": null,
         "latitude": -1.45000323599,
@@ -52415,11 +53579,12 @@ const cities = {
         "rank_max": 12,
         "rank_min": 12,
         "geonameid": 3405870,
-        "meganame": "Belém",
+        "meganame": "BelÃ©m",
         "ls_name": "Belem",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Af Tropical-Rainforest"
       },
       "geometry": {
         "type": "Point",
@@ -52434,7 +53599,7 @@ const cities = {
         "labelrank": 1,
         "name": "Brasilia",
         "namepar": null,
-        "namealt": "Brasília",
+        "namealt": "BrasÃ­lia",
         "diffascii": 0,
         "nameascii": "Brasilia",
         "adm0cap": 1,
@@ -52460,11 +53625,12 @@ const cities = {
         "rank_max": 12,
         "rank_min": 12,
         "geonameid": 3469058,
-        "meganame": "Brasília",
+        "meganame": "BrasÃ­lia",
         "ls_name": "Brasilia",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -52505,11 +53671,12 @@ const cities = {
         "rank_max": 12,
         "rank_min": 12,
         "geonameid": 3452925,
-        "meganame": "Pôrto Alegre",
+        "meganame": "PÃ´rto Alegre",
         "ls_name": "Porto Alegre",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -52536,7 +53703,7 @@ const cities = {
         "sov_a3": "BRA",
         "adm0name": "Brazil",
         "adm0_a3": "BRA",
-        "adm1name": "Paraná",
+        "adm1name": "ParanÃ¡",
         "iso_a2": "BR",
         "note": null,
         "latitude": -25.4200130017,
@@ -52554,7 +53721,8 @@ const cities = {
         "ls_name": "Curitiba",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -52581,7 +53749,7 @@ const cities = {
         "sov_a3": "BRA",
         "adm0name": "Brazil",
         "adm0_a3": "BRA",
-        "adm1name": "Ceará",
+        "adm1name": "CearÃ¡",
         "iso_a2": "BR",
         "note": null,
         "latitude": -3.75001788444,
@@ -52599,7 +53767,8 @@ const cities = {
         "ls_name": "Fortaleza",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -52644,7 +53813,8 @@ const cities = {
         "ls_name": "Salvador",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Af Tropical-Rainforest"
       },
       "geometry": {
         "type": "Point",
@@ -52689,7 +53859,8 @@ const cities = {
         "ls_name": "Edmonton",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -52702,11 +53873,11 @@ const cities = {
         "scalerank": 2,
         "natscale": 200,
         "labelrank": 2,
-        "name": "Montréal",
+        "name": "MontrÃ©al",
         "namepar": null,
         "namealt": "Montreal",
         "diffascii": 0,
-        "nameascii": "Montréal",
+        "nameascii": "MontrÃ©al",
         "adm0cap": 0,
         "capalt": 0,
         "capin": null,
@@ -52716,7 +53887,7 @@ const cities = {
         "sov_a3": "CAN",
         "adm0name": "Canada",
         "adm0_a3": "CAN",
-        "adm1name": "Québec",
+        "adm1name": "QuÃ©bec",
         "iso_a2": "CA",
         "note": null,
         "latitude": 45.4999992056,
@@ -52730,11 +53901,12 @@ const cities = {
         "rank_max": 12,
         "rank_min": 12,
         "geonameid": 6077243,
-        "meganame": "Montréal",
+        "meganame": "MontrÃ©al",
         "ls_name": "Montreal",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfa Cold-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -52749,7 +53921,7 @@ const cities = {
         "labelrank": 1,
         "name": "Goiania",
         "namepar": null,
-        "namealt": "Goiânia",
+        "namealt": "GoiÃ¢nia",
         "diffascii": 0,
         "nameascii": "Goiania",
         "adm0cap": 0,
@@ -52761,7 +53933,7 @@ const cities = {
         "sov_a3": "BRA",
         "adm0name": "Brazil",
         "adm0_a3": "BRA",
-        "adm1name": "Goiás",
+        "adm1name": "GoiÃ¡s",
         "iso_a2": "BR",
         "note": null,
         "latitude": -16.7200272432,
@@ -52775,11 +53947,12 @@ const cities = {
         "rank_max": 12,
         "rank_min": 12,
         "geonameid": 3462377,
-        "meganame": "Goiânia",
+        "meganame": "GoiÃ¢nia",
         "ls_name": "Goiania",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -52824,7 +53997,8 @@ const cities = {
         "ls_name": "Recife",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Am Tropical-Monsoon"
       },
       "geometry": {
         "type": "Point",
@@ -52869,7 +54043,8 @@ const cities = {
         "ls_name": "Brussels",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -52914,7 +54089,8 @@ const cities = {
         "ls_name": "Dhaka",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -52959,7 +54135,8 @@ const cities = {
         "ls_name": "Luanda",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -52974,7 +54151,7 @@ const cities = {
         "labelrank": 5,
         "name": "Algiers",
         "namepar": null,
-        "namealt": "El Djazaïr",
+        "namealt": "El DjazaÃ¯r",
         "diffascii": 0,
         "nameascii": "Algiers",
         "adm0cap": 1,
@@ -53000,11 +54177,12 @@ const cities = {
         "rank_max": 12,
         "rank_min": 12,
         "geonameid": 2507480,
-        "meganame": "El Djazaïr",
+        "meganame": "El DjazaÃ¯r",
         "ls_name": "Algiers",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Csa Temperate-Dry_Summer-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -53049,7 +54227,8 @@ const cities = {
         "ls_name": "Chittagong",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Am Tropical-Monsoon"
       },
       "geometry": {
         "type": "Point",
@@ -53094,7 +54273,8 @@ const cities = {
         "ls_name": "Perth2",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Csa Temperate-Dry_Summer-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -53139,7 +54319,8 @@ const cities = {
         "ls_name": "Rangoon",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Am Tropical-Monsoon"
       },
       "geometry": {
         "type": "Point",
@@ -53184,7 +54365,8 @@ const cities = {
         "ls_name": "San Francisco1",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Csb Temperate-Dry_Summer-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -53229,7 +54411,8 @@ const cities = {
         "ls_name": "Denver",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BSk Arid-Steppe-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -53274,7 +54457,8 @@ const cities = {
         "ls_name": "Houston",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -53319,7 +54503,8 @@ const cities = {
         "ls_name": "Miami",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Am Tropical-Monsoon"
       },
       "geometry": {
         "type": "Point",
@@ -53364,7 +54549,8 @@ const cities = {
         "ls_name": "Atlanta",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -53409,7 +54595,8 @@ const cities = {
         "ls_name": "Chicago",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfa Cold-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -53454,7 +54641,8 @@ const cities = {
         "ls_name": "Caracas",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -53499,7 +54687,8 @@ const cities = {
         "ls_name": "Kiev",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -53544,7 +54733,8 @@ const cities = {
         "ls_name": "Dubayy",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -53589,7 +54779,8 @@ const cities = {
         "ls_name": "Tashkent",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Dsa Cold-Dry_Summer-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -53634,7 +54825,8 @@ const cities = {
         "ls_name": "Madrid",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "BSk Arid-Steppe-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -53661,7 +54853,7 @@ const cities = {
         "sov_a3": "CHE",
         "adm0name": "Switzerland",
         "adm0_a3": "CHE",
-        "adm1name": "Genève",
+        "adm1name": "GenÃ¨ve",
         "iso_a2": "CH",
         "note": null,
         "latitude": 46.2100075471,
@@ -53679,7 +54871,8 @@ const cities = {
         "ls_name": "Geneva",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -53724,7 +54917,8 @@ const cities = {
         "ls_name": "Stockholm",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -53769,7 +54963,8 @@ const cities = {
         "ls_name": "Bangkok",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -53814,7 +55009,8 @@ const cities = {
         "ls_name": "Lima2",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -53859,7 +55055,8 @@ const cities = {
         "ls_name": "Dakar",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -53904,7 +55101,8 @@ const cities = {
         "ls_name": "Johannesburg",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Cwb Temperate-Dry_Winter-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -53949,7 +55147,8 @@ const cities = {
         "ls_name": "Amsterdam",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -53994,7 +55193,8 @@ const cities = {
         "ls_name": "Casablanca",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Csa Temperate-Dry_Summer-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -54039,7 +55239,8 @@ const cities = {
         "ls_name": "Seoul",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Dwa Cold-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -54084,7 +55285,8 @@ const cities = {
         "ls_name": "Manila",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -54111,7 +55313,7 @@ const cities = {
         "sov_a3": "MEX",
         "adm0name": "Mexico",
         "adm0_a3": "MEX",
-        "adm1name": "Nuevo León",
+        "adm1name": "Nuevo LeÃ³n",
         "iso_a2": "MX",
         "note": null,
         "latitude": 25.6699951365,
@@ -54129,7 +55331,8 @@ const cities = {
         "ls_name": "Monterrey",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -54174,7 +55377,8 @@ const cities = {
         "ls_name": "Auckland",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -54219,7 +55423,8 @@ const cities = {
         "ls_name": "Berlin",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -54234,7 +55439,7 @@ const cities = {
         "labelrank": 1,
         "name": "Urumqi",
         "namepar": null,
-        "namealt": "Ürümqi|Wulumqi",
+        "namealt": "ÃœrÃ¼mqi|Wulumqi",
         "diffascii": 0,
         "nameascii": "Urumqi",
         "adm0cap": 0,
@@ -54260,11 +55465,12 @@ const cities = {
         "rank_max": 12,
         "rank_min": 12,
         "geonameid": 1529102,
-        "meganame": "Ürümqi (Wulumqi)",
+        "meganame": "ÃœrÃ¼mqi (Wulumqi)",
         "ls_name": "Urumqi",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "BSk Arid-Steppe-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -54309,7 +55515,8 @@ const cities = {
         "ls_name": "Chengdu",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cwa Temperate-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -54354,7 +55561,8 @@ const cities = {
         "ls_name": "Osaka",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-1 region capital"
+        "featureclass": "Admin-1 region capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -54399,7 +55607,8 @@ const cities = {
         "ls_name": "Kinshasa",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -54444,7 +55653,8 @@ const cities = {
         "ls_name": "New Delhi",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "BSh Arid-Steppe-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -54489,7 +55699,8 @@ const cities = {
         "ls_name": "Bangalore",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -54503,7 +55714,7 @@ const cities = {
         "natscale": 300,
         "labelrank": 6,
         "name": "Athens",
-        "namepar": "Athínai",
+        "namepar": "AthÃ­nai",
         "namealt": "Athinai",
         "diffascii": 0,
         "nameascii": "Athens",
@@ -54530,11 +55741,12 @@ const cities = {
         "rank_max": 12,
         "rank_min": 11,
         "geonameid": 264371,
-        "meganame": "Athínai",
+        "meganame": "AthÃ­nai",
         "ls_name": "Athens2",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Csa Temperate-Dry_Summer-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -54579,7 +55791,8 @@ const cities = {
         "ls_name": "Baghdad",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -54624,7 +55837,8 @@ const cities = {
         "ls_name": "Addis Ababa",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Cwb Temperate-Dry_Winter-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -54669,7 +55883,8 @@ const cities = {
         "ls_name": "Tehran",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "BSk Arid-Steppe-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -54714,7 +55929,8 @@ const cities = {
         "ls_name": "Vancouver2",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -54759,7 +55975,8 @@ const cities = {
         "ls_name": "Toronto",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -54804,7 +56021,8 @@ const cities = {
         "ls_name": "Buenos Aires",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -54849,7 +56067,8 @@ const cities = {
         "ls_name": "Kabul",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "BWk Arid-Desert-Cold"
       },
       "geometry": {
         "type": "Point",
@@ -54894,7 +56113,8 @@ const cities = {
         "ls_name": "Vienna",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -54939,7 +56159,8 @@ const cities = {
         "ls_name": "Melbourne2",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -54984,7 +56205,8 @@ const cities = {
         "ls_name": "Taipei",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -55029,7 +56251,8 @@ const cities = {
         "ls_name": "Los Angeles1",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Csa Temperate-Dry_Summer-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -55074,7 +56297,8 @@ const cities = {
         "ls_name": "Washington, D.C.",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -55119,7 +56343,8 @@ const cities = {
         "ls_name": "New York",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Dfa Cold-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -55164,7 +56389,8 @@ const cities = {
         "ls_name": "London2",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -55209,7 +56435,8 @@ const cities = {
         "ls_name": "Istanbul",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Csa Temperate-Dry_Summer-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -55254,7 +56481,8 @@ const cities = {
         "ls_name": "Riyadh",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -55299,7 +56527,8 @@ const cities = {
         "ls_name": "Cape Town",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Csb Temperate-Dry_Summer-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -55344,7 +56573,8 @@ const cities = {
         "ls_name": "Moscow",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Dfb Cold-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -55359,7 +56589,7 @@ const cities = {
         "labelrank": 2,
         "name": "Mexico City",
         "namepar": null,
-        "namealt": "Ciudad de México",
+        "namealt": "Ciudad de MÃ©xico",
         "diffascii": 0,
         "nameascii": "Mexico City",
         "adm0cap": 1,
@@ -55385,11 +56615,12 @@ const cities = {
         "rank_max": 14,
         "rank_min": 14,
         "geonameid": 3530597,
-        "meganame": "Ciudad de México",
+        "meganame": "Ciudad de MÃ©xico",
         "ls_name": "Mexico City",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Cwb Temperate-Dry_Winter-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -55434,7 +56665,8 @@ const cities = {
         "ls_name": "Lagos",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital alt"
+        "featureclass": "Admin-0 capital alt",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -55479,7 +56711,8 @@ const cities = {
         "ls_name": "Rome",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Csa Temperate-Dry_Summer-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -55524,7 +56757,8 @@ const cities = {
         "ls_name": "Beijing",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Dwa Cold-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -55569,7 +56803,8 @@ const cities = {
         "ls_name": "Nairobi",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -55614,7 +56849,8 @@ const cities = {
         "ls_name": "Jakarta",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Am Tropical-Monsoon"
       },
       "geometry": {
         "type": "Point",
@@ -55629,7 +56865,7 @@ const cities = {
         "labelrank": 5,
         "name": "Bogota",
         "namepar": null,
-        "namealt": "Bogotá",
+        "namealt": "BogotÃ¡",
         "diffascii": 0,
         "nameascii": "Bogota",
         "adm0cap": 1,
@@ -55655,11 +56891,12 @@ const cities = {
         "rank_max": 13,
         "rank_min": 13,
         "geonameid": 3688689,
-        "meganame": "Bogotá",
+        "meganame": "BogotÃ¡",
         "ls_name": "Bogota",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -55704,7 +56941,8 @@ const cities = {
         "ls_name": "Cairo",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "BWh Arid-Desert-Hot"
       },
       "geometry": {
         "type": "Point",
@@ -55749,7 +56987,8 @@ const cities = {
         "ls_name": "Shanghai",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -55794,7 +57033,8 @@ const cities = {
         "ls_name": "Tokyo",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -55839,7 +57079,8 @@ const cities = {
         "ls_name": "Mumbai",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -55866,7 +57107,7 @@ const cities = {
         "sov_a3": "FRA",
         "adm0name": "France",
         "adm0_a3": "FRA",
-        "adm1name": "Île-de-France",
+        "adm1name": "ÃŽle-de-France",
         "iso_a2": "FR",
         "note": null,
         "latitude": 48.8666929312,
@@ -55884,7 +57125,8 @@ const cities = {
         "ls_name": "Paris",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Cfb Temperate-Withouth_dry_season-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -55911,7 +57153,7 @@ const cities = {
         "sov_a3": "CHL",
         "adm0name": "Chile",
         "adm0_a3": "CHL",
-        "adm1name": "Región Metropolitana de Santiago",
+        "adm1name": "RegiÃ³n Metropolitana de Santiago",
         "iso_a2": "CL",
         "note": null,
         "latitude": -33.4500138155,
@@ -55929,7 +57171,8 @@ const cities = {
         "ls_name": "Santiago3",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Csb Temperate-Dry_Summer-Warm_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -55974,7 +57217,8 @@ const cities = {
         "ls_name": "Calcutta",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -56019,7 +57263,8 @@ const cities = {
         "ls_name": "Rio de Janeiro",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Populated place"
+        "featureclass": "Populated place",
+        "climate": "Aw Tropical-Savanna"
       },
       "geometry": {
         "type": "Point",
@@ -56034,7 +57279,7 @@ const cities = {
         "labelrank": 1,
         "name": "Sao Paulo",
         "namepar": null,
-        "namealt": "Sao Paulo|São Paulo",
+        "namealt": "Sao Paulo|SÃ£o Paulo",
         "diffascii": 0,
         "nameascii": "Sao Paulo",
         "adm0cap": 0,
@@ -56046,7 +57291,7 @@ const cities = {
         "sov_a3": "BRA",
         "adm0name": "Brazil",
         "adm0_a3": "BRA",
-        "adm1name": "São Paulo",
+        "adm1name": "SÃ£o Paulo",
         "iso_a2": "BR",
         "note": null,
         "latitude": -23.558679587,
@@ -56060,11 +57305,12 @@ const cities = {
         "rank_max": 14,
         "rank_min": 14,
         "geonameid": 3448439,
-        "meganame": "São Paulo",
+        "meganame": "SÃ£o Paulo",
         "ls_name": "Sao Paolo",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cwa Temperate-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -56109,7 +57355,8 @@ const cities = {
         "ls_name": "Sydney1",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-1 capital"
+        "featureclass": "Admin-1 capital",
+        "climate": "Cfa Temperate-Withouth_dry_season-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -56154,7 +57401,8 @@ const cities = {
         "ls_name": "Singapore",
         "ls_match": 1,
         "checkme": 5,
-        "featureclass": "Admin-0 capital"
+        "featureclass": "Admin-0 capital",
+        "climate": "Af Tropical-Rainforest"
       },
       "geometry": {
         "type": "Point",
@@ -56199,7 +57447,8 @@ const cities = {
         "ls_name": "Hong Kong",
         "ls_match": 1,
         "checkme": 0,
-        "featureclass": "Admin-0 region capital"
+        "featureclass": "Admin-0 region capital",
+        "climate": "Cwa Temperate-Dry_Winter-Hot_Summer"
       },
       "geometry": {
         "type": "Point",
@@ -56208,3 +57457,4 @@ const cities = {
     }
   ]
 }
+
